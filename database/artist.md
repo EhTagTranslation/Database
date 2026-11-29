@@ -15918,6 +15918,7 @@ example:
 | wazuchi nao | わづち直 |  |  |
 | setsunai | せつない |  |  |
 | harukaze setsuna | 春风刹那 (はるかぜせつな) |  |  |
+| kiryuuji ryuuji | 桐生寺リュウジ |  |  |
 
 <!--TEMPLATE:
 |  |  |  |  |
