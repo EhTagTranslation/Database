@@ -15919,6 +15919,7 @@ example:
 | setsunai | せつない |  |  |
 | harukaze setsuna | 春风刹那 (はるかぜせつな) |  |  |
 | kiryuuji ryuuji | 桐生寺リュウジ |  |  |
+| nobu nyan | ノブ猫 |  |  |
 
 <!--TEMPLATE:
 |  |  |  |  |
