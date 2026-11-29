@@ -14428,6 +14428,7 @@ example:
 | akane soft | あかねそふと |  |  |
 | cosken | コス研 |  |  |
 | ryoumusubi enmusubi | 两结缘结 (両結縁結) |  |  |
+| polier kitchen | ぽりえるキッチン |  |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
