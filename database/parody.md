@@ -3074,6 +3074,7 @@ example:
 | yadamon | 小讨厌 | ![](https://lain.bgm.tv/r/400/pic/cover/l/69/c4/10561_A2gGI.jpg)<br>日语：ヤダモン |  |
 | ninja to gokudou | 忍者与极道 | ![](https://lain.bgm.tv/r/400/pic/cover/l/aa/68/539341_Vp64n.jpg)<br>日语：忍者と極道 |  |
 | servamp | 吸血鬼仆人 | ![](https://bkimg.cdn.bcebos.com/pic/d009b3de9c82d158ccbf81b4225c0ed8bc3eb135e425)<br>日语：SERVAMP‐サーヴァンプ‐ |  |
+| moonlight omoide no hajimari | MoonLight ～おもいでのはじまり～ |  |  |
 
 <!--TEMPLATE: 
 |  |  |  | [维基百科]() (*) |
