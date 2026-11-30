@@ -9831,7 +9831,7 @@ example:
 | takashi komuro | 小室孝 | ![](https://lain.bgm.tv/r/400/pic/crt/l/dd/40/26393_crt_rR0kR.jpg)<br>出自作品:`highschool of the dead`<br>日语：こむろ たかし |  |
 | kirika misono | 御园雾香 | ![](https://static.wikia.nocookie.net/eiken/images/0/0a/1000133222.png)<br>出自作品:`eiken` |  |
 | komoe harumachi | 春町小萌 | ![](https://static.wikia.nocookie.net/eiken/images/0/07/Komoe1.gif)<br>出自作品:`eiken` |  |
-| anya melfissa | 阿妮娅·梅尔菲莎 | ![](https://static.wikia.nocookie.net/virtualyoutuber/images/4/42/Anya_Melfissa_3D_Model.png)<br>日语：アーニャ・メルフィッサ<br>所属社团:`hololive` | [维基百科](https://zh.wikipedia.org/wiki/阿妮婭·梅爾菲莎?utm_source=chatgpt.com) |
+| anya melfissa | 阿妮娅·梅尔菲莎 | ![](https://hololive.hololivepro.com/wp-content/uploads/2020/07/Anya-Melfissa_pr-img_01.png)<br>日语：アーニャ・メルフィッサ<br>所属社团:`hololive` | [维基百科](https://zh.wikipedia.org/wiki/阿妮婭·梅爾菲莎?utm_source=chatgpt.com) |
 | mochiko kaneda | 金田持子 | ![](https://ehgt.org/w/02/531/26886-49w1nie2.webp)<br>出自作品:`mount celeb kaneda-san` |  |
 | ariya iwanaga | 磐永阿梨夜 | ![](https://en.touhouwiki.net/images/thumb/6/62/Th20Ariya.png/396px-Th20Ariya.png)<br>出自作品:`touhou project`<br>东方锦上京 ~ Fossilized Wonders》中登场 |  |
 | nina watari | 渡里妮娜 | ![](https://en.touhouwiki.net/images/thumb/a/ab/Th20Nina.png/352px-Th20Nina.png)<br>出自作品:`touhou project`<br>《东方锦上京》中登场 |  |
