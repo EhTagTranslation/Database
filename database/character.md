@@ -2543,7 +2543,7 @@ example:
 | murasaki shion | 紫咲诗音 | ![](https://static.wikia.nocookie.net/virtualyoutuber/images/4/44/Murasaki_Shion_3D_Model.png)<br>日语：紫咲 シオン<br>所属社团`hololive` | [萌娘百科](https://zh.moegirl.org.cn/紫咲诗音) |
 | nakiri ayame | 百鬼绫目 | ![](https://static.wikia.nocookie.net/virtualyoutuber/images/d/d6/Nakiri_Ayame_Full_Body.png)<br>日语：百鬼あやめ／なきりあやめ<br>所属社团`hololive` | [萌娘百科](https://zh.moegirl.org.cn/百鬼绫目) |
 | yuzuki choco | 癒月巧可 | ![](https://hololive.hololivepro.com/wp-content/uploads/2020/06/Yuzuki-Choco_pr-img_01.webp)<br>日语：癒月 ちょこ<br>所属社团:`hololive` | [萌娘百科](https://zh.moegirl.org.cn/愈月巧可) |
-| oozora subaru | 大空昴 | 大空昴（大空 スバル／Ōzora Subaru）是从2018年9月16日在YouTube开始活动的`vtuber`，所属业界团体hololive的二期生。<br>![](https://img.moegirl.org.cn/common/2/2c/Ōzora_Subaru.png) | [萌娘百科](https://zh.moegirl.org.cn/大空昴) |
+| oozora subaru | 大空昴 | ![](https://hololive.hololivepro.com/wp-content/uploads/2020/06/Oozora-Subaru_pr-img_02.webp)<br>日语：大空 スバル<br>所属社团:`hololive` | [萌娘百科](https://zh.moegirl.org.cn/大空昴) |
 |  |  | GAMERS |  |
 | ookami mio | 大神澪 | 大神澪（大神 ミオ／Ōkami Mio）是从2018年12月7日在YouTube开始活动的`vtuber`，作为gamers组所属业界团体hololive。<br>![老干部](https://img.moegirl.org.cn/common/thumb/5/5c/OOkamimio_idol.jpg/800px-OOkamimio_idol.jpg) | [萌娘百科](https://zh.moegirl.org.cn/大神澪) |
 | inugami korone | 戌神沁音 | 戌神沁音（戌神ころね／Inugami Korone）是从2019年4月13日在YouTube开始活动的`vtuber`，作为Gamers组所属业界团体hololive。<br>![](https://img.moegirl.org.cn/common/e/e3/InugamiKorone_idol.jpg) | [萌娘百科](https://zh.moegirl.org.cn/戌神沁音) |
