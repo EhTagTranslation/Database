@@ -10675,6 +10675,7 @@ example:
 | eagle | 小春雀儿 | ![](https://bkimg.cdn.bcebos.com/pic/0dd7912397dda144ad34411789e0c7a20cf431ad2845)<br>本名伊戈<br>出自作品:`reverse 1999` |  |
 | yuuri hinuma | 氷沼悠理 |  |  |
 | hotaru shiomi | 汐见萤 | ![](https://creator-static.biligames.com/a384f1ded128788efb29c7dc31f51f879408c7d8b6d057bbcaeb332d4a4709bd.png)<br>出自作品:`bang dream` |  |
+| minamo madoka | 水面円香 | ![](https://static.wikia.nocookie.net/virtualyoutuber/images/6/68/Minamo_Madoka_Portrait.png)<br>日语：水面まどか<br>所属社团:`nijisanji` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
