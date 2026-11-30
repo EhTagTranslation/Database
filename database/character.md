@@ -2546,7 +2546,7 @@ example:
 | oozora subaru | 大空昴 | ![](https://hololive.hololivepro.com/wp-content/uploads/2020/06/Oozora-Subaru_pr-img_02.webp)<br>日语：大空 スバル<br>所属社团:`hololive` | [萌娘百科](https://zh.moegirl.org.cn/大空昴) |
 |  |  | GAMERS |  |
 | ookami mio | 大神澪 | ![](https://hololive.hololivepro.com/wp-content/uploads/2020/06/Ookami-Mio_pr-img_01.webp)<br>日语：大神 ミオ<br>所属社团:`hololive` | [萌娘百科](https://zh.moegirl.org.cn/大神澪) |
-| inugami korone | 戌神沁音 | 戌神沁音（戌神ころね／Inugami Korone）是从2019年4月13日在YouTube开始活动的`vtuber`，作为Gamers组所属业界团体hololive。<br>![](https://img.moegirl.org.cn/common/e/e3/InugamiKorone_idol.jpg) | [萌娘百科](https://zh.moegirl.org.cn/戌神沁音) |
+| inugami korone | 戌神沁音 | ![](https://hololive.hololivepro.com/wp-content/uploads/2020/06/Inugami-Korone_pr-img_02.png)<br>日语：戌神ころね<br>所属社团:`hololive` | [萌娘百科](https://zh.moegirl.org.cn/戌神沁音) |
 | nekomata okayu | 猫又小粥 | ![](https://static.wikia.nocookie.net/virtualyoutuber/images/1/19/Nekomata_Okayu_3D_model_pic_2.png)<br>日语：猫又おかゆ<br>所属社团`hololive` | [萌娘百科](https://zh.moegirl.org.cn/猫又小粥) (\*\*) |
 |  |  | 3期 |  |
 | usada pekora | 兔田佩克拉 | ![](https://static.wikia.nocookie.net/virtualyoutuber/images/0/06/Usada_Pekora_3D_Model_4.png)<br>日语：兎田ぺこら<br>所属社团`hololive` | [萌娘百科](https://zh.moegirl.org.cn/兔田佩克拉) |
