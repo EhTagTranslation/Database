@@ -10680,6 +10680,7 @@ example:
 | sofia sylphid | 苏菲亚·西尔芙 | ![](https://bkimg.cdn.bcebos.com/pic/0dd7912397dda144ad34e51f25eec7a20cf431ad285e)<br>出自作品:`izure saikyou no renkinjutsushi` |  |
 | yuzu edel | 柚子·爱德尔 | ![](https://bkimg.cdn.bcebos.com/pic/4bed2e738bd4b31c87010731d48f307f9e2f060852bd)<br>出自作品:`mahoutsukai ni narenakatta onnanoko no hanashi` |  |
 | juis kojika | 小鹿爵斯 | ![](https://static.wikia.nocookie.net/ensemble-stars/images/4/41/Juis_Kojika_7.png)<br>出自作品:`ensemble stars` |  |
+| mashu kuon | 久远舞珠 | ![](https://static.wikia.nocookie.net/ensemble-stars/images/c/cc/Mashu_Kuon_7.png)<br>出自作品:`ensemble stars` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
