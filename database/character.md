@@ -6799,7 +6799,7 @@ example:
 | hinata sakaguchi | 坂口日向 | ![](https://static.wikia.nocookie.net/tensei-shitara-slime-datta-ken/images/6/6a/Hinata_Anime.png)<br>所属作品：`tensei shitara slime datta ken`<br>十大圣人之一，神圣法皇国露贝利欧斯的法皇直属近卫团首席骑士兼任圣骑士团长，西方诸国最强人类。 | [萌娘百科](https://zh.moegirl.org.cn/坂口日向) |
 | luminous valentine | 露米娜丝·瓦伦丁 | ![](https://bkimg.cdn.bcebos.com/pic/9d82d158ccbf6c81800ae6162e6aa63533fa838bea8a)<br>所属作品：`tensei shitara slime datta ken` | [百度百科](https://baike.baidu.com/item/露米娜丝·瓦伦丁) |
 | sagiri ameno | 雨野狭雾 | ![](https://i.pixiv.cat/img-master/img/2025/10/04/00/03/48/135840279_p0_master1200.jpg)<br>所属作品：`yuragisou no yuuna-san` | [萌娘百科](https://zh.moegirl.org.cn/雨野狭雾) |
-| chisaki miyazaki | 宫崎千纱希 | 所属作品：`yuragisou no yuuna-san`<br>![](https://i.pixiv.cat/c/540x540_70/img-master/img/2024/08/16/00/00/18/121523885_p2_master1200.jpg) | [萌娘百科](https://zh.moegirl.org.cn/宫崎千纱希) |
+| chisaki miyazaki | 宫崎千纱希 | ![](https://ehgt.org/w/02/651/47135-2zfciqx8.webp)<br>所属作品：`yuragisou no yuuna-san` | [萌娘百科](https://zh.moegirl.org.cn/宫崎千纱希) |
 | witch | 魔女 | 所属作品：`goblin slayer`<br>![](https://i.pixiv.cat/c/540x540_70/img-master/img/2025/05/19/19/41/15/130587094_p1_master1200.jpg)<br>隶属边境小镇冒险者公会的银等级冒险者。 | [萌娘百科](https://zh.moegirl.org.cn/魔女%28哥布林杀手%29#) |
 | cow girl | 牧牛妹 | 所属作品：`goblin slayer`<br>![](https://i.pixiv.cat/c/540x540_70/img-master/img/2025/04/24/20/52/12/129656001_p1_master1200.jpg)<br>在哥布林杀手所寄宿的牧场工作的少女，也是他的青梅竹马。 | [萌娘百科](https://zh.moegirl.org.cn/牧牛妹) |
 | akane sakuramori | 樱森朱音 | ![](https://ami.animecharactersdatabase.com/uploads/chars/67712-477959271.png)<br>出自作品:`class no daikirai na joshi to kekkon suru koto ni natta.` |  |
