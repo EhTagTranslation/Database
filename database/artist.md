@@ -15922,6 +15922,7 @@ example:
 | nobu nyan | ノブ猫 |  |  |
 | fuuna | ふうな |  |  |
 | howdy | はうでぃ |  |  |
+| shirayama lin | 白山凛 |  |  |
 
 <!--TEMPLATE:
 |  |  |  |  |
