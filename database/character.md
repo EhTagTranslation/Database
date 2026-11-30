@@ -10687,6 +10687,7 @@ example:
 | mayuki kotobuki | 琴吹真雪 | ![](https://ehgt.org/w/02/806/06705-c933kwa5.webp)<br>出自作品:`seitokai ni mo ana wa aru` |  |
 | chao ho | 肇和 | ![](https://azurlane.netojuu.com/images/thumb/e/ee/Chao_Ho.png/1302px-Chao_Ho.png)<br>![](https://azurlane.netojuu.com/images/thumb/0/01/Chao_HoSummerWithoutBG.png/1218px-Chao_HoSummerWithoutBG.png)<br>出自作品:`azur lane` |  |
 | nacht | 娜哈特 | ![](https://hpgames.jp/dolphin-wave/assets/img/chara/nacht/img_chara.png)<br>出自作品:`dolphin wave` |  |
+| kohari sakimiya | 咲宫小针 | ![](https://ami.animecharactersdatabase.com/uploads/chars/41903-229010721.png)<br>出自作品:`dolphin wave` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
