@@ -10695,6 +10695,7 @@ example:
 | gigi murin | 琪琪·沐林 | ![](https://hololive.hololivepro.com/wp-content/uploads/2023/07/Gigi-Murin_pr-img_02.webp)<br>日语：ジジ・ムリン<br>所属社团:`hololive` |  |
 | hiodoshi ao | 火威青 | ![](https://hololive.hololivepro.com/wp-content/uploads/2024/10/Hiodoshi-Ao_pr-img_01_b.png)<br>所属社团:`hololive` |  |
 | mizumiya su | 水宫枢 | ![](https://hololive.hololivepro.com/wp-content/uploads/2023/09/Mizumiya-Su_pr-img_01_a.png)<br>日语：水宮枢<br>所属社团:`hololive` |  |
+| a-chan | 友人A | ![](https://hololive.hololivepro.com/wp-content/uploads/2023/09/Friend-A_pr-img_01.png)<br>日语：えーちゃん<br>所属社团:`hololive` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
