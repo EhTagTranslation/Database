@@ -10676,6 +10676,7 @@ example:
 | yuuri hinuma | 氷沼悠理 |  |  |
 | hotaru shiomi | 汐见萤 | ![](https://creator-static.biligames.com/a384f1ded128788efb29c7dc31f51f879408c7d8b6d057bbcaeb332d4a4709bd.png)<br>出自作品:`bang dream` |  |
 | minamo madoka | 水面円香 | ![](https://static.wikia.nocookie.net/virtualyoutuber/images/6/68/Minamo_Madoka_Portrait.png)<br>日语：水面まどか<br>所属社团:`nijisanji` |  |
+| shirasa ayane | 白砂绫音 | ![](https://static.wikia.nocookie.net/virtualyoutuber/images/e/e1/Shirasa_Ayane_Portrait.png)<br>日语：白砂あやね<br>所属社团:`nijisanji` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
