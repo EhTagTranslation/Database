@@ -7761,7 +7761,7 @@ example:
 | rion enomoto | 榎本凛音 | ![](https://lain.bgm.tv/r/400/pic/crt/l/67/cf/170093_crt_dd58q.jpg?r=1737640850)<br>所属作品：`danjo no yuujou wa seiritsu suru iya shinai` |  |
 | himari inuzuka | 犬冢日葵 | ![](https://lain.bgm.tv/r/400/pic/crt/l/87/3c/162565_crt_7b7WI.jpg?r=1733836812)<br>所属作品：`danjo no yuujou wa seiritsu suru iya shinai` |  |
 | rhein kraft | 莱茵力量 | ![](https://static.wikia.nocookie.net/umamusume/images/b/b1/Rhein_Kraft_%28Race%29.png)<br>所属作品：`uma musume pretty derby` |  |
-| muu muyu | Muu Muyu | ![](https://static.wikia.nocookie.net/virtualyoutuber/images/1/1a/Muu_Muyu.png)<br>所属社团：Hololive |  |
+| muu muyu | Muu Muyu | ![](https://static.wikia.nocookie.net/virtualyoutuber/images/1/1a/Muu_Muyu.png)<br>日语：むうむゆ<br>所属社团:Phase Connect |  |
 | hina kyan | 喜屋武飞夏 | ![](https://static.wikia.nocookie.net/okitsura/images/e/ea/Hina_Kyan.png)<br>所属作品：`okinawa de suki ni natta ko ga hougen sugite tsura sugiru` |  |
 | kotori shirakawa | 白河小鸟 | ![](https://dcre.bushiroadgames.com/wordpress/wp-content/themes/dcre_v1/assets/webp/common/character/img_character_kotori.webp)<br>所属作品：`da capo` |  |
 | minatsu amakase | 天枷美夏 | ![](https://t.vndb.org/ch/88/6088.jpg)<br>所属作品：`da capo`<br>动画《初音岛》系列登场的机器人角色，由天伽研究所研发的拥有人类意志的尖端人工智能。 |  |
