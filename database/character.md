@@ -6232,7 +6232,7 @@ example:
 | monarch | 君主 | 所属作品: `p:azur lane`<br>![](https://i2.hdslb.com/bfs/new_dyn/f09f4ec1b3a5cca1214b9e3dacc9121b262400697.png) | [BILIGAME WIKI](https://wiki.biligame.com/blhx/君主)<br>[维基百科（英语）](https://en.wikipedia.org/wiki/King_George_V-class_battleship_%281939%29)<br>[https://wiki.wargaming.net/en/Ship:Monarch](https://wiki.wargaming.net/en/Ship:Monarch) |
 | principal | 校长（出包王女） | ![](https://www.tbs.co.jp/anime/to-love-ru/04chara/images/chara_img10.jpg)<br>所属作品：`to love-ru` |  |
 | istina | 真理 |  | [萌娘百科](https://zh.moegirl.org.cn/真理%28明日方舟%29#) |
-| otonose kanade | 音乃濑奏 | 音乃濑奏（日语：音乃瀬奏／おとのせかなでOtonose Kanade）是一名于2023年9月4日开始活动的VTuber，隶属于日本hololive DEV\_IS旗下音乐团体『ReGLOSS』。<br>![](https://img.moegirl.org.cn/common/thumb/c/c2/OtonoseKanadeDebut.jpg/800px-OtonoseKanadeDebut.jpg) | [萌娘百科](https://zh.moegirl.org.cn/音乃濑奏) |
+| otonose kanade | 音乃濑奏 | ![](https://hololive.hololivepro.com/wp-content/uploads/2023/09/Otonose-Kanade_pr-img_01_a.png)<br>日语：音乃瀬奏<br>所属社团:`hololive` | [萌娘百科](https://zh.moegirl.org.cn/音乃濑奏) |
 | mayer | 梅尔 | ![](https://patchwiki.biligame.com/images/arknights/0/02/egmygx2ldx46l61xmxyms15pxrai8ka.png)<br>所属作品`p:arknights` | [萌娘百科](https://zh.moegirl.org.cn/梅尔%28明日方舟%29) |
 | shadowheart | 影心 | 游戏《博德之门3》的起源角色之一 |  |
 | sena juo | 十王星南 | ![](https://img.moegirl.org.cn/common/thumb/9/99/Imas_gakuen_cidol-jsna-3-000_1-full.png/520px-Imas_gakuen_cidol-jsna-3-000_1-full.png)<br>所属作品:`the idolmaster` | [萌娘百科](https://zh.moegirl.org.cn/十王星南) |
