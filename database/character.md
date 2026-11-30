@@ -10696,6 +10696,7 @@ example:
 | hiodoshi ao | 火威青 | ![](https://hololive.hololivepro.com/wp-content/uploads/2024/10/Hiodoshi-Ao_pr-img_01_b.png)<br>所属社团:`hololive` |  |
 | mizumiya su | 水宫枢 | ![](https://hololive.hololivepro.com/wp-content/uploads/2023/09/Mizumiya-Su_pr-img_01_a.png)<br>日语：水宮枢<br>所属社团:`hololive` |  |
 | a-chan | 友人A | ![](https://hololive.hololivepro.com/wp-content/uploads/2023/09/Friend-A_pr-img_01.png)<br>日语：えーちゃん<br>所属社团:`hololive` |  |
+| amagai ruka | 雨海露卡 | ![](https://static.wikia.nocookie.net/virtualyoutuber/images/4/45/Amagai_Ruka.png)<br>日语：雨海ルカ<br>所属团体：WeatherPlanet |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
