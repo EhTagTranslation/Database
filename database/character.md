@@ -9794,7 +9794,7 @@ example:
 | silica the s-rank mage | 西莉卡（S级法师） | ![](https://static.wikia.nocookie.net/tsuiho-shiromadoshi/images/9/94/Silica.png)<br>所属作品：`yuusha party wo tsuihou sareta shiromadoushi s-rank boukensha ni hirowareru` |  |
 | elena skalnikore | 艾莲娜·斯卡尼古尔 | ![](https://static.wikia.nocookie.net/handoreddo/images/f/fe/Hundred_Elena.jpg)<br>所属作品：`hundred`<br>日语：エレナ・スカルニコレ |  |
 | kobo kanaeru | 可波·卡娜埃露 | ![](https://static.wikia.nocookie.net/virtualyoutuber/images/4/43/Kobo_Kanaeru_3D_Model.png)<br>日语：こぼ・かなえる<br>所属社团：`hololive` |  |
-| irys | IRyS | ![](https://static.wikia.nocookie.net/virtualyoutuber/images/5/5b/IRyS_2022_Portrait.png)<br>所属社团：`hololive`<br>日语：アイリス |  |
+| irys | IRyS | ![](https://hololive.hololivepro.com/wp-content/uploads/2020/07/IRyS_pr-img_07.webp)<br>日语：アイリス<br>所属社团：`hololive` |  |
 | pavolia reine | 帕沃莉亚·蕾内 | ![](https://static.wikia.nocookie.net/virtualyoutuber/images/2/25/Pavolia_Reine_3D_Model.png)<br>日语：パヴォリア・レイネ<br>所属社团:`hololive` |  |
 | haanja | 哈安贾 | 所属作品：`sinisistar` |  |
 | yuu amami | 天海夕 | ![](https://static.wikia.nocookie.net/class-de-2banmeni-kawaii-onnanoko-to-tomodachi/images/9/98/Yuu_Amami_Anime.png)<br>日语：あまみゆう<br>出自作品：`p:class de 2-banme ni kawaii onnanoko to tomodachi ni natta` | [百度百科](https://baike.baidu.com/item/天海夕/62195006) \| [Fandom](https://kuranika.fandom.com/wiki/Yuu_Amami) |
