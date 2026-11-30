@@ -10689,6 +10689,7 @@ example:
 | nacht | 娜哈特 | ![](https://hpgames.jp/dolphin-wave/assets/img/chara/nacht/img_chara.png)<br>出自作品:`dolphin wave` |  |
 | kohari sakimiya | 咲宫小针 | ![](https://ami.animecharactersdatabase.com/uploads/chars/41903-229010721.png)<br>出自作品:`dolphin wave` |  |
 | helly lewis | 海莉·露易丝 | ![](https://static.wikia.nocookie.net/dolphin-wave/images/5/5c/HellyRenderHD.png)<br>出自作品:`dolphin wave` |  |
+| selena lewis | 瑟蕾娜·露易丝 | ![](https://ami.animecharactersdatabase.com/uploads/chars/41903-1360518954.png)<br>出自作品:`dolphin wave` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
