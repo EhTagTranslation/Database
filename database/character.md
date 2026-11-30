@@ -10673,7 +10673,7 @@ example:
 | mirio togata | 通行百万 |  |  |
 | thirty-seven | 37（赫尔墨斯之星） | ![](https://bkimg.cdn.bcebos.com/pic/4ec2d5628535e5dde711f083799db0efce1b9d16c46e)<br>出自作品:`reverse 1999` |  |
 | eagle | 小春雀儿 | ![](https://bkimg.cdn.bcebos.com/pic/0dd7912397dda144ad34411789e0c7a20cf431ad2845)<br>本名伊戈<br>出自作品:`reverse 1999` |  |
-| yuuri hinuma | 氷沼悠理 |  |  |
+| yuuri hinuma | 氷沼悠理 | ![](https://t.vndb.org/ch/62/24162.jpg)<br>出自作品:`moonlight omoide no hajimari` |  |
 | hotaru shiomi | 汐见萤 | ![](https://creator-static.biligames.com/a384f1ded128788efb29c7dc31f51f879408c7d8b6d057bbcaeb332d4a4709bd.png)<br>出自作品:`bang dream` |  |
 | minamo madoka | 水面円香 | ![](https://static.wikia.nocookie.net/virtualyoutuber/images/6/68/Minamo_Madoka_Portrait.png)<br>日语：水面まどか<br>所属社团:`nijisanji` |  |
 | shirasa ayane | 白砂绫音 | ![](https://static.wikia.nocookie.net/virtualyoutuber/images/e/e1/Shirasa_Ayane_Portrait.png)<br>日语：白砂あやね<br>所属社团:`nijisanji` |  |
