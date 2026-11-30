@@ -3075,6 +3075,7 @@ example:
 | ninja to gokudou | 忍者与极道 | ![](https://lain.bgm.tv/r/400/pic/cover/l/aa/68/539341_Vp64n.jpg)<br>日语：忍者と極道 |  |
 | servamp | 吸血鬼仆人 | ![](https://bkimg.cdn.bcebos.com/pic/d009b3de9c82d158ccbf81b4225c0ed8bc3eb135e425)<br>日语：SERVAMP‐サーヴァンプ‐ |  |
 | moonlight omoide no hajimari | MoonLight ～おもいでのはじまり～ |  |  |
+| izure saikyou no renkinjutsushi | 迟早是最强的炼金术师？ | ![](https://bkimg.cdn.bcebos.com/pic/6609c93d70cf3bc79f3dd55aab59ada1cd11728bfc76)<br>日语：いずれ最強の錬金術師？ |  |
 
 <!--TEMPLATE: 
 |  |  |  | [维基百科]() (*) |
