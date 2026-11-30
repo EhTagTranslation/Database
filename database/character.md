@@ -2539,7 +2539,7 @@ example:
 | shirakami fubuki | 白上吹雪 | ![](https://static.wikia.nocookie.net/virtualyoutuber/images/6/63/Shirakami_Fubuki_-_3D_Model_01-4.png)<br>日语：白上 フブキ<br>所属社团`hololive` | [萌娘百科](https://zh.moegirl.org.cn/白上吹雪) |
 | natsuiro matsuri | 夏色祭 | ![](https://hololive.hololivepro.com/wp-content/uploads/2020/06/Natsuiro-Matsuri_pr-img_01.webp)<br>日语：夏色 まつり<br>所属社团:`hololive` | [萌娘百科](https://zh.moegirl.org.cn/夏色祭) |
 |  |  | 2期 |  |
-| minato aqua | 凑阿库娅 | 湊 あくあ（みなと あくあ，Minato Aqua）是从属于hololive二期生的`vtuber`，2018年7月末开始活动。首个视频上传于8月8日。<br>![大亏哥](https://img.moegirl.org.cn/common/f/f8/Minato_Aqua.png) | [萌娘百科](https://zh.moegirl.org.cn/凑阿库娅) |
+| minato aqua | 凑阿库娅 | ![](https://hololive.hololivepro.com/wp-content/uploads/2023/09/Minato-Aqua_pr-img_01.png)<br>日语：湊 あくあ/みなと あくあ<br>所属社团:`hololive` | [萌娘百科](https://zh.moegirl.org.cn/凑阿库娅) |
 | murasaki shion | 紫咲诗音 | ![](https://static.wikia.nocookie.net/virtualyoutuber/images/4/44/Murasaki_Shion_3D_Model.png)<br>日语：紫咲 シオン<br>所属社团`hololive` | [萌娘百科](https://zh.moegirl.org.cn/紫咲诗音) |
 | nakiri ayame | 百鬼绫目 | ![](https://static.wikia.nocookie.net/virtualyoutuber/images/d/d6/Nakiri_Ayame_Full_Body.png)<br>日语：百鬼あやめ／なきりあやめ<br>所属社团`hololive` | [萌娘百科](https://zh.moegirl.org.cn/百鬼绫目) |
 | yuzuki choco | 癒月巧可 | 癒月巧可（癒月 ちょこ／Yuzuki Choco）是从2018年9月4日在YouTube开始活动的`vtuber`，所属业界团体hololive的二期生。<br>![巧可老师](https://img.moegirl.org.cn/common/6/60/Yuzuki_Choco.png) | [萌娘百科](https://zh.moegirl.org.cn/愈月巧可) |
