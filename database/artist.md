@@ -15921,6 +15921,7 @@ example:
 | kiryuuji ryuuji | 桐生寺リュウジ |  |  |
 | nobu nyan | ノブ猫 |  |  |
 | fuuna | ふうな |  |  |
+| howdy | はうでぃ |  |  |
 
 <!--TEMPLATE:
 |  |  |  |  |
