@@ -3076,6 +3076,7 @@ example:
 | servamp | 吸血鬼仆人 | ![](https://bkimg.cdn.bcebos.com/pic/d009b3de9c82d158ccbf81b4225c0ed8bc3eb135e425)<br>日语：SERVAMP‐サーヴァンプ‐ |  |
 | moonlight omoide no hajimari | MoonLight ～おもいでのはじまり～ |  |  |
 | izure saikyou no renkinjutsushi | 迟早是最强的炼金术师？ | ![](https://bkimg.cdn.bcebos.com/pic/6609c93d70cf3bc79f3dd55aab59ada1cd11728bfc76)<br>日语：いずれ最強の錬金術師？ |  |
+| magic maker | 异世界魔法的制作方法 | ![](https://bkimg.cdn.bcebos.com/pic/9922720e0cf3d7ca7bcbc1f5af46a9096b63f72403a4)<br>全名：魔法制造者 ~异世界魔法的制作方法~<br>日语：マジック・メイカー ～異世界魔法の作り方～ |  |
 
 <!--TEMPLATE: 
 |  |  |  | [维基百科]() (*) |
