@@ -10684,6 +10684,7 @@ example:
 | oboro shintou | 神刀胧 | ![](https://static.wikia.nocookie.net/yuragisou/images/1/1e/Oboro_full_appearance.png)<br>出自作品:`yuragisou no yuuna-san` |  |
 | tomomi isomura | 矶村和美 | ![](https://static.wikia.nocookie.net/fullmetalpanic/images/9/97/D24b712e68.jpg)<br>日语：磯村和美<br>出自作品:`full metal panic` |  |
 | gokusai kaibi | 狱彩海美 | ![](https://bkimg.cdn.bcebos.com/pic/8718367adab44aed065352b3bd1c8701a18bfb4c)<br>出自作品:`toaru project` |  |
+| mayuki kotobuki | 琴吹真雪 | ![](https://ehgt.org/w/02/806/06705-c933kwa5.webp)<br>出自作品:`seitokai ni mo ana wa aru` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
