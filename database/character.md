@@ -10691,7 +10691,7 @@ example:
 | helly lewis | 海莉·露易丝 | ![](https://static.wikia.nocookie.net/dolphin-wave/images/5/5c/HellyRenderHD.png)<br>出自作品:`dolphin wave` |  |
 | selena lewis | 瑟蕾娜·露易丝 | ![](https://ami.animecharactersdatabase.com/uploads/chars/41903-1360518954.png)<br>出自作品:`dolphin wave` |  |
 | wulfenite | 钼铅 | ![](https://bkimg.cdn.bcebos.com/pic/e850352ac65c103853437c5573488413b07ecb8023a8)<br>出自作品:`arknights` |  |
-| suzuna tsuzuri | 铃鸣缀 | ![](https://hololive.hololivepro.com/wp-content/uploads/2023/09/Suzuna-Tsuzuri_pr-img_01.webp)<br>所属社团:`hololive` |  |
+| suzuna tsuzuri | 铃鸣缀 | ![](https://hololive.hololivepro.com/wp-content/uploads/2023/09/Suzuna-Tsuzuri_pr-img_01.webp)<br>日语：鈴鳴つづり<br>所属社团:`hololive` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
