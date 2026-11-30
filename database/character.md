@@ -2553,7 +2553,7 @@ example:
 | uruha rushia | 润羽露西娅 | 润羽露西娅 （ 潤羽るしあ / Uruha Rushia）是一名从2019年7月18日在YouTube开始活动的`vtuber`，所属业界团体hololive的成员。<br>![](https://img.moegirl.org.cn/common/2/23/Uruharushia_idol.jpg) | [萌娘百科](https://zh.moegirl.org.cn/润羽露西娅) |
 | shiranui flare | 不知火芙蕾雅 | ![](https://static.wikia.nocookie.net/virtualyoutuber/images/e/e5/Shiranui_Flare_December_2021_Full_Body.png)<br>日语：不知火 フレア／しらぬい ふれあ<br>所属社团：`p:hololive` | [萌娘百科](https://zh.moegirl.org.cn/不知火芙蕾雅) |
 | shirogane noel | 白银诺艾尔 | ![](https://static.wikia.nocookie.net/virtualyoutuber/images/d/d3/Shirogane_Noel_3D_Model_3.png)<br>所属社团：`p:hololive` | [萌娘百科](https://zh.moegirl.org.cn/白银诺艾尔) |
-| houshou marine | 宝钟玛琳 | ![](https://ehgt.org/w/02/130/82353-cywwx7ra.webp)<br>所属社团：Hololive |  |
+| houshou marine | 宝钟玛琳 | ![](https://hololive.hololivepro.com/wp-content/uploads/2020/06/Houshou-Marine_pr-img_02.webp)<br>所属社团:`hololive` |  |
 |  |  | 4期 |  |
 | amane kanata | 天音彼方 | ![](https://hololive.hololivepro.com/wp-content/uploads/2024/07/Amane-Kanata_pr-img_02.png)<br>日语：天音かなた<br>所属团体：`hololive` | [YouTube](https://www.youtube.com/channel/UCZlDXzGoo7d44bwdNObFacg) \| [萌娘百科](https://zh.moegirl.org.cn/天音彼方) |
 | kiryu coco | 桐生可可 | ![](https://static.wikia.nocookie.net/virtualyoutuber/images/0/09/Kiryu_Coco_-_Portrait.png) |  |
