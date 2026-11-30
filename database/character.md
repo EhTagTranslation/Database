@@ -2529,7 +2529,7 @@ example:
 |  | ▼ hololive | 猴楼 live |  |
 |  |  | 0期 |  |
 | tokino sora | 时乃空 | ![](https://hololive.hololivepro.com/wp-content/uploads/2020/06/Tokino-Sora_pr-img_01.webp)<br>日语：ときのそら<br>所属社团：`hololive` | [萌娘百科](https://zh.moegirl.org.cn/时乃空) |
-| roboco | 萝卜子 | 萝卜子（ロボ子さん／Roboko-san）是从2018年3月4日在Youtube开始活动的`vtuber`，所属业界团体hololive的成员。<br>![高性能机器人](https://img.moegirl.org.cn/common/8/83/Roboko-san2.png) | [萌娘百科](https://zh.moegirl.org.cn/萝卜子) |
+| roboco | 萝卜子 | ![](https://hololive.hololivepro.com/wp-content/uploads/2020/06/Robocosan_pr-img_01.webp)<br>日语：ロボ子さん<br>所属社团:`hololive` | [萌娘百科](https://zh.moegirl.org.cn/萝卜子) |
 | sakura miko | 樱巫女 | 樱巫女（さくらみこ／Sakura Miko）是从2018年8月1日在YouTube开始活动的`vtuber`，所属业界团体hololive的成员。<br>![](https://img.moegirl.org.cn/common/1/10/SakuraMiko.png) | [萌娘百科](https://zh.moegirl.org.cn/樱巫女) |
 | hoshimachi suisei | 星街彗星 | ![](https://img.moegirl.org.cn/common/c/c8/HoshimatiSuisei.png)<br>日语：星街すいせい<br>所属社团`hololive` | [萌娘百科](https://zh.moegirl.org.cn/星街彗星) |
 |  |  | 1期 |  |
