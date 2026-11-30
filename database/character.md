@@ -6877,7 +6877,7 @@ example:
 | zenith | 杰尼斯 | 所属作品：`brave nine`<br>![](https://cdnimg-v2.gamekee.com/wiki2.0/images/w_981/h_1313/50118/497891/2025/0/21/509096.webp)<br>![](https://cdnimg-v2.gamekee.com/wiki2.0/images/w_537/h_1129/50118/497891/2025/6/2/505308.png) | [https://www.gamekee.com/zsca2/tj/603226.html](https://www.gamekee.com/zsca2/tj/603226.html) |
 | loen | 罗安 | ![](https://static.wikitide.net/browndust2wiki/thumb/d/db/Costume_003201.png/299px-Costume_003201.png)<br>所属作品：`brave nine` | [GAMEKEE](https://www.gamekee.com/zsca2/tj/621763.html) \| [Miraheze](https://browndust2.miraheze.org/wiki/Loen) |
 | liberta | 黎维塔 | 所属作品：`brave nine`<br>![](https://cdnimg-v2.gamekee.com/wiki2.0/images/w_450/h_1140/50118/43758/2025/1/6/893065.webp)<br>![](https://cdnimg-v2.gamekee.com/wiki2.0/images/w_545/h_1162/50118/497891/2025/2/13/795493.png) | [https://www.gamekee.com/zsca2/tj/646889.html](https://www.gamekee.com/zsca2/tj/646889.html) |
-| gouden leeuw | 金狮 | 所属作品：`azur lane`<br>隶属于郁金香王国的重巡洋舰，是一位充满母性魅力的成熟女性。<br>![](https://patchwiki.biligame.com/images/blhx/thumb/7/71/5jxjxkg61uqs3lv2fe3iw2wv3zqp4sy.jpg/525px-金狮立绘.jpg) | [BILIGAME WIKI](https://wiki.biligame.com/blhx/金狮) |
+| gouden leeuw | 金狮 | ![](https://azurlane.netojuu.com/images/5/51/Gouden_LeeuwWithoutBG.png)<br>![](https://azurlane.netojuu.com/images/thumb/f/f6/Gouden_LeeuwMaidWithoutBG.png/1378px-Gouden_LeeuwMaidWithoutBG.png)<br>所属作品：`azur lane` | [BILIGAME WIKI](https://wiki.biligame.com/blhx/金狮) |
 | sasha necron | 莎夏·涅库罗 | ![](https://static.wikia.nocookie.net/maou-gakuin/images/3/39/Sashaimg.png)<br>日语：サーシャ・ネクロン<br>所属作品：`maou gakuin no futekigousha` |  |
 | hikaru indo | 忌堂光 |  |  |
 | yoshiki tsujinaka | 辻中佳纪 |  |  |
