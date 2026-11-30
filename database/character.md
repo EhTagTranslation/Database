@@ -10693,6 +10693,7 @@ example:
 | wulfenite | 钼铅 | ![](https://bkimg.cdn.bcebos.com/pic/e850352ac65c103853437c5573488413b07ecb8023a8)<br>出自作品:`arknights` |  |
 | suzuna tsuzuri | 铃鸣缀 | ![](https://hololive.hololivepro.com/wp-content/uploads/2023/09/Suzuna-Tsuzuri_pr-img_01.webp)<br>日语：鈴鳴つづり<br>所属社团:`hololive` |  |
 | gigi murin | 琪琪·沐林 | ![](https://hololive.hololivepro.com/wp-content/uploads/2023/07/Gigi-Murin_pr-img_02.webp)<br>日语：ジジ・ムリン<br>所属社团:`hololive` |  |
+| hiodoshi ao | 火威青 | ![](https://hololive.hololivepro.com/wp-content/uploads/2024/10/Hiodoshi-Ao_pr-img_01_b.png)<br>所属社团:`hololive` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
