@@ -3074,7 +3074,7 @@ example:
 | yadamon | 小讨厌 | ![](https://lain.bgm.tv/r/400/pic/cover/l/69/c4/10561_A2gGI.jpg)<br>日语：ヤダモン |  |
 | ninja to gokudou | 忍者与极道 | ![](https://lain.bgm.tv/r/400/pic/cover/l/aa/68/539341_Vp64n.jpg)<br>日语：忍者と極道 |  |
 | servamp | 吸血鬼仆人 | ![](https://bkimg.cdn.bcebos.com/pic/d009b3de9c82d158ccbf81b4225c0ed8bc3eb135e425)<br>日语：SERVAMP‐サーヴァンプ‐ |  |
-| moonlight omoide no hajimari | MoonLight ～おもいでのはじまり～ |  |  |
+| moonlight omoide no hajimari | MoonLight ～回忆的开始～ | ![](https://t.vndb.org/cv.t/52/152252.jpg)<br>日语：MoonLight ～おもいでのはじまり～ |  |
 | izure saikyou no renkinjutsushi | 迟早是最强的炼金术师？ | ![](https://bkimg.cdn.bcebos.com/pic/6609c93d70cf3bc79f3dd55aab59ada1cd11728bfc76)<br>日语：いずれ最強の錬金術師？ |  |
 | magic maker | 异世界魔法的制作方法 | ![](https://bkimg.cdn.bcebos.com/pic/9922720e0cf3d7ca7bcbc1f5af46a9096b63f72403a4)<br>全名：魔法制造者 ~异世界魔法的制作方法~<br>日语：マジック・メイカー ～異世界魔法の作り方～ |  |
 
