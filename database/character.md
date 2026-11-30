@@ -8979,7 +8979,7 @@ example:
 | yawara naekawa | 苗川柔 | ![](https://static.wikia.nocookie.net/shine-post/images/c/c3/Yawara_game.webp)<br>所属作品：`shine post`<br>日语：なえかわ やわら |  |
 | alma | 阿尔玛 | ![](https://lain.bgm.tv/r/400/pic/crt/l/11/94/169868_crt_SZ4SV.jpg?r=1744945779)<br>所属作品：`alma-chan wa kazoku ni naritai`<br>日语：アルマ |  |
 | makina | 玛琪娜 | ![](https://lain.bgm.tv/r/400/pic/crt/l/58/58/183310_crt_0zg0U.jpg)<br>所属作品：`alma-chan wa kazoku ni naritai`<br>日语：マキナ |  |
-| kurumi mirai | 可露米·未来 | ![](https://lain.bgm.tv/r/400/pic/crt/l/30/bf/158504_crt_533Gu.jpg?r=1717038341)<br>所属作品：`mahoutsukai ni narenakatta onnanoko no hanashi` |  |
+| kurumi mirai | 可露米·未来 | ![](https://bkimg.cdn.bcebos.com/pic/8b82b9014a90f603738d30cf6a4ba41bb051f91947bb)<br>所属作品：`mahoutsukai ni narenakatta onnanoko no hanashi` |  |
 | minami suzuki | 美奈海·铃树 | ![](https://bkimg.cdn.bcebos.com/pic/622762d0f703918fa0ecca400264319759ee3c6d6ebd)<br>所属作品：`mahoutsukai ni narenakatta onnanoko no hanashi` |  |
 | rabu komakaze | 河驹风兰舞 | ![](https://static.wikia.nocookie.net/blue-archive/images/5/58/Rabu_Portrait.png)<br>所属作品：`blue archive` |  |
 | alma judikhali | 阿妮玛·尤迪卡雷 | ![](https://static.wikia.nocookie.net/talker/images/2/28/Alma_Judikhali_anime_design.png)<br>所属作品：`saikyou no shienshoku wajutsushi de aru ore wa sekai saikyou clan wo shitagaeru`<br>日语：アルマ・イウディカーレ | [Bangumi](https://bgm.tv/character/156048) |
