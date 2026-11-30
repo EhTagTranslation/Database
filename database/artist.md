@@ -15923,6 +15923,7 @@ example:
 | fuuna | ふうな |  |  |
 | howdy | はうでぃ |  |  |
 | shirayama lin | 白山凛 |  |  |
+| fuseya niwaka | 伏夜俄 |  |  |
 
 <!--TEMPLATE:
 |  |  |  |  |
