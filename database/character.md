@@ -9228,7 +9228,7 @@ example:
 | jill warrick | 吉尔·沃里克 | ![](https://static.wikia.nocookie.net/finalfantasy/images/8/84/FFXVI_Jill_Warrick.png)<br>所属作品：`final fantasy xvi` |  |
 | ramona flowers | 蕾蒙娜·花 | ![](https://static.wikia.nocookie.net/scottpilgrim/images/1/1f/Ramona_ScottPilgrimEX_Idle.gif)<br>所属作品：`scott pilgrim` |  |
 | ayano koura | 皇浦绫乃 | ![](https://static.wikia.nocookie.net/recreators/images/c/c9/Character_c11_img_01.png)<br>所属作品：`re creators`<br>日语：皇浦綾乃 |  |
-| koganei niko | 虎金妃笑虎 | ![](https://static.wikia.nocookie.net/virtualyoutuber/images/6/60/Koganei_Niko_Full_Body.png)<br>所属社团`hololive` |  |
+| koganei niko | 虎金妃笑虎 | ![](https://hololive.hololivepro.com/wp-content/uploads/2023/09/Koganei-Niko_pr-img_01_a.png)<br>所属社团`hololive` |  |
 | bouquet | 布凯‧拉 | ![](https://static.wikia.nocookie.net/bluedragon/images/9/9e/Blue-dragon-53ef20f10affd.png)<br>日语：ブーケ<br>所属作品：`blue dragon` |  |
 | zola | 左拉 | ![](https://static.wikia.nocookie.net/bluedragon/images/3/3f/Blue-Dragon_Zolaboxart_160w-1-.jpg)<br>日语：ゾラ<br>所属作品：`blue dragon` |  |
 | promeia | 普罗米娅 | ![](https://fastcdn.hoyoverse.com/content-v2/nap/163316/ae8fea3490c208e1ec5472225d95f9bc_8958211200051508612.png)<br>所属作品：`zenless zone zero` |  |
