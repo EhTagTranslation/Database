@@ -10678,6 +10678,7 @@ example:
 | minamo madoka | 水面円香 | ![](https://static.wikia.nocookie.net/virtualyoutuber/images/6/68/Minamo_Madoka_Portrait.png)<br>日语：水面まどか<br>所属社团:`nijisanji` |  |
 | shirasa ayane | 白砂绫音 | ![](https://static.wikia.nocookie.net/virtualyoutuber/images/e/e1/Shirasa_Ayane_Portrait.png)<br>日语：白砂あやね<br>所属社团:`nijisanji` |  |
 | sofia sylphid | 苏菲亚·西尔芙 | ![](https://bkimg.cdn.bcebos.com/pic/0dd7912397dda144ad34e51f25eec7a20cf431ad285e)<br>出自作品:`izure saikyou no renkinjutsushi` |  |
+| yuzu edel | 柚子·爱德尔 | ![](https://bkimg.cdn.bcebos.com/pic/4bed2e738bd4b31c87010731d48f307f9e2f060852bd)<br>出自作品:`mahoutsukai ni narenakatta onnanoko no hanashi` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
