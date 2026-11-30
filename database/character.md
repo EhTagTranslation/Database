@@ -6044,7 +6044,7 @@ example:
 | ohr | 光 | ![](https://cdnimg-v2.gamekee.com/wiki2.0/images/w_489/h_908/829/191981/2024/6/2/711028.png)神明十文字三人组之一。 | [Gamekee百科](https://www.gamekee.com/ba/607318.html) |
 | sof | 限 | ![](https://cdnimg-v2.gamekee.com/wiki2.0/images/w_381/h_893/829/191981/2024/6/2/334254.png)神明十文字三人组之一。 | [Gamekee百科](https://www.gamekee.com/ba/607320.html) |
 | gamma | 伽马 | ![](https://bkimg.cdn.bcebos.com/pic/86d6277f9e2f0708283860136977af99a9014c0854de?)<br>所属作品: `p:kage no jitsuryokusha ni naritakute` |  |
-| yuuna yunohana | 汤之花幽奈 | ![](https://i.pixiv.cat/c/540x540_70/img-master/img/2025/09/24/18/14/54/135485519_p1_master1200.jpg)<br>所属作品：`yuragisou no yuuna-san`<br>汤摇庄的女高中生地缚灵，不知道死了多少年了。在汤摇庄中年龄第二大，永远的16岁。 | [萌娘百科](https://zh.moegirl.org.cn/汤之花幽奈) |
+| yuuna yunohana | 汤之花幽奈 | ![](https://static.wikia.nocookie.net/all-worlds-alliance/images/b/ba/Chara_figure_yuna.png)<br>所属作品：`yuragisou no yuuna-san` | [萌娘百科](https://zh.moegirl.org.cn/汤之花幽奈) |
 | akari hoshizaki | 星咲明里 | ![](https://img.moegirl.org.cn/common/4/48/星咲_あかり.png)<br>所属作品: `p:ongeki` | [萌娘百科](https://zh.moegirl.org.cn/星咲明里) |
 | type-37 daika | 37式黛卡 | ![](https://static.wikia.nocookie.net/lastorigin/images/7/77/Daika_Skin_1.png)<br>出自作品:`last origin` | [Fandom](https://lastorigin.fandom.com/wiki/Daika) \| [NAMU](https://en.namu.wiki/w/37식%20다이카) |
 | kosuzu kachimachi | 徒町小铃 | ![](https://static.wikia.nocookie.net/love-live/images/2/2c/Kosuzu_Kachimachi_2026.png/revision/latest?cb=20260416143524)<br>徒町小铃（日语：徒町 小鈴，罗马字：Kachimachi Kosuzu）是企划《`love live hasunosora jogakuin school idol club`》及其衍生作品的登场角色。 | [萌娘百科](https://zh.moegirl.org.cn/徒町小铃) |
