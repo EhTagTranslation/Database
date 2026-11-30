@@ -2557,7 +2557,7 @@ example:
 |  |  | 4期 |  |
 | amane kanata | 天音彼方 | ![](https://hololive.hololivepro.com/wp-content/uploads/2024/07/Amane-Kanata_pr-img_02.png)<br>日语：天音かなた<br>所属团体：`hololive` | [YouTube](https://www.youtube.com/channel/UCZlDXzGoo7d44bwdNObFacg) \| [萌娘百科](https://zh.moegirl.org.cn/天音彼方) |
 | kiryu coco | 桐生可可 | ![](https://static.wikia.nocookie.net/virtualyoutuber/images/0/09/Kiryu_Coco_-_Portrait.png) |  |
-| tsunomaki watame | 角卷绵芽 | ![](https://static.miraheze.org/hololivewiki/0/05/Tsunomaki_Watame_-_Portrait_01.png) | [Fandom](https://virtualyoutuber.fandom.com/wiki/Tsunomaki_Watame) [hololive wiki](https://hololive.wiki/wiki/Tsunomaki_Watame) [萌娘百科](https://zh.moegirl.org.cn/角卷绵芽) |
+| tsunomaki watame | 角卷绵芽 | ![](https://hololive.hololivepro.com/wp-content/uploads/2020/06/Tsunomaki-Watame_pr-img_01.webp)<br>日语：角巻わため<br>所属社团:`hololive` | [Fandom](https://virtualyoutuber.fandom.com/wiki/Tsunomaki_Watame) [hololive wiki](https://hololive.wiki/wiki/Tsunomaki_Watame) [萌娘百科](https://zh.moegirl.org.cn/角卷绵芽) |
 | tokoyami towa | 常暗永远 | ![](https://hololive.hololivepro.com/wp-content/uploads/2020/06/Tokoyami-Towa_pr-img_02.webp)<br>所属社团：`hololive` | [维基百科](https://ja.wikipedia.org/wiki/常闇トワ)<br>[Towa Ch. 常闇トワ - youtube](https://www.youtube.com/channel/UC1uv2Oq6kNxgATlCiez59hw) |
 | himemori luna | 姬森璐娜 | ![](https://static.wikia.nocookie.net/virtualyoutuber/images/7/7d/Himemori_Luna_3D_Model_1.png)<br>日语：姫森ルーナ<br>所属社团`hololive` | [萌娘百科](https://zh.moegirl.org.cn/姬森璐娜) |
 |  | ▼ 未分类 |  |  |
