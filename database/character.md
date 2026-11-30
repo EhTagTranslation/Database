@@ -7711,7 +7711,7 @@ example:
 | amelia rosequartz | 艾蜜莉亚·罗丝寇兹 | ![](https://ehgt.org/w/02/271/96359-v4f6w48u.webp)<br>所属作品：`ansatsusha de aru ore no status ga yuusha yori mo akiraka ni tsuyoi no da ga` |  |
 | psylocke | 灵蝶 | ![](https://ehgt.org/w/01/943/51736-h4z7ktv0.webp)<br>所属作品：`x-men` |  |
 | jean grey | 琴格雷 | ![](https://ehgt.org/w/02/094/07355-cqttjs9j.webp)<br>所属作品：`x-men` |  |
-| todoroki hajime | 轰一 | ![](https://lain.bgm.tv/r/400/pic/crt/l/1a/3d/144489_crt_wJy85.jpg)<br>所属社团：Hololive<br>日文名：とどろき はじめ / 轟はじめ |  |
+| todoroki hajime | 轰一 | ![](https://hololive.hololivepro.com/wp-content/uploads/2023/09/Todoroki-Hajime_pr-img_01_a.webp)<br>日文名：とどろき はじめ / 轟はじめ<br>所属社团:`hololive` |  |
 | toki | 鸨 | ![](https://static.wikia.nocookie.net/kagura/images/e/e4/Toki.png)<br>所属作品：`senran kagura` |  |
 | natsumi obata | 小幡夏美 | ![](https://ehgt.org/w/02/056/48260-4h91leck.webp)<br>所属作品：`saimin seishidou`<br>小幡优衣的母亲。 |  |
 | yui obata | 小幡优衣 | 所属作品：`saimin seishidou` |  |
