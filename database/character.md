@@ -2537,7 +2537,7 @@ example:
 | aki rosenthal | 亚绮·罗森塔尔 | 亚绮·罗森塔尔（アキ・ローゼンタール／Aki Rosenthal）是从2018年6月8日在YouTube开始活动的`vtuber`，所属业界团体hololive的一期生。<br>![](https://img.moegirl.org.cn/common/4/44/Aki_Rosenthal.png) | [萌娘百科](https://zh.moegirl.org.cn/亚绮·罗森塔尔) |
 | akai haato | 赤井心 | ![](https://hololive.hololivepro.com/wp-content/uploads/2020/06/Akai-Haato_pr-img_01.webp)<br>日语：赤井 はあと<br>所属社团:`hololive` | [萌娘百科](https://zh.moegirl.org.cn/赤井心) |
 | shirakami fubuki | 白上吹雪 | ![](https://static.wikia.nocookie.net/virtualyoutuber/images/6/63/Shirakami_Fubuki_-_3D_Model_01-4.png)<br>日语：白上 フブキ<br>所属社团`hololive` | [萌娘百科](https://zh.moegirl.org.cn/白上吹雪) |
-| natsuiro matsuri | 夏色祭 | 夏色祭（夏色 まつり，Natsuiro Matsuri）是属于`hololive`一期生的`vtuber`，2018年6月开始活动。<br>![马自立](https://img.moegirl.org.cn/common/8/8a/Natsuiro_Matsuri.png) | [萌娘百科](https://zh.moegirl.org.cn/夏色祭) |
+| natsuiro matsuri | 夏色祭 | ![](https://hololive.hololivepro.com/wp-content/uploads/2020/06/Natsuiro-Matsuri_pr-img_01.webp)<br>日语：夏色 まつり<br>所属社团:`hololive` | [萌娘百科](https://zh.moegirl.org.cn/夏色祭) |
 |  |  | 2期 |  |
 | minato aqua | 凑阿库娅 | 湊 あくあ（みなと あくあ，Minato Aqua）是从属于hololive二期生的`vtuber`，2018年7月末开始活动。首个视频上传于8月8日。<br>![大亏哥](https://img.moegirl.org.cn/common/f/f8/Minato_Aqua.png) | [萌娘百科](https://zh.moegirl.org.cn/凑阿库娅) |
 | murasaki shion | 紫咲诗音 | ![](https://static.wikia.nocookie.net/virtualyoutuber/images/4/44/Murasaki_Shion_3D_Model.png)<br>日语：紫咲 シオン<br>所属社团`hololive` | [萌娘百科](https://zh.moegirl.org.cn/紫咲诗音) |
