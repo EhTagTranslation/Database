@@ -2534,7 +2534,7 @@ example:
 | hoshimachi suisei | 星街彗星 | ![](https://img.moegirl.org.cn/common/c/c8/HoshimatiSuisei.png)<br>日语：星街すいせい<br>所属社团`hololive` | [萌娘百科](https://zh.moegirl.org.cn/星街彗星) |
 |  |  | 1期 |  |
 | yozora mel | 夜空梅露 | 夜空梅露（夜空 メル／Yozora Mel）是从2018年5月13日在YouTube开始活动的`vtuber`（YouTube频道设立于2018年4月24日），所属业界团体hololive的一期生。<br>![](https://img.moegirl.org.cn/common/b/b6/YozoraMel.png) | [萌娘百科](https://zh.moegirl.org.cn/夜空梅露) |
-| aki rosenthal | 亚绮·罗森塔尔 | 亚绮·罗森塔尔（アキ・ローゼンタール／Aki Rosenthal）是从2018年6月8日在YouTube开始活动的`vtuber`，所属业界团体hololive的一期生。<br>![](https://img.moegirl.org.cn/common/4/44/Aki_Rosenthal.png) | [萌娘百科](https://zh.moegirl.org.cn/亚绮·罗森塔尔) |
+| aki rosenthal | 亚绮·罗森塔尔 | ![](https://hololive.hololivepro.com/wp-content/uploads/2020/06/Aki-Rosenthal_pr-img_02.webp)<br>日语：アキ・ローゼンタール<br>所属社团:`hololive` | [萌娘百科](https://zh.moegirl.org.cn/亚绮·罗森塔尔) |
 | akai haato | 赤井心 | ![](https://hololive.hololivepro.com/wp-content/uploads/2020/06/Akai-Haato_pr-img_01.webp)<br>日语：赤井 はあと<br>所属社团:`hololive` | [萌娘百科](https://zh.moegirl.org.cn/赤井心) |
 | shirakami fubuki | 白上吹雪 | ![](https://static.wikia.nocookie.net/virtualyoutuber/images/6/63/Shirakami_Fubuki_-_3D_Model_01-4.png)<br>日语：白上 フブキ<br>所属社团`hololive` | [萌娘百科](https://zh.moegirl.org.cn/白上吹雪) |
 | natsuiro matsuri | 夏色祭 | ![](https://hololive.hololivepro.com/wp-content/uploads/2020/06/Natsuiro-Matsuri_pr-img_01.webp)<br>日语：夏色 まつり<br>所属社团:`hololive` | [萌娘百科](https://zh.moegirl.org.cn/夏色祭) |
