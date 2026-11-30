@@ -10686,6 +10686,7 @@ example:
 | gokusai kaibi | 狱彩海美 | ![](https://bkimg.cdn.bcebos.com/pic/8718367adab44aed065352b3bd1c8701a18bfb4c)<br>出自作品:`toaru project` |  |
 | mayuki kotobuki | 琴吹真雪 | ![](https://ehgt.org/w/02/806/06705-c933kwa5.webp)<br>出自作品:`seitokai ni mo ana wa aru` |  |
 | chao ho | 肇和 | ![](https://azurlane.netojuu.com/images/thumb/e/ee/Chao_Ho.png/1302px-Chao_Ho.png)<br>![](https://azurlane.netojuu.com/images/thumb/0/01/Chao_HoSummerWithoutBG.png/1218px-Chao_HoSummerWithoutBG.png)<br>出自作品:`azur lane` |  |
+| nacht | 娜哈特 | ![](https://hpgames.jp/dolphin-wave/assets/img/chara/nacht/img_chara.png)<br>出自作品:`dolphin wave` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
