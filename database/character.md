@@ -7117,7 +7117,7 @@ example:
 | tsubaki miyajima | 宫岛椿 | ![](https://ehgt.org/w/01/976/42067-5jihl6qk.webp)<br>所属作品：`saimin seishidou` |  |
 | annerose vajra | 安妮洛兹·金刚 | ![](https://static.wikia.nocookie.net/taimanin/images/4/4e/Annerose_Vajra_2.png)<br>![](https://static.wikia.nocookie.net/taimanin/images/7/7e/Annerose_Vajra_Halloween.png)<br>![](https://static.wikia.nocookie.net/taimanin/images/a/a0/Annerose_Vajra_Bride.png)<br>出自作品:`koutetsu no majo annerose` |  |
 | kaoru shimizu | 清水熏 | ![](https://ehgt.org/w/02/005/46100-umeuv2yj.webp)<br>所属作品：`major` |  |
-| kikirara vivi | 绮绮罗罗薇薇 | ![](https://ehgt.org/w/02/015/03321-4rpo0s0a.webp)<br>所属团体：hololive<br>綺々羅々ヴィヴィ（Kikirara Vivi）是虚拟偶像团体holoilve DEV\_IS的成员，担任FLOW GLOW单元的美妆担当。 |  |
+| kikirara vivi | 绮绮罗罗薇薇 | ![](https://hololive.hololivepro.com/wp-content/uploads/2023/09/Kikirara-Vivi_pr-img_01_a.webp)<br>日语：綺々羅々ヴィヴィ<br>所属社团:`hololive` |  |
 | rena | 蕾娜·艾琳黛尔 | ![](https://ehgt.org/w/02/001/54667-5qr9vwio.webp)<br>所属作品：艾尔之光 |  |
 | yuu fujikura | 藤仓优 | ![](https://ehgt.org/w/02/103/14005-jwprbu0a.webp)<br>所属作品：`princess lover`<br>日语名：ふじくら ゆう |  |
 | seika houjouin | 凤条院圣华 | ![](https://ehgt.org/b6/4f/b64f876d64ebc9308de03fa17278d1e9a772cf66-7202220-1891-3000-png_250.jpg)<br>所属作品：`princess lover` |  |
