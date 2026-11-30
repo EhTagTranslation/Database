@@ -2550,7 +2550,7 @@ example:
 | nekomata okayu | 猫又小粥 | ![](https://static.wikia.nocookie.net/virtualyoutuber/images/1/19/Nekomata_Okayu_3D_model_pic_2.png)<br>日语：猫又おかゆ<br>所属社团`hololive` | [萌娘百科](https://zh.moegirl.org.cn/猫又小粥) (\*\*) |
 |  |  | 3期 |  |
 | usada pekora | 兔田佩克拉 | ![](https://static.wikia.nocookie.net/virtualyoutuber/images/0/06/Usada_Pekora_3D_Model_4.png)<br>日语：兎田ぺこら<br>所属社团`hololive` | [萌娘百科](https://zh.moegirl.org.cn/兔田佩克拉) |
-| uruha rushia | 润羽露西娅 | ![](https://static.wikia.nocookie.net/hololivevtuber/images/4/46/Uruha_Rushia_-_Full_Illustration_01.png)<br>日语：潤羽るしあ<br>所属社团:`hololive` | [萌娘百科](https://zh.moegirl.org.cn/润羽露西娅) |
+| uruha rushia | 润羽露西娅 | ![](https://static.wikia.nocookie.net/hololivevtuber/images/4/46/Uruha_Rushia_-_Full_Illustration_01.png)<br>日语：潤羽るしあ<br>所属社团:`hololive`<br>已转生。 | [萌娘百科](https://zh.moegirl.org.cn/润羽露西娅) |
 | shiranui flare | 不知火芙蕾雅 | ![](https://static.wikia.nocookie.net/virtualyoutuber/images/e/e5/Shiranui_Flare_December_2021_Full_Body.png)<br>日语：不知火 フレア／しらぬい ふれあ<br>所属社团：`p:hololive` | [萌娘百科](https://zh.moegirl.org.cn/不知火芙蕾雅) |
 | shirogane noel | 白银诺艾尔 | ![](https://static.wikia.nocookie.net/virtualyoutuber/images/d/d3/Shirogane_Noel_3D_Model_3.png)<br>所属社团：`p:hololive` | [萌娘百科](https://zh.moegirl.org.cn/白银诺艾尔) |
 | houshou marine | 宝钟玛琳 | ![](https://hololive.hololivepro.com/wp-content/uploads/2020/06/Houshou-Marine_pr-img_02.webp)<br>所属社团:`hololive` |  |
