@@ -10674,6 +10674,7 @@ example:
 | thirty-seven | 37（赫尔墨斯之星） | ![](https://bkimg.cdn.bcebos.com/pic/4ec2d5628535e5dde711f083799db0efce1b9d16c46e)<br>出自作品:`reverse 1999` |  |
 | eagle | 小春雀儿 | ![](https://bkimg.cdn.bcebos.com/pic/0dd7912397dda144ad34411789e0c7a20cf431ad2845)<br>本名伊戈<br>出自作品:`reverse 1999` |  |
 | yuuri hinuma | 氷沼悠理 |  |  |
+| hotaru shiomi | 汐见萤 | ![](https://creator-static.biligames.com/a384f1ded128788efb29c7dc31f51f879408c7d8b6d057bbcaeb332d4a4709bd.png)<br>出自作品:`bang dream` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
