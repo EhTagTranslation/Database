@@ -6115,7 +6115,7 @@ example:
 | ophelia | 奥菲利亚 | ![](https://static.wikia.nocookie.net/vivy-fluorite-eyes-song6914/images/c/c8/Ophelia_Anime_Design.png)<br>所属作品：`vivy fluorite eyes song` | [Fandom](https://vivy-fluorite-eyes-song.fandom.com/wiki/Ophelia) |
 | peri | 皮埃里 |  |  |
 | nyx | 尼克斯 | ![](https://static.wikia.nocookie.net/queensblade/images/0/05/Img_chara_nyx.png)<br>所属作品：`queens blade` | [Fandom](https://queensblade.fandom.com/wiki/Nyx) |
-| amatsuka uto | 天使兔跳 | 「天使うと（Amatsuka Uto）」，是`p:hololive`的一名`f:vtuber`。 |  |
+| amatsuka uto | 天使兔跳 | ![](https://static.wikia.nocookie.net/virtualyoutuber/images/3/34/Amatsuka_Uto.jpg)<br>日语：天使うと<br>个人势Vtuber |  |
 | aurora | 极光 \| 奥萝拉 | ①奥萝拉<br>![](https://static.wikia.nocookie.net/to-be-a-power-in-the-shadows/images/6/6f/Aurora_ANIME.png)<br>所属作品: `p:kage no jitsuryokusha ni naritakute`<br>————————<br>②极光，本名洛拉<br>![](https://patchwiki.biligame.com/images/arknights/9/96/6is2od48izfl7v1mfo22hg00182skuk.png)<br>所属作品`p:arknights` | [萌娘百科](https://zh.moegirl.org.cn/极光%28明日方舟%29) |
 | evelyn chevalier | 伊芙琳·舒瓦利耶 | ![](https://act-upload.mihoyo.com/nap-obc-indep/2025/02/04/15559334/84b1718e8b4c8c85322776c89bac039c_5603416352690327429.png?x-oss-process=image/format,webp)<br>所属作品：`zenless zone zero` | [萌娘百科](https://zh.moegirl.org.cn/伊芙琳·舒瓦利耶) |
 | aisha greyrat | 爱夏·格雷拉特 | ![](https://ehgt.org/w/02/035/56390-sjkre8kr.webp)<br>所属作品：`mushoku tensei` | [萌娘百科](https://zh.moegirl.org.cn/爱夏·格雷拉特) |
