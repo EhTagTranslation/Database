@@ -2587,7 +2587,7 @@ example:
 | leia rolando | 蕾娅·罗兰德 |  |  |
 | nami | 娜美 \| 唤潮鲛姬 | ①<br>![](https://static.wikia.nocookie.net/onepiece/images/4/48/Nami%27s_Wanted_Poster.png)<br>所属作品：`one piece`<br><br>②<br>![](https://patchwiki.biligame.com/images/lol/4/49/9g0g5c0u4xcsakgnmhvofpccf5i79i8.jpg)<br>唤潮鲛姬<br>所属作品：`league of legends` |  |
 | tashigi | 达斯琪 |  |  |
-| wang liu mei | 王留美 | ![](https://ehgt.org/w/02/052/37339-4b8hux2v.webp)<br>所属作品：`gundam 00`<br>作为社交名流活跃于金融界，其真实身份是国际秘密组织代理人，通过情报支持天人组织的活动。 |  |
+| wang liu mei | 王留美 | ![](https://gundam-official.com/media/002nd_c1d243af2d/002nd_c1d243af2d.png)<br>所属作品：`gundam 00` |  |
 | sage | 贤者 | 《勇者斗恶龙》游戏系列角色职业之一 |  |
 | merchant | 商人 | 《勇者斗恶龙》游戏系列角色职业之一 |  |
 | hero | 勇者 | 《勇者斗恶龙》游戏系列主角<br>![图](https://ehgt.org/92/62/926290a1ee2bb72f2aaa7cbfd8ffa68870e1e1f3-274238-819-999-jpg_l.jpg) |  |
