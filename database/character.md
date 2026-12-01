@@ -2410,7 +2410,7 @@ example:
 | sayaka miyata | 宫田纱耶香 |  |  |
 | non toyoguchi | 丰口浓 |  |  |
 |  | ▼ 火影忍者 |  |  |
-| fourth raikage | 四代目雷影 | ![](https://static.wikia.nocookie.net/glad-you-came/images/d/de/A_%28Fourth_Raikage%29.png)<br>出自作品：`p:naruto`<br><br>四代雷影（四代目雷影）是由岸本齐史所创作的漫画《火影忍者》及其衍生作品的登场角色。 | [萌娘百科](https://zh.moegirl.org.cn/四代雷影) |
+| fourth raikage | 四代目雷影 | ![](https://bkimg.cdn.bcebos.com/pic/91ef76c6a7efce1b9d162b773105e4deb48f8c54cf4b)<br>出自作品：`p:naruto` | [萌娘百科](https://zh.moegirl.org.cn/四代雷影) |
 | sakura haruno | 春野樱 | ![](https://static.wikia.nocookie.net/naruto/images/3/30/Sakura_Part_I.png)<br>春野櫻（春野サクラ，Haruno Sakura）又名宇智波櫻（Uchiha Sakura）<br>所属作品：`naruto` | [萌娘百科](https://zh.moegirl.org.cn/春野樱) \| [Fandom](https://naruto.fandom.com/zh/wiki/春野櫻) |
 | sasuke uchiha | 宇智波佐助 | ![](https://thumbsnap.com/i/cJaNQvy5.jpg)<br>宇智波佐助（日语：うちは サスケ）是岸本齐史创作的漫画《火影忍者》及其衍生作品的登场角色。<br>港译为“內輪佐助”。 | [萌娘百科](https://zh.moegirl.org.cn/宇智波佐助) |
 | tsunade | 纲手 | ![](https://static.wikia.nocookie.net/all-worlds-alliance/images/5/5a/8-83829_senju-tsunade-random-pinterest-boruto-and-naruto-png.png)<br>日语：綱手（つなで）<br>出自作品:`naruto` |  |
