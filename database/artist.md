@@ -2579,7 +2579,7 @@ example:
 | kayumidome | かゆみ止め |  |  |
 | naha 78 | ナハ78 |  |  |
 | getsuyou yasumi. | 月曜休み。 |  |  |
-| arumamai ayuka plus | 在誠舞あゆか+ |  | [X](https://x.com/ArumaAyu) [pixiv](https://www.pixiv.net/users/6754627) |
+| arumamai ayuka plus | 在誠舞あゆか+ | 当前Pixiv用户名: あるま | [X](https://x.com/aruma_ayu_3rd) \| [X](https://x.com/aruma_no_souko) \| [pixiv](https://www.pixiv.net/users/6754627) |
 | take calcium | 竹刈シウム |  | [pixiv](https://www.pixiv.net/users/16832991) |
 | aritsuno | 有角 |  | [X](https://x.com/aritsuno) [pixiv](https://www.pixiv.net/users/2290795) |
 | shinova | シノバ | ![シノバ头像](https://i.jpg.dog/file/jpg-dog/7f400326ad632e0d12aeed88c7c09927.jpg) | [X](https://x.com/shnva06ka) [pixiv](https://www.pixiv.net/users/12296581) [个人网站](https://shnva.tumblr.com) |
