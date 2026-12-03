@@ -10698,6 +10698,7 @@ example:
 | a-chan | 友人A | ![](https://hololive.hololivepro.com/wp-content/uploads/2023/09/Friend-A_pr-img_01.png)<br>日语：えーちゃん<br>所属社团:`hololive` |  |
 | amagai ruka | 雨海露卡 | ![](https://static.wikia.nocookie.net/virtualyoutuber/images/4/45/Amagai_Ruka.png)<br>日语：雨海ルカ<br>所属团体：WeatherPlanet |  |
 | suoming | 锁暝 | ![](https://bkimg.cdn.bcebos.com/pic/b21c8701a18b87d6277fe1797a553f381f30e924571d)<br>出自作品:`wuthering waves` |  |
+| saika magoichi | 杂贺孙一 |  |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
