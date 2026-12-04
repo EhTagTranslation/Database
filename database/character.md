@@ -10701,6 +10701,7 @@ example:
 | saika magoichi | 杂贺孙一 |  |  |
 | abby | 阿比 | ![](https://patchwiki.biligame.com/images/ap/thumb/e/e9/cxokcb1ekyw11dc9jyswoqe8u9nmne0.png/1740px-Tex_icon_hero_get_107003.png)<br>出自作品:`azur promilia` |  |
 | metsa | 米砂 | ![](https://patchwiki.biligame.com/images/ap/thumb/7/71/478mjciilnmrx4o51wwxt1pghft9lbt.png/1740px-Tex_icon_hero_get_107002.png)<br>出自作品:`azur promilia` |  |
+| shalle ensys | 夏儿·恩希斯 | ![](https://patchwiki.biligame.com/images/ap/thumb/f/fa/n1jmp8e88n2mcyo2bfxkxedqmkxxlap.png/1740px-Tex_icon_hero_get_109002.png)<br>出自作品:`azur promilia` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
