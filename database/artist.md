@@ -195,7 +195,7 @@ example:
 | kohaku. | こはく。 |  |  |
 | kousaka jun | 香坂纯 |  |  |
 | gerotan | げろたん |  |  |
-| kozakura kumaneko | 小樱クマネコ |  |  |
+| kozakura kumaneko | 小桜クマネコ |  |  |
 | distance | DISTANCE |  |  |
 | kawaraya a-ta | 瓦屋A太 |  |  |
 | usou | 雨草 |  |  |
