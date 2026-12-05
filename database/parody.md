@@ -205,7 +205,7 @@ example:
 | strike witches | 强袭魔女 | ![](https://ehgt.org/bb/a8/bba849df4c0a42e8ab77ffc2041c965d36d9a2d9-927736-777-1087-jpg_l.jpg) |  |
 | kemono friends | 兽娘动物园 | 动物朋友、动物好友、兽娘动物园<br>![](https://ehgt.org/a2/bd/a2bda88699f5537b84ac994d8a9cbbfccc022b86-1281172-860-1220-jpg_l.jpg) | [萌娘百科](https://zh.moegirl.org.cn/兽娘动物园) [维基百科](https://zh.wikipedia.org/wiki/動物朋友) |
 | league of legends | 英雄联盟 | ![](https://patchwiki.biligame.com/resources/assets/images/logo/logo_lol.png?t=2025112910&v=76)<br>《英雄联盟》（League of Legends，简称LOL）是由美国拳头游戏（Riot Games）开发、中国内地由腾讯游戏代理运营的英雄对战MOBA竞技网游。 |  |
-| kill la kill | 斩服少女 | ![](https://ehgt.org/f7/0b/f70b27bfb73bf24bbd6dcc263614962e457a17fd-2131451-3350-4746-jpg_l.jpg) |  |
+| kill la kill | 斩服少女 | ![](https://bkimg.cdn.bcebos.com/pic/42166d224f4a20a44623a689e20a8f22720e0cf37a7e)<br>日语：キルラキル |  |
 | dagashi kashi | 粗点心战争 | ![](https://ehgt.org/e1/fc/e1fce571fe182145db09d2b073f73f73cc91d3d1-1071761-1280-720-png_l.jpg) |  |
 | street fighter | 街头霸王 | ![](https://upload.wikimedia.org/wikipedia/zh/e/e9/Street_Fighter_Logo.png)<br>《街头霸王》是由日本CAPCOM公司于1987年推出的格斗游戏系列。 |  |
 |  | ▼Type-Moon 系列 |  |  |
