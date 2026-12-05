@@ -15927,6 +15927,7 @@ example:
 | goliath harada | ゴライアス原田 | 重口画师 | [pixiv](https://www.pixiv.net/users/35129336) \| [FANBOX](https://www.fanbox.cc/@gora0303150) |
 | kyoukei | 狂鶏 |  |  |
 | uncow | 暗稿 |  |  |
+| shinogiri zun | 忍桐ずん |  |  |
 
 <!--TEMPLATE:
 |  |  |  |  |
