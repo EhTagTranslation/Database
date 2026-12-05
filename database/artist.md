@@ -15925,6 +15925,7 @@ example:
 | shirayama lin | 白山凛 |  |  |
 | fuseya niwaka | 伏夜俄 |  |  |
 | goliath harada | ゴライアス原田 | 重口画师 | [pixiv](https://www.pixiv.net/users/35129336) \| [FANBOX](https://www.fanbox.cc/@gora0303150) |
+| kyoukei | 狂鶏 |  |  |
 
 <!--TEMPLATE:
 |  |  |  |  |
