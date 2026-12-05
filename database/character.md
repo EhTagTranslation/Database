@@ -2726,7 +2726,7 @@ example:
 | melda deitz | 梅尔达·狄兹 |  |  |
 | yuki mori | 森雪 | ![](https://ehgt.org/w/01/653/53213-ngltay17.webp)<br>所属作品：`space battleship yamato` |  |
 | ainz ooal gown | 安兹·乌尔·恭 |  |  |
-| albedo | 雅儿贝德 \| 阿贝多 | 1.雅儿贝德（日语：アルベド 英语：albedo）所属作品:`p:overlord`<br>是丸山くがね所创作的小说《OVERLORD》及其衍生作品的登场角色。<br>![](https://img.moegirl.org.cn/common/7/78/L9MpVFj.jpg)<br>2.阿贝多（英语：albedo）所属作品:`p:genshin impact`<br>是由米哈游研发的游戏《原神》及其衍生作品的登场角色。<br>![](https://img.moegirl.org.cn/common/b/bf/阿贝多.png) | 1.[萌娘百科](https://zh.moegirl.org.cn/雅儿贝德)<br>2.[萌娘百科](https://zh.moegirl.org.cn/阿贝多) |
+| albedo | 雅儿贝德 \| 阿贝多 | ①雅儿贝德<br>![](https://static.wikia.nocookie.net/overlordmaruyama/images/c/c6/Albedo_Anime_Updated.png)<br>日语：アルベド<br>所属作品:`p:overlord`<br>——————————<br>②阿贝多<br>![](https://static.wikia.nocookie.net/p__/images/d/dd/Albedo_Infobox.png)<br>所属作品:`p:genshin impact` | [雅儿贝德](https://zh.moegirl.org.cn/雅儿贝德)<br>[阿贝多](https://zh.moegirl.org.cn/阿贝多) |
 | aura bella fiora | 亚乌菈·贝拉·菲欧拉 |  |  |
 | clementine | 克莱门汀 |  |  |
 | mare bello fiore | 马雷·贝罗·菲欧雷 |  |  |
