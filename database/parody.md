@@ -545,7 +545,7 @@ example:
 | ragnarok online | 仙境传说 |  |  |
 | no more heroes | 英雄不再 |  |  |
 | akuma no riddle | 恶魔之谜 |  |  |
-| overlord | 不死者之王 |  |  |
+| overlord | 不死者之王 | ![](https://bkimg.cdn.bcebos.com/pic/32fa828ba61ea8d35ece4157980a304e241f58f0)<br>日语：オーバーロード |  |
 | full ani | Fullani | 全动画脱衣麻将 |  |
 | full metal panic | 全金属狂潮 |  |  |
 | fullmetal alchemist | 钢之炼金术师 | ![](https://thumbsnap.com/i/mHE58JV5.jpg)<br>《钢之炼金术师》（日语：鋼の錬金術師），简称钢炼（ハガレン），是日本漫画家荒川弘创作的日本漫画作品，于2001年8月开始连载，2010年6月完结。本作先后于2003年及2009年被改编为电视动画《钢之炼金术师》（2003年版本）和《钢之炼金术师 FULLMETAL ALCHEMIST》，漫画和动画均受到欢迎。 | [萌娘百科](https://zh.moegirl.org.cn/钢之炼金术师) |
