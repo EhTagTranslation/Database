@@ -15929,6 +15929,7 @@ example:
 | uncow | 暗稿 |  |  |
 | shinogiri zun | 忍桐ずん |  |  |
 | panda ekisu | パンダエキス |  |  |
+| bavarois-bass | ババロアバス |  |  |
 
 <!--TEMPLATE:
 |  |  |  |  |
