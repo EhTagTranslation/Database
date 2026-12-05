@@ -15928,6 +15928,7 @@ example:
 | kyoukei | 狂鶏 |  |  |
 | uncow | 暗稿 |  |  |
 | shinogiri zun | 忍桐ずん |  |  |
+| panda ekisu | パンダエキス |  |  |
 
 <!--TEMPLATE:
 |  |  |  |  |
