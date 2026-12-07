@@ -9433,7 +9433,7 @@ example:
 | shiori yumeoji | 梦大路栞 | ![](https://static.wikia.nocookie.net/revuestarlight/images/0/08/Shiori_Yumeoji_Revue_Outfit.png)<br>日语：夢大路 栞<br>所属作品：`shoujo kageki revue starlight` |  |
 | siro | 电脑少女小白 | 电脑少女小白（Dennou Shojo Siro）是日本最早也是最具代表性的虚拟YouTuber（VTuber）之一。她也常被称为“小白”或代号“46”，在2019年播出的VTuber群像番剧《VIRTUALSAN - LOOKING》中担任主要角色。--来自谷歌AI预览 |  |
 | hikari minowa | 三轮光 | ![](https://static.wikia.nocookie.net/aikatsu/images/a/aa/螢幕快照_2014-07-12_下午04.30.48.png/revision/latest?cb=20180813150851)<br>所属作品：`aikatsu` | [萌娘百科](https://zh.moegirl.org.cn/三轮光) |
-| shigure kosaka | 香坂时雨 | ![](https://bkimg.cdn.bcebos.com/pic/63d0f703918fa0ec08fa744ad7ce4eee3d6d55fb6d78)<br>出自作品:`historys strongest disciple kenichi` | [Fandom](https://kenichi.fandom.com/wiki/Shigure_Kōsaka) \| [萌娘百科](https://zh.moegirl.org.cn/香坂时雨) |
+| shigure kosaka | 香坂时雨 | ![](https://bkimg.cdn.bcebos.com/pic/63d0f703918fa0ec08fa744ad7ce4eee3d6d55fb6d78)<br>出自作品:`historys strongest disciple kenichi` | [百度百科](https://baike.baidu.com/item/香坂时雨/8313951) \| [萌娘百科](https://zh.moegirl.org.cn/香坂时雨) |
 | haru endou | 圆堂晴 | ![](https://static.wikia.nocookie.net/inazuma-eleven/images/7/7e/Endou_Haru.png)<br>日语：円堂 ハル<br>所属作品：`inazuma eleven` |  |
 | ema hinata | 日向绘麻 | ![](https://static.wikia.nocookie.net/aikatsu-friends/images/a/a3/Charaimg_ema.png/revision/latest?cb=20180329151555)<br>所属作品:`aikatsu friends` | [萌娘百科](https://zh.moegirl.org.cn/日向绘麻) |
 | maika chouno | 蝶乃舞花 | ![](https://static.wikia.nocookie.net/aikatsu-friends/images/6/6c/Charaimg_maika02.png/revision/latest?cb=20190408003239)<br>所属作品:`aikatsu friends` | [萌娘百科](https://zh.moegirl.org.cn/蝶乃舞花) |
