@@ -89,7 +89,7 @@ example:
 |  | ==== 技术 > 移除原因 > 半移除 ==== |  |  |
 | compilation | 汇编 | 该图库是不允许在一起的作品的汇编。 |  |
 | incomplete | 缺页 | 作品不完整，尤其是缺少[核心内容](https://ehwiki.org/wiki/Expunging#Superior_Versions)。不用于还在连载中的作品。 |  |
-| missing cover | 缺封面 |  |  |
+| missing cover | 缺封面 | 图库缺少封面，且该封面可从原始套图、官方宣传网站或网上商店获取。该图库可能因有补全封面的版本而被[替换移除](https://ehwiki.org/wiki/Expunging#Superior_Versions)。<br>发起替换前，强烈建议先私信上传者，请其补上封面。 |  |
 | out of order | 顺序错乱 | 内容没有按顺序排列。 |  |
 | sample | 样本 | 完整作品的免费分发样品。表明该图库可以由一个更完整的版本替换（除非是位于 [DNP 列表](https://forums.e-hentai.org/index.php?showtopic=19797)的作品）。 |  |
 | scanmark | 扫描水印 | 由扫描者/译者/上色者添加的水印。如果存在，将被无水印版本替换。不应与第三方添加的`watermarked`混淆。不应与作者添加的水印混淆。 |  |
