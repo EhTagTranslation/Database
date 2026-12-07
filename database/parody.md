@@ -375,7 +375,7 @@ example:
 | darkstalkers | 恶魔战士 |  |  |
 | x-men | X战警 |  |  |
 | x-men evolution | X战警：进化 |  |  |
-| ichigo 100 | 草莓100% | ![](https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2508805347.webp)<br>《草莓100%》是日本漫画家河下水希创作的校园恋爱喜剧漫画 |  |
+| ichigo 100 | 草莓100% | ![](https://bkimg.cdn.bcebos.com/pic/d01373f082025aafa40f734b64bbbc64034f79f0acaf)<br>日语：いちご100% | [百度百科](https://baike.baidu.com/item/草莓100%25/68756) |
 | tonari no kaibutsu-kun | 邻座的怪同学 |  |  |
 | danganronpa | 弹丸论破 | ![](https://lain.bgm.tv/r/400/pic/cover/l/bf/46/56093_I1uEu.jpg)<br>![](https://lain.bgm.tv/r/400/pic/cover/l/db/9a/158415_mzDLd.jpg) |  |
 | koutetsujou no kabaneri | 甲铁城的卡巴内利 |  |  |
