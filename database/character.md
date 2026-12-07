@@ -4663,7 +4663,7 @@ example:
 | arisu sakayanagi | 坂柳有栖 | ![](https://static.wikia.nocookie.net/youkoso-jitsuryoku-shijou-shugi-no-kyoushitsu-e/images/2/2d/Arisu_Sakayanagi_LN_visual.png)<br>所属作品：`youkoso jitsuryoku shijou shugi no kyoushitsu e` | [萌娘百科](https://zh.moegirl.org.cn/坂柳有栖) |
 | griseo | 格蕾修 | ![](https://act-upload.mihoyo.com/bh3-wiki/2023/11/01/50494840/cb83545dd0df2c2b7ff0d6ef9196f85e_762604071459129379.png)<br>![](https://uploadstatic.mihoyo.com/bh3-wiki/2022/05/17/50494840/5e5239f4aab3d1661826bacc88e6c4f5_2641902326925515464.gif)<br>所属作品：`honkai gakuen` | [萌娘百科](https://zh.moegirl.org.cn/格蕾修) |
 | melina | 梅琳娜 | 梅琳娜（英语：Melina）是由FromSoftware开发，万代南梦宫娱乐发行的动作角色扮演游戏《艾尔登法环》中的登场角色。<br>![](https://img.moegirl.org.cn/common/0/06/艾尔登法环梅琳娜.jpg) | [萌娘百科](https://zh.moegirl.org.cn/梅琳娜%28艾尔登法环%29#) |
-| hinoa | 火芽 | ![](https://static.wikia.nocookie.net/monsterhunter/images/d/d4/MHRise-Hinoa_Render_001.png)<br>出自作品:`monster hunter`：崛起 | [萌娘百科](https://zh.moegirl.org.cn/火芽) |
+| hinoa | 火芽 | ![](https://static.wikia.nocookie.net/monsterhunter/images/d/d4/MHRise-Hinoa_Render_001.png)<br>日语：ヒノエ<br>出自作品:`monster hunter`：崛起 | [萌娘百科](https://zh.moegirl.org.cn/火芽) |
 | implacable | 怨仇 | 所属作品：`azur lane`<br>![](https://i2.hdslb.com/bfs/new_dyn/c8a60be7e607463eadd89d8b535defce262400697.png)<br>其原型是英国海军的怨仇号航空母舰（HMS\_Implacable\_(R86)）。 | [萌娘百科](https://zh.moegirl.org.cn/碧蓝航线:怨仇) |
 | asuma sarutobi | 猿飞阿斯玛 |  |  |
 | mizuki akiyama | 晓山瑞希 | ![晓山瑞希](https://cdn.donmai.us/720x720/18/b6/18b697409421ec8ba7cc5d8dfd28fd7f.webp)<br>出自作品：`p:project sekai`<br><br>世界计划中的角色之一，属于乐团“25时，Nightcord见”。 | [萌娘百科](https://zh.moegirl.org.cn/晓山瑞希) |
