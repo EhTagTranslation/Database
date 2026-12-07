@@ -1034,7 +1034,7 @@ example:
 | dragon age | 龙腾世纪 |  |  |
 | nyan koi | 猫愿三角恋 |  |  |
 | another lady innocent | Front Innocent |  | [Bangumi](https://bgm.tv/subject/3206) [维基百科（日语）](https://ja.wikipedia.org/wiki/フロントイノセント) |
-| historys strongest disciple kenichi | 史上最强弟子兼一 |  |  |
+| historys strongest disciple kenichi | 史上最强弟子兼一 | ![](https://bkimg.cdn.bcebos.com/smart/9f510fb30f2442a7d9339bbcad1aba4bd11373f0a42b-bkimg-process,v_1,rw_624,rh_252,maxl_1249)<br>日语：史上最強の弟子ケンイチ | [百度百科](https://baike.baidu.com/item/史上最强弟子兼一/29155) |
 | growlanser | 梦幻骑士 |  |  |
 | kono bijutsubu ni wa mondai ga aru | 这个美术社大有问题！ | 《这个美术社大有问题！》（日语：この美術部には問題がある！）是由いみぎむる创作的一部漫画，并有动画等衍生作品。 |  |
 | seikon no qwaser | 圣痕炼金士 | ![](https://lain.bgm.tv/r/400/pic/cover/l/69/50/3479_WG3cc.jpg)<br>![](https://lain.bgm.tv/r/400/pic/cover/l/5c/41/10565_LyAlC.jpg)<br>圣痕炼金士（日语：聖痕のクェイサー）是吉野弘幸原作、佐藤健悦作画的校园格斗漫画，在《Champion RED》连载中并改编成动画。 |  |
