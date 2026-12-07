@@ -4663,7 +4663,7 @@ example:
 | arisu sakayanagi | 坂柳有栖 | ![](https://static.wikia.nocookie.net/youkoso-jitsuryoku-shijou-shugi-no-kyoushitsu-e/images/2/2d/Arisu_Sakayanagi_LN_visual.png)<br>所属作品：`youkoso jitsuryoku shijou shugi no kyoushitsu e` | [萌娘百科](https://zh.moegirl.org.cn/坂柳有栖) |
 | griseo | 格蕾修 | ![](https://act-upload.mihoyo.com/bh3-wiki/2023/11/01/50494840/cb83545dd0df2c2b7ff0d6ef9196f85e_762604071459129379.png)<br>![](https://uploadstatic.mihoyo.com/bh3-wiki/2022/05/17/50494840/5e5239f4aab3d1661826bacc88e6c4f5_2641902326925515464.gif)<br>所属作品：`honkai gakuen` | [萌娘百科](https://zh.moegirl.org.cn/格蕾修) |
 | melina | 梅琳娜 | 梅琳娜（英语：Melina）是由FromSoftware开发，万代南梦宫娱乐发行的动作角色扮演游戏《艾尔登法环》中的登场角色。<br>![](https://img.moegirl.org.cn/common/0/06/艾尔登法环梅琳娜.jpg) | [萌娘百科](https://zh.moegirl.org.cn/梅琳娜%28艾尔登法环%29#) |
-| hinoa | 火芽 | 火芽登场于Capcom出品游戏系列《怪物猎人系列》中的《怪物猎人 崛起》。<br><br>负责调配村庄任务的接待员。<br><br>有个担任集会所接待员的双胞胎妹妹。<br><br>温柔善良，总是笑眯眯的，犹如太阳般照耀着村庄。<br><br>她的笑容能够照亮整个遭受灾祸的炎火村。<br><br>常常对成为新手猎人的主角（烈焰）施以援手，关系好得就像家人一般。<br><br>特别喜欢村里的名产“兔团子”，总爱往茶馆跑。<br><br>村庄的任务都由接待员火芽负责介绍。 | [萌娘百科](https://zh.moegirl.org.cn/火芽) |
+| hinoa | 火芽 | ![](https://static.wikia.nocookie.net/monsterhunter/images/d/d4/MHRise-Hinoa_Render_001.png)<br>出自作品:`monster hunter`：崛起 | [萌娘百科](https://zh.moegirl.org.cn/火芽) |
 | implacable | 怨仇 | 所属作品：`azur lane`<br>![](https://i2.hdslb.com/bfs/new_dyn/c8a60be7e607463eadd89d8b535defce262400697.png)<br>其原型是英国海军的怨仇号航空母舰（HMS\_Implacable\_(R86)）。 | [萌娘百科](https://zh.moegirl.org.cn/碧蓝航线:怨仇) |
 | asuma sarutobi | 猿飞阿斯玛 |  |  |
 | mizuki akiyama | 晓山瑞希 | ![晓山瑞希](https://cdn.donmai.us/720x720/18/b6/18b697409421ec8ba7cc5d8dfd28fd7f.webp)<br>出自作品：`p:project sekai`<br><br>世界计划中的角色之一，属于乐团“25时，Nightcord见”。 | [萌娘百科](https://zh.moegirl.org.cn/晓山瑞希) |
