@@ -10716,6 +10716,7 @@ example:
 | kozue fukuga | 福贺梢 | ![](https://bkimg.cdn.bcebos.com/pic/b2de9c82d158ccbf6c816488b585ab3eb13533faeb49)<br>出自作品:`fx senshi kurumi-chan` |  |
 | kaori koga | 古河香织 | ![](https://ami.animecharactersdatabase.com/images%20of/Kaori%20Furukawa/from/My%20Girlfriends%20Friend/uploads/chars/67712-2009708537.png)<br>出自作品:`kanojo no tomodachi` |  |
 | tomoko yoshioka | 吉冈智子 | ![](https://ami.animecharactersdatabase.com/uploads/chars/67712-408617602.png)<br>出自作品:`kanojo no tomodachi` |  |
+| yukine mizumori | 水守雪音 | ![](https://static.wikia.nocookie.net/magiex/images/4/41/Magicalexplorer-chara-yukine-anime.png)<br>出自作品:`magical explorer` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
