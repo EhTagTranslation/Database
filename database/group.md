@@ -14432,6 +14432,7 @@ example:
 | osiris pictures | オシリスピクチャーズ |  |  |
 | nemunoya | ねむのや |  |  |
 | lesson wonder | れっすんわんだ |  |  |
+| nyuntaro shouten | にゅんたろ商店 |  |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
