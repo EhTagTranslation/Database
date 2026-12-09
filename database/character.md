@@ -10718,6 +10718,7 @@ example:
 | tomoko yoshioka | 吉冈智子 | ![](https://ami.animecharactersdatabase.com/uploads/chars/67712-408617602.png)<br>出自作品:`kanojo no tomodachi` |  |
 | yukine mizumori | 水守雪音 | ![](https://static.wikia.nocookie.net/magiex/images/4/41/Magicalexplorer-chara-yukine-anime.png)<br>出自作品:`magical explorer` |  |
 | louisa falmel | 露易莎·法尔梅尔 | ![](https://bkimg.cdn.bcebos.com/pic/77c6a7efce1b9d16fdfa95b0c883a38f8c5495eece97)<br>日语：ルイーザ・ファルメル<br>出自作品:`sekai saikyou no kouei` |  |
+| kyouka igarashi | 五十岚镜花 | ![](https://bkimg.cdn.bcebos.com/pic/a2cc7cd98d1001e9390106e083536cec54e737d13995)<br>日语：キョウカ イガラシ<br>出自作品:`sekai saikyou no kouei` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
