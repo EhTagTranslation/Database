@@ -10711,6 +10711,7 @@ example:
 | margaret els | 玛格丽特·艾尔斯 | ![](https://static.wikia.nocookie.net/chiifuyo/images/0/08/Margaret_Ells.png)<br>日语：マーガレット・エルス<br>出自作品:`tsuihou sareta cheat fuyo majutsushi` |  |
 | urara unrinin | 云林院乌拉拉 | ![](https://static.wikia.nocookie.net/blue-archive/images/a/aa/Urara_Portrait.png)<br>日语：雲林院ウララ<br>出自作品:`blue archive` |  |
 | desscaras | 黛丝卡菈思 | ![](https://static.wikia.nocookie.net/bullet-of-magic/images/e/e7/Desscaras_Infobox.png)<br>日语：デスカラス<br>出自作品:`madan no ichi` |  |
+| rin sawaki | 佐胁凛 | ![](https://bkimg.cdn.bcebos.com/pic/0bd162d9f2d3572c11dfb5ff784f742762d0f70365d9)<br>日语：佐脇凛<br>出自作品:`dandadan` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
