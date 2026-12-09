@@ -3079,6 +3079,7 @@ example:
 | magic maker | 异世界魔法的制作方法 | ![](https://bkimg.cdn.bcebos.com/pic/9922720e0cf3d7ca7bcbc1f5af46a9096b63f72403a4)<br>全名：魔法制造者 ~异世界魔法的制作方法~<br>日语：マジック・メイカー ～異世界魔法の作り方～ |  |
 | azur promilia | 蓝色星原:旅谣 | ![](https://bkimg.cdn.bcebos.com/pic/b812c8fcc3cec3fdfc03c86a8ed0c33f8794a4c2892e)<br>上海蛮啾网络科技研发并运营的二次元开放世界捉宠游戏，简称“蓝原”。 |  |
 | tensei shita daiseijo wa seijo de aru koto wo hitakakusu | 转生了的大圣女，拼死隐瞒自己身为圣女的身份 | ![](https://bkimg.cdn.bcebos.com/pic/42166d224f4a20a446239785130f8f22720e0cf37a79)<br>日语：転生した大聖女は、聖女であることをひた隠す | [百度百科](https://baike.baidu.com/item/转生了的大圣女，拼死隐瞒自己身为圣女的身份/67529785) |
+| tsuihou sareta cheat fuyo majutsushi | 被流放的开挂魔术师讴歌随心所欲第二人生 | ![](https://bkimg.cdn.bcebos.com/pic/a8ec8a13632762d0f7030dead7b11ffa513d2697686a)<br>日语：追放されたチート付与魔術師は気ままなセカンドライフを謳歌する |  |
 
 <!--TEMPLATE: 
 |  |  |  | [维基百科]() (*) |
