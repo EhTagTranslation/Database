@@ -10706,6 +10706,7 @@ example:
 | morpheus | 莫菲丝 \| 墨菲斯 | ①<br>![](https://patchwiki.biligame.com/images/arknights/b/b4/iw7gd5lrya3irszq72ipjict0l7dnmc.png)<br>所属作品:`arknights`<br>赤石英雄大莫老师<br><br>②<br>所属作品:`the matrix`<br>墨菲斯（Morpheus）是电影《黑客帝国：矩阵重启》中的角色，该角色本体为承载尼奥前搭档莫菲斯记忆的程序代码，在第六次矩阵革命升级中担任要员，负责将尼奥与崔妮蒂从矩阵中解放。 | ①[莫菲丝](https://wiki.biligame.com/arknights/莫菲丝)<br>②[墨菲斯](https://baike.baidu.com/item/墨菲斯/61834050) |
 | cirucci sanderwicci | 缇鲁蒂·桑达薇琪 | ![](https://static.wikia.nocookie.net/villains/images/a/ac/Bleach_TYBW_Cirucci_Sanderwicci_Render.webp)<br>出自作品:`bleach` | [百度百科](https://baike.baidu.com/item/缇鲁蒂·桑达薇琪/8895380) |
 | fia ruud | 菲娅·鲁德 | ![](https://static.wikia.nocookie.net/a-tale-of-the-secret-saint/images/3/37/Fia_Ruud.png)<br>出自作品:`tensei shita daiseijo wa seijo de aru koto wo hitakakusu` |  |
+| elma willrose | 艾尔玛·维尔罗兹 | ![](https://static.wikia.nocookie.net/isekai/images/e/e1/Elma.png)<br>日语：エルマ・ウィルローズ<br>出自作品:`mezametara saikyou soubi to uchuusenmochi` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
