@@ -15931,6 +15931,7 @@ example:
 | panda ekisu | パンダエキス |  |  |
 | bavarois-bass | ババロアバス |  |  |
 | kanieda | かにえだ |  | [pixiv](https://www.pixiv.net/users/36604026) \| [X(全年龄)](https://x.com/mitemorau) \| [X(BL)](https://x.com/kanitakaeda) \| [X(R18)](https://x.com/takaaani) |
+| nyuntarou | にゅん太郎 |  |  |
 
 <!--TEMPLATE:
 |  |  |  |  |
