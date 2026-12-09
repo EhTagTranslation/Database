@@ -207,7 +207,7 @@ example:
 | tanlines | 晒痕 | 浅浅的可见的线，通常来自衣服，由日光浴导致。不得与`dark skin`混淆。<br>![图](# "https://ehgt.org/e8/e8/e8e84e887aae3d27b78b7e1d9531c7bda453b5dd-1178193-1200-1694-jpg_l.jpg") |  |
 |  | === 身体 > 体重 === |  |  |
 | anorexic | 瘦骨嶙峋 | 体重过轻，以至于皮肤凹陷、骨骼结构可见。 |  |
-| bbm | 胖男人 | 胖男人，必须要有腹部褶皱。<br>![胖大叔赛高！](# "https://ehgt.org/f2/c7/f2c77d7e82dc41acec57a2d13d792698383aa38a-1711399-1307-1950-png_l.jpg") |  |
+| bbm | 大码美男 | 胖男人，必须要有腹部褶皱。<br>![胖大叔赛高！](# "https://ehgt.org/f2/c7/f2c77d7e82dc41acec57a2d13d792698383aa38a-1711399-1307-1950-png_l.jpg") |  |
 | ssbbm | 超级胖男人 | 宽比高长的男性。需要`bbm`标签。 |  |
 | weight gain | 体重增加 | 通过摄取食物而变得更胖，极有可能成为`bbm`。不应与`inflation`混淆。 |  |
 |  | == 头部 == |  |  |
