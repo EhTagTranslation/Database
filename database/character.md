@@ -10707,6 +10707,7 @@ example:
 | cirucci sanderwicci | 缇鲁蒂·桑达薇琪 | ![](https://static.wikia.nocookie.net/villains/images/a/ac/Bleach_TYBW_Cirucci_Sanderwicci_Render.webp)<br>出自作品:`bleach` | [百度百科](https://baike.baidu.com/item/缇鲁蒂·桑达薇琪/8895380) |
 | fia ruud | 菲娅·鲁德 | ![](https://static.wikia.nocookie.net/a-tale-of-the-secret-saint/images/3/37/Fia_Ruud.png)<br>出自作品:`tensei shita daiseijo wa seijo de aru koto wo hitakakusu` |  |
 | elma willrose | 艾尔玛·维尔罗兹 | ![](https://static.wikia.nocookie.net/isekai/images/e/e1/Elma.png)<br>日语：エルマ・ウィルローズ<br>出自作品:`mezametara saikyou soubi to uchuusenmochi` |  |
+| lily flambert | 莉莉·法兰贝尔 | ![](https://static.wikia.nocookie.net/chiifuyo/images/b/b8/Lily_Flambert.png)<br>日语：リリィ・フラムベル<br>出自作品:`tsuihou sareta cheat fuyo majutsushi` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
