@@ -10708,6 +10708,7 @@ example:
 | fia ruud | 菲娅·鲁德 | ![](https://static.wikia.nocookie.net/a-tale-of-the-secret-saint/images/3/37/Fia_Ruud.png)<br>出自作品:`tensei shita daiseijo wa seijo de aru koto wo hitakakusu` |  |
 | elma willrose | 艾尔玛·维尔罗兹 | ![](https://static.wikia.nocookie.net/isekai/images/e/e1/Elma.png)<br>日语：エルマ・ウィルローズ<br>出自作品:`mezametara saikyou soubi to uchuusenmochi` |  |
 | lily flambert | 莉莉·法兰贝尔 | ![](https://static.wikia.nocookie.net/chiifuyo/images/b/b8/Lily_Flambert.png)<br>日语：リリィ・フラムベル<br>出自作品:`tsuihou sareta cheat fuyo majutsushi` |  |
+| margaret els | 玛格丽特·艾尔斯 | ![](https://static.wikia.nocookie.net/chiifuyo/images/0/08/Margaret_Ells.png)<br>日语：マーガレット・エルス<br>出自作品:`tsuihou sareta cheat fuyo majutsushi` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
