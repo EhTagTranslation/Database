@@ -3081,6 +3081,7 @@ example:
 | tensei shita daiseijo wa seijo de aru koto wo hitakakusu | 转生了的大圣女，拼死隐瞒自己身为圣女的身份 | ![](https://bkimg.cdn.bcebos.com/pic/42166d224f4a20a446239785130f8f22720e0cf37a79)<br>日语：転生した大聖女は、聖女であることをひた隠す | [百度百科](https://baike.baidu.com/item/转生了的大圣女，拼死隐瞒自己身为圣女的身份/67529785) |
 | tsuihou sareta cheat fuyo majutsushi | 被流放的开挂魔术师讴歌随心所欲第二人生 | ![](https://bkimg.cdn.bcebos.com/pic/a8ec8a13632762d0f7030dead7b11ffa513d2697686a)<br>日语：追放されたチート付与魔術師は気ままなセカンドライフを謳歌する |  |
 | madan no ichi | 魔男伊奇 | ![](https://bkimg.cdn.bcebos.com/pic/b999a9014c086e061d95a4165a536cf40ad162d95d60)<br>日语：魔男のイチ |  |
+| kanojo no tomodachi | 女友的朋友 | ![](https://ehgt.org/w/02/558/31648-tni59yn2.webp)<br>作者：じゅら<br>日语：彼女の友達 |  |
 
 <!--TEMPLATE: 
 |  |  |  | [维基百科]() (*) |
