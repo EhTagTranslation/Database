@@ -3083,6 +3083,7 @@ example:
 | madan no ichi | 魔男伊奇 | ![](https://bkimg.cdn.bcebos.com/pic/b999a9014c086e061d95a4165a536cf40ad162d95d60)<br>日语：魔男のイチ |  |
 | kanojo no tomodachi | 女友的朋友 | ![](https://ehgt.org/w/02/558/31648-tni59yn2.webp)<br>作者：じゅら<br>日语：彼女の友達 |  |
 | sekai saikyou no kouei | 世界最强后卫 ～迷宫国的新人探索者～ | ![](https://bkimg.cdn.bcebos.com/pic/0dd7912397dda144ad3468f090eac7a20cf431ad2866)<br>日语：世界最強の後衛 ～迷宮国の新人探索者～ |  |
+| reiwa no dara-san | 令和妖神斑小姐 | ![](https://bkimg.cdn.bcebos.com/pic/0824ab18972bd40735fa51576ad589510fb30f24a35f)<br>日语：令和のダラさん |  |
 
 <!--TEMPLATE: 
 |  |  |  | [维基百科]() (*) |
