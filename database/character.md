@@ -10720,6 +10720,7 @@ example:
 | louisa falmel | 露易莎·法尔梅尔 | ![](https://bkimg.cdn.bcebos.com/pic/77c6a7efce1b9d16fdfa95b0c883a38f8c5495eece97)<br>日语：ルイーザ・ファルメル<br>出自作品:`sekai saikyou no kouei` |  |
 | kyouka igarashi | 五十岚镜花 | ![](https://bkimg.cdn.bcebos.com/pic/a2cc7cd98d1001e9390106e083536cec54e737d13995)<br>日语：キョウカ イガラシ<br>出自作品:`sekai saikyou no kouei` |  |
 | gordia | 格尔黛 | ![](https://bkimg.cdn.bcebos.com/pic/f9dcd100baa1cd11728b4faf1d4fdffcc3cec2fd87b5)<br>出自作品:`wuthering waves` |  |
+| kaoru misogiya | 三十木谷薰 | ![](https://bkimg.cdn.bcebos.com/pic/c9fcc3cec3fdfc039245a7fb96629094a4c27d1e8879)<br>日语：みそぎやかおる<br>出自作品:`reiwa no dara-san` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
