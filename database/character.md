@@ -10721,6 +10721,7 @@ example:
 | kyouka igarashi | 五十岚镜花 | ![](https://bkimg.cdn.bcebos.com/pic/a2cc7cd98d1001e9390106e083536cec54e737d13995)<br>日语：キョウカ イガラシ<br>出自作品:`sekai saikyou no kouei` |  |
 | gordia | 格尔黛 | ![](https://bkimg.cdn.bcebos.com/pic/f9dcd100baa1cd11728b4faf1d4fdffcc3cec2fd87b5)<br>出自作品:`wuthering waves` |  |
 | kaoru misogiya | 三十木谷薰 | ![](https://bkimg.cdn.bcebos.com/pic/c9fcc3cec3fdfc039245a7fb96629094a4c27d1e8879)<br>日语：みそぎやかおる<br>出自作品:`reiwa no dara-san` |  |
+| panam palmer | 帕南·帕尔默 | 《赛博朋克2077》中的角色，通过完成特定任务可触发好感度系统。 |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
