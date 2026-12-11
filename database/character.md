@@ -10737,6 +10737,7 @@ example:
 | umise yotsuha | 海妹四叶 | ![](https://static.wikia.nocookie.net/virtualyoutuber/images/0/0d/Umise_Yotsuha_-_Full_Body_Idol_Outfit_Transparent.png)<br>所属社团:`nijisanji` |  |
 | frankensteins monster | 弗兰肯斯坦 |  |  |
 | nurse harrow | 亥芮护士 | ![](https://cdn.deadlock.wiki/thumb/Nurse_Harrow_Render.png/416px-Nurse_Harrow_Render.png)<br>出自作品:`deadlock` |  |
+| selimiye | 塞利米耶 | ![](https://azurlane.netojuu.com/images/thumb/6/65/SelimiyeRPGWithoutBG.png/1211px-SelimiyeRPGWithoutBG.png)<br>出自作品:`azur lane` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
