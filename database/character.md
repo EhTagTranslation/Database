@@ -10724,6 +10724,7 @@ example:
 | panam palmer | 帕南·帕尔默 | ![](https://bkimg.cdn.bcebos.com/pic/241f95cad1c8a786c91723902252de3d70cf3ac7faa0)<br>出自作品:`cyberpunk` |  |
 | judy alvarez | 朱迪·阿尔瓦雷兹 | ![](https://bkimg.cdn.bcebos.com/pic/adaf2edda3cc7cd98d107276d459363fb80e7bec3b51)<br>出自作品:`cyberpunk` |  |
 | barasuishou | 蔷薇水晶 | ![](https://bkimg.cdn.bcebos.com/pic/e1fe9925bc315c6034a85471f5ecdc1349540823d9a2)<br>日语：ばらすいしょう<br>出自作品:`rozen maiden` |  |
+| morenn | 莫丽恩 | 出自作品:`the witcher` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
