@@ -10738,6 +10738,7 @@ example:
 | frankensteins monster | 弗兰肯斯坦 |  |  |
 | nurse harrow | 亥芮护士 | ![](https://cdn.deadlock.wiki/thumb/Nurse_Harrow_Render.png/416px-Nurse_Harrow_Render.png)<br>出自作品:`deadlock` |  |
 | selimiye | 塞利米耶 | ![](https://azurlane.netojuu.com/images/thumb/6/65/SelimiyeRPGWithoutBG.png/1211px-SelimiyeRPGWithoutBG.png)<br>出自作品:`azur lane` |  |
+| ingraham | 英格拉罕 | ![](https://azurlane.netojuu.com/images/thumb/1/10/IngrahamWithoutBG.png/1350px-IngrahamWithoutBG.png)<br>出自作品:`azur lane` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
