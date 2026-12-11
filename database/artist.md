@@ -15935,6 +15935,7 @@ example:
 | chomolungma sanmyaku | チョモランマ山脈 |  |  |
 | date ren | 伊達レン |  |  |
 | geki-sum | ゲキサム |  |  |
+| ushigon | ウシゴン |  |  |
 
 <!--TEMPLATE:
 |  |  |  |  |
