@@ -942,7 +942,7 @@ example:
 | virtua fighter | VR战士 |  |  |
 | muscle bomber | 摔跤霸王 |  |  |
 | aria | 水星领航员 |  |  |
-| rozen maiden | 蔷薇少女 |  |  |
+| rozen maiden | 蔷薇少女 | ![](https://bkimg.cdn.bcebos.com/pic/4d086e061d950a7b02088274058d75d9f2d3572c6374)<br>日文：ローゼンメイデン |  |
 | soulcalibur | 魂之系列 |  |  |
 | empowered | Empowered |  |  |
 | parasite eve | 寄生前夜 |  |  |
