@@ -10725,6 +10725,7 @@ example:
 | judy alvarez | 朱迪·阿尔瓦雷兹 | ![](https://bkimg.cdn.bcebos.com/pic/adaf2edda3cc7cd98d107276d459363fb80e7bec3b51)<br>出自作品:`cyberpunk` |  |
 | barasuishou | 蔷薇水晶 | ![](https://bkimg.cdn.bcebos.com/pic/e1fe9925bc315c6034a85471f5ecdc1349540823d9a2)<br>日语：ばらすいしょう<br>出自作品:`rozen maiden` |  |
 | morenn | 莫丽恩 | 出自作品:`the witcher` |  |
+| matsurika nagamori | 永守茉莉花 | ![](https://bkimg.cdn.bcebos.com/pic/810a19d8bc3eb13533fad749e643bfd3fd1f4034eeb6)<br>出自作品:`hanaori-san wa tensei shite mo kenka ga shitai` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
