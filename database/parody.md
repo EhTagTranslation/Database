@@ -432,7 +432,7 @@ example:
 | kino no tabi | 奇诺之旅 |  |  |
 | infinite ryvius | 无限的未知 |  |  |
 | machine robo | 天威勇士 |  |  |
-| rage of bahamut | 巴哈姆特之怒 |  |  |
+| rage of bahamut | 巴哈姆特之怒 | ![](https://bkimg.cdn.bcebos.com/pic/bf096b63f6246b602f799ad6e3f81a4c510fa218) |  |
 | kono naka ni hitori imouto ga iru | 三人行必有我妹 | ![](https://lain.bgm.tv/r/400/pic/cover/l/ad/52/41028_WRhd0.jpg)<br>日语：この中に1人、妹がいる! |  |
 | sailor moon | 美少女战士 | ![](https://ehgt.org/w/01/884/74360-jlvhk3l7.webp)<br>《美少女战士》是武内直子创作的一部魔法少女变身类漫画，并有动画、真人电视剧等衍生作品。漫画于1992年-1997年在讲谈社漫画月刊《なかよし》上连载。漫画旧版共18卷，新装版为12卷+短篇集2卷。 | [萌娘百科](https://zh.moegirl.org.cn/美少女战士) |
 | dog days | 犬勇者物语 |  |  |
