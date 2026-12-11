@@ -10726,6 +10726,7 @@ example:
 | barasuishou | 蔷薇水晶 | ![](https://bkimg.cdn.bcebos.com/pic/e1fe9925bc315c6034a85471f5ecdc1349540823d9a2)<br>日语：ばらすいしょう<br>出自作品:`rozen maiden` |  |
 | morenn | 莫丽恩 | 出自作品:`the witcher` |  |
 | matsurika nagamori | 永守茉莉花 | ![](https://bkimg.cdn.bcebos.com/pic/810a19d8bc3eb13533fad749e643bfd3fd1f4034eeb6)<br>出自作品:`hanaori-san wa tensei shite mo kenka ga shitai` |  |
+| tsukimi shimakoshi | 岛越月望 | ![](https://bkimg.cdn.bcebos.com/pic/279759ee3d6d55fbb2fb0e3ca278584a20a44623772c)<br>出自作品:`limelight lemonade jam` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
