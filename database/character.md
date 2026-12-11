@@ -10733,6 +10733,7 @@ example:
 | kazuomi hosen | 宝泉和臣 | ![](https://bkimg.cdn.bcebos.com/pic/203fb80e7bec54e736d12b9dda638c504fc2d4623ca7)<br>出自作品:`youkoso jitsuryoku shijou shugi no kyoushitsu e` |  |
 | delphine | 戴菲恩·温德米尔 | ![](https://bkimg.cdn.bcebos.com/pic/dcc451da81cb39dbb6fddbcde84d1e24ab18962b9aaf)<br>出自作品:`arknights` |  |
 | manami uruwashi | 云类鹫麻奈美 | ![](https://static.wikia.nocookie.net/blue-archive/images/6/6d/Manami_Portrait.png)<br>出自作品:`blue archive` |  |
+| mandy russell | 曼迪·罗素 | ![](https://static.wikia.nocookie.net/gtawiki/images/8/8b/Mandy_Russell.png)<br>出自作品:`grand theft auto`6 |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
