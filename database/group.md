@@ -14434,6 +14434,7 @@ example:
 | lesson wonder | れっすんわんだ |  |  |
 | nyuntaro shouten | にゅんたろ商店 |  |  |
 | kirameki sanmyaku | きらめき山脈 |  |  |
+| gongon bokujou | ゴンゴン牧場 |  |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
