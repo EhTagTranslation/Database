@@ -14433,6 +14433,7 @@ example:
 | nemunoya | ねむのや |  |  |
 | lesson wonder | れっすんわんだ |  |  |
 | nyuntaro shouten | にゅんたろ商店 |  |  |
+| kirameki sanmyaku | きらめき山脈 |  |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
