@@ -3700,7 +3700,7 @@ example:
 | trish una | 特里休·乌纳 | 特里休·乌纳是由荒木飞吕彦所创作的漫画《JOJO的奇妙冒险》第五部“黄金之风”及其衍生作品的登场角色。 | [萌娘百科](https://zh.moegirl.org.cn/特里休·乌纳) (\*\*) |
 | kei shirogane | 白银圭 | ![](https://patchwiki.biligame.com/images/qh/thumb/7/7e/2w8xy24jwcx70cz9vovig3zlrmwxclr.png/525px-Baiyingui_full.png)<br>所属作品：`kaguya-sama wa kokurasetai` | [萌娘百科](https://zh.moegirl.org.cn/白银圭) |
 | suigintou | 水银灯 | ![](https://bkimg.cdn.bcebos.com/pic/4d086e061d950a7bb1b1162e0bd162d9f3d3c950)<br>日语：水銀燈 / すいぎんとう ；德语：Mercury Lampe<br>出自作品：`p:rozen maiden` | [萌娘百科](https://zh.moegirl.org.cn/水银灯) |
-| kirakishou | 雪华绮晶 |  |  |
+| kirakishou | 雪华绮晶 | ![](https://bkimg.cdn.bcebos.com/pic/d1a20cf431adcbef724b25ecadaf2edda2cc9fd8)<br>出自作品:`rozen maiden` |  |
 | kanaria | 金丝雀 |  |  |
 | suiseiseki | 翠星石 |  |  |
 | shinku | 真红 | ①出自作品:`neverness to everness`<br>![](https://static.wikia.nocookie.net/neverness-to-everness/images/a/a8/Shinku_Portrait.png)<br>——————————<br>②出自作品：`p:rozen maiden`<br>![](https://static.wikia.nocookie.net/rozenmaiden/images/f/fa/Shinku_manga_illustration.png)<br>日语：真紅（しんく）；德语：Reiner Rubin | [萌娘百科](https://zh.moegirl.org.cn/真红) |
