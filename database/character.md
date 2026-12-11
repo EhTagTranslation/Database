@@ -10734,6 +10734,7 @@ example:
 | delphine | 戴菲恩·温德米尔 | ![](https://bkimg.cdn.bcebos.com/pic/dcc451da81cb39dbb6fddbcde84d1e24ab18962b9aaf)<br>出自作品:`arknights` |  |
 | manami uruwashi | 云类鹫麻奈美 | ![](https://static.wikia.nocookie.net/blue-archive/images/6/6d/Manami_Portrait.png)<br>出自作品:`blue archive` |  |
 | mandy russell | 曼迪·罗素 | ![](https://static.wikia.nocookie.net/gtawiki/images/8/8b/Mandy_Russell.png)<br>出自作品:`grand theft auto`6 |  |
+| umise yotsuha | 海妹四叶 | ![](https://static.wikia.nocookie.net/virtualyoutuber/images/0/0d/Umise_Yotsuha_-_Full_Body_Idol_Outfit_Transparent.png)<br>所属社团:`nijisanji` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
