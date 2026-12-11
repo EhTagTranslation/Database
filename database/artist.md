@@ -15934,6 +15934,7 @@ example:
 | nyuntarou | にゅん太郎 |  |  |
 | chomolungma sanmyaku | チョモランマ山脈 |  |  |
 | date ren | 伊達レン |  |  |
+| geki-sum | ゲキサム |  |  |
 
 <!--TEMPLATE:
 |  |  |  |  |
