@@ -149,7 +149,7 @@ example:
 | naruto | 火影忍者 | ![](https://upload.wikimedia.org/wikipedia/en/9/94/NarutoCoverTankobon1.jpg)<br>《火影忍者》（日语：NARUTO -ナルト-），为日本漫画家岸本齐史创作的少年漫画，并有改编动画。 | [维基百科](https://zh.wikipedia.org/wiki/火影忍者)<br>[百度百科](https://baike.baidu.com/item/火影忍者/8702) |
 | school rumble | 校园迷糊大王 | ![](https://lain.bgm.tv/r/400/pic/cover/l/a8/ab/440_u01nF.jpg)<br>日语：スクールランブル |  |
 | mahou sensei negima | 魔法老师 | ![图](# "https://ehgt.org/df/d9/dfd98ed6b16847abf801eea4808bcd53a951cbff-1232496-2139-3040-jpg_l.jpg")![图](https://ehgt.org/f7/2a/f72a3eeaf14168631eeef64bbf21f641eba48d21-288643-1024-744-jpg_l.jpg) |  |
-| uq holder | 悠久持有者！ | 《UQ HOLDER！ 悠久持有者！》（UQ Holder!）是日本漫画家赤松健的漫画作品，也是《魔法老师》的衍生作品。时空背景以《魔法老师》完结80年后的近未来为主。 | [维基百科](https://zh.wikipedia.org/wiki/悠久持有者) (\*) |
+| uq holder | 悠久持有者！ | ![](https://bkimg.cdn.bcebos.com/pic/d01373f082025aafa40f7cc45bbbbc64034f78f0ac3c)<br>日语：UQ HOLDER! ～魔法先生ネギま！2～ | [维基百科](https://zh.wikipedia.org/wiki/悠久持有者) (\*) |
 | neon genesis evangelion | 新世纪福音战士 | ![](https://ehgt.org/36/bc/36bc297b5931d32502b99f850ff7073aa77416dc-841515-1200-1719-jpg_l.jpg)<br>日语： 新世紀エヴァンゲリオン | [百度百科](https://baike.baidu.com/item/新世纪福音战士/55458) |
 | hidamari sketch | 向阳素描 | ![图](https://ehgt.org/b9/70/b970463d1bbba639509e84138d41857f8047127b-2215157-2449-3000-jpg_l.jpg)![图](# "https://ehgt.org/78/96/7896d7772fc198e1a115547c30fbf86c31dbfbd9-1471000-2104-3000-jpg_l.jpg")![图](https://ehgt.org/90/aa/90aac6d23db2079890b2ff2f5f8b0798db60d1c3-1889871-2449-3000-jpg_l.jpg) |  |
 | mahou shoujo lyrical nanoha | 魔法少女奈叶 | ![](https://lain.bgm.tv/r/400/pic/cover/l/dc/4c/1262_5ezbs.jpg)<br>作者：都築真紀／ivory |  |
