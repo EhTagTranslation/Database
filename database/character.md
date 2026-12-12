@@ -10753,6 +10753,7 @@ example:
 | yukihime | 雪姬 | ![](https://bkimg.cdn.bcebos.com/pic/359b033b5bb5c9ea12267026df39b6003bf3b319)<br>出自作品:`uq holder` |  |
 | kirie sakurame | 樱雨桐衣 | ![](https://static.wikia.nocookie.net/vsbattles/images/a/ae/Kirie_Sakurame.png)<br>出自作品:`uq holder` |  |
 | kuroumaru tokisaka | 时坂九郎丸 | ![](https://bkimg.cdn.bcebos.com/pic/2e2eb9389b504fc2e1fec2c0efdde71191ef6d55)<br>出自作品:`uq holder` |  |
+| touta konoe | 近卫刀太 | ![](https://bkimg.cdn.bcebos.com/pic/9213b07eca8065381508d4d69ddda144ac348210)<br>出自作品:`uq holder` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
