@@ -10745,6 +10745,7 @@ example:
 | ume shiraume | 白梅梅 | ![](https://bkimg.cdn.bcebos.com/pic/0824ab18972bd407a86bd38a74899e510fb3091c)<br>出自作品:`ben-to` |  |
 | sen yarizui | 枪水仙 | ![](https://static.wikia.nocookie.net/all-worlds-alliance/images/c/cd/De8ca7759d2b8a647c278570254f37ef.png)<br>出自作品:`ben-to` |  |
 | you satou | 佐藤洋 | ![](https://static.wikia.nocookie.net/all-worlds-alliance/images/2/2a/Satou_you.png)<br>出自作品:`ben-to` |  |
+| asebi inoue | 井上马醉木 | 日语：井ノ上あせび<br>出自作品:`ben-to` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
