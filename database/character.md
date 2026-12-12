@@ -3740,7 +3740,7 @@ example:
 | mitsuki bakugou | 爆豪光己 | 爆豪光己(火爆猴的母亲)<br>啊嘿颜式眼睛+爆乳+假小子式短发<br>![](https://static.wikia.nocookie.net/bokunoheroacademia/images/b/b7/Mitsuki_Bakugo.png)<br>![](https://static.wikia.nocookie.net/bokunoheroacademia/images/0/02/Bakugo_family_approves.png) |  |
 | prushka | 普鲁修卡 |  |  |
 | hakui koyori | 博衣小夜璃 | ![](https://hololive.hololivepro.com/wp-content/uploads/2020/07/Hakui-Koyori_pr-img_01.webp)<br>日语：博衣こより／はくい こより<br>所属团体：`hololive` | [萌娘百科](https://zh.moegirl.org.cn/博衣小夜璃) |
-| satoko houjou | 北条沙都子 |  | [萌娘百科](https://zh.moegirl.org.cn/北条沙都子) |
+| satoko houjou | 北条沙都子 | ![](https://ehgt.org/w/02/338/47456-ijassqcj.webp)<br>出自作品:`higurashi no naku koro ni` | [萌娘百科](https://zh.moegirl.org.cn/北条沙都子) |
 | siesta | 谢丝塔 | ![](https://static.wikia.nocookie.net/the-detective-is-already-dead/images/9/94/Siesta_Anime_2.png)<br>日语：シエスタ<br>出自作品:`tantei wa mou shindeiru.` | [萌娘百科](https://zh.moegirl.org.cn/谢丝塔) |
 | rebecca bluegarden | 蕾贝卡·布鲁加甸 | 蕾贝卡·布鲁加甸是日本漫画家真岛浩创作之漫画《伊甸星原》及其衍生作品的女主角。 | [萌娘百科](https://zh.moegirl.org.cn/蕾贝卡·布鲁加甸) |
 | aria von reiji asuna | 岭司 | 伊织政在街上遇到的神秘少年。蛮横、任性、脾气暴躁，几乎没有一般人应有的常识。在诚为其解决一起误会后，给了他一颗宝石「阿利斯达之星」，并扬言只要诚向宝石祈祷，自己就会现身替他解决问题。<br>![](https://bkimg.cdn.bcebos.com/pic/a8014c086e061d95e9d7384c78f40ad162d9ca35?x-bce-process=image/watermark,image_d2F0ZXIvYmFpa2U5Mg==,g_7,xp_5,yp_5/format,f_auto) | [岭司](https://baike.baidu.com/item/嶺司/15866549) |
