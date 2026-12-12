@@ -611,7 +611,7 @@ example:
 | ashita no nadja | 明日的娜嘉 |  |  |
 | goldfish warning | 魔力小金鱼 |  |  |
 | mazinger z | 魔神Z | 魔神Z |  |
-| magi the labyrinth of magic | 魔笛MAGI | MAGI魔奇少年、天方魔谭MAGI |  |
+| magi the labyrinth of magic | 魔笛MAGI | ![](https://bkimg.cdn.bcebos.com/pic/42166d224f4a20a44623832107048f22720e0df37a84)<br>日语：マギ |  |
 | ultraman | 奥特曼 |  |  |
 | we bare bears | 咱们裸熊 |  |  |
 | gravity falls | 怪诞小镇 |  |  |
