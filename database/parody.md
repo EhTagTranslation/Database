@@ -1282,7 +1282,7 @@ example:
 | mizuiro | 水色 |  | [萌娘百科](https://zh.moegirl.org.cn/水色) [维基百科（日语）](https://ja.wikipedia.org/wiki/みずいろ) |
 | dragonaut | 龙鸣 | 《龙鸣》（日文：ドラゴノーツ -ザ・レゾナンス-、DRAGONAUT THE RESONANCE，简称：DRAGONAUT）是2007年10月3日播出的日本电视动画，由GONZO制作。 | [维基百科](https://zh.wikipedia.org/wiki/龙鸣) (\*) |
 | under night in-birth | 夜下降生 |  | [维基百科（日语）](https://ja.wikipedia.org/wiki/UNDER_NIGHT_IN-BIRTH) |
-| world trigger | 境界触发者 | 《境界触发者》（日语：ワールドトリガー，英语：World Trigger）是日本漫画家苇原大介创作的漫画作品。于《周刊少年Jump》（集英社）2013年11号开始连载。《宝岛少年》（东立）则是从2013年28号开始连载。2016年11月因作者身体因素，无限期休刊中。2014年5月公布改编为动画，并于同年10月播放。 | [维基百科](https://zh.wikipedia.org/wiki/境界觸發者) (\*) |
+| world trigger | 境界触发者 | ![](https://bkimg.cdn.bcebos.com/pic/267f9e2f070828381f30bf7212c3be014c086e065b18)<br>日语：ワールドトリガー | [百度百科](https://baike.baidu.com/item/境界触发者/13010650) |
 | mouse | MØUSE |  | [维基百科（日语）](https://ja.wikipedia.org/wiki/MOUSE_%28漫画%29) |
 | atashinchi | 我们这一家 | 《我们这一家》（日语：あたしンち）是日本漫画家蝼荣子（けらえいこ／蝼栄子，本名けらかわうち えいこ／蝼川内栄子）创作的漫画作品，2002年被改编为同名电视动画。 | [维基百科](https://zh.wikipedia.org/wiki/我們這一家) (\*) |
 | crayon shin-chan | 蜡笔小新 | 《蜡笔小新》（日语：クレヨンしんちゃん，英语：Crayon Shin-chan）是日本漫画家臼井仪人所著的漫画。漫画以春日部市一名5岁小孩野原新之助的日常生活展开。 | [维基百科](https://zh.wikipedia.org/wiki/蜡笔小新) (\*) |
