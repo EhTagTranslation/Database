@@ -4688,7 +4688,7 @@ example:
 | chizuru minamoto | 源千鹤 |  | [萌娘百科](https://zh.moegirl.org.cn/我的狐仙女友) |
 | nozomu ezomori | 犹守望 |  | [萌娘百科](https://zh.moegirl.org.cn/我的狐仙女友) |
 | anisphia wynn palettia | 艾妮丝菲亚·温·帕雷提亚 | ![](https://img.moegirl.org.cn/common/3/3f/艾尼斯菲亚.png)<br>所属作品：`tensei oujo to tensai reijou no mahou kakumei` | [萌娘百科](https://zh.moegirl.org.cn/艾妮丝菲亚·温·帕雷提亚) |
-| euphyllia magenta | 尤菲莉亚·玛赞塔 | ![](https://img.moegirl.org.cn/common/thumb/b/b1/尤菲莉亚.png/420px-尤菲莉亚.png)<br>所属作品：`tensei oujo to tensai reijou no mahou kakumei` | [萌娘百科](https://zh.moegirl.org.cn/尤菲莉亚·玛赞塔) |
+| euphyllia magenta | 尤菲莉亚·玛赞塔 | ![](https://bkimg.cdn.bcebos.com/pic/0823dd54564e9258d109e9b2addac658ccbf6c81e06d)<br>所属作品：`tensei oujo to tensai reijou no mahou kakumei` | [萌娘百科](https://zh.moegirl.org.cn/尤菲莉亚·玛赞塔) |
 | gobuta | 哥布塔 | ![](https://static.wikia.nocookie.net/tensei-shitara-slime-datta-ken/images/c/ce/Gobta_Anime.png)<br>所属作品:`p:tensei shitara slime datta ken` | [萌娘百科](https://zh.moegirl.org.cn/哥布塔) |
 | hakos baelz | 哈珂斯·贝尔丝 | ![](https://hololive.hololivepro.com/wp-content/uploads/2020/07/Hakos-Baelz_pr-img_01.webp)<br>日语：ハコス・ベールズ）<br>所属社团:`p:hololive` | [萌娘百科](https://zh.moegirl.org.cn/哈珂斯·贝尔丝) |
 | saitama | 琦玉 | 埼玉（英语：saitama）所属作品:`p:one punch man`<br>是ONE所创作、重制版由村田雄介作画的漫画《一拳超人》及其衍生作品中的主人公。<br>![](https://img.moegirl.org.cn/common/8/82/Saitama_Manga.png) | [萌娘百科](https://zh.moegirl.org.cn/埼玉) |
