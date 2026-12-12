@@ -1382,7 +1382,7 @@ example:
 | moana | 海洋奇缘 | 《海洋奇缘》（英语：Moana），是一部2016年美国音乐奇幻喜剧冒险电影。华特迪士尼动画工作室制作、华特迪士尼影业所发行，由《小美人鱼》、《阿拉丁》和《公主与青蛙》的导演罗恩·克莱蒙兹和约翰·马斯克联合执导。本片是第56部迪士尼经典动画长片。主要配音员有奥丽依·卡拉瓦霍、道恩·强森、芮秋·豪斯、泰姆拉·莫里森、杰梅奈·克莱门特、妮可·舒辛格及阿兰·图代克。 | [维基百科](https://zh.wikipedia.org/wiki/海洋奇缘) (\*) |
 | scooby-doo | 史酷比 | 《史酷比》（英语：Scooby-Doo，或译作史酷比、狗狗震）是由汉纳巴伯拉动画制作、乔·鲁比、肯·斯皮尔斯所创作，华纳兄弟探索发行的美国动画系列，最初的系列《史酷比，你在哪里！》于1969年播出，并在之后改编为其他媒体，例如电视剧、真人电影、电子游戏和周边商品等领域。 | [维基百科](https://zh.wikipedia.org/wiki/史酷比) (\*) |
 | miraculous ladybug | 瓢虫少女 |  | [维基百科（英语）](https://en.wikipedia.org/wiki/Miraculous:_Tales_of_Ladybug_%26_Cat_Noir) |
-| inazuma eleven go | 闪电十一人GO |  | [维基百科（英语）](https://en.wikipedia.org/wiki/Inazuma_Eleven_GO_%28manga%29) |
+| inazuma eleven go | 闪电十一人GO | ![](https://bkimg.cdn.bcebos.com/pic/2934349b033b5bb5caef519e39d3d539b600bc91) | [维基百科（英语）](https://en.wikipedia.org/wiki/Inazuma_Eleven_GO_%28manga%29) |
 | mushibugyo | 虫奉行 | 《虫奉行》（日语：ムシブギョー / 蟲奉行）是日本漫画家福田宏原本在《周刊少年Sunday超》上连载的日本漫画作品。之后人气上升转至《周刊少年Sunday》上连载。作品名称也从〈虫奉行〉改名为〈常驻战阵!!虫奉行〉，故事内容也因应从月刊转战周刊而做了调动与变更。进而作品有月刊时期与现在周刊时期两种风格。 | [维基百科](https://zh.wikipedia.org/wiki/蟲奉行) (\*) |
 | kid icarus | 光神话 帕尔提娜之镜 | 《光神话 帕尔提娜之镜》（日版名：光神話 パルテナの鏡，英文版名：Kid Icarus）是一款由任天堂开发第一部制作、任天堂发行的平台游戏。本游戏于1986年12月19日在日本地区FC磁碟机发行，之后在FC游戏机发行。 | [维基百科](https://zh.wikipedia.org/wiki/光神话_帕尔提娜之镜) (\*) |
 | legend of queen opala | 奥帕拉女王传奇 |  |  |
