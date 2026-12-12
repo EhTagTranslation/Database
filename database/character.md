@@ -10742,6 +10742,7 @@ example:
 | ilona | 伊洛娜 | ![](https://bkimg.cdn.bcebos.com/pic/1ad5ad6eddc451da81cb4df5fda54566d0160924942f)<br>出自作品:`resonance solstice` |  |
 | lainie cyan | 蕾妮·席昂 | ![](https://bkimg.cdn.bcebos.com/pic/9c16fdfaaf51f3deb48f10f548b4e71f3a292df5d355)<br>出自作品:`tensei oujo to tensai reijou no mahou kakumei` |  |
 | ayame shaga | 著莪菖蒲 | ![](https://static.wikia.nocookie.net/charactah-account/images/e/ed/Ayame_Shaga_Render_01.png)<br>出自作品:`ben-to` |  |
+| ume shiraume | 白梅梅 | ![](https://bkimg.cdn.bcebos.com/pic/0824ab18972bd407a86bd38a74899e510fb3091c)<br>出自作品:`ben-to` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
