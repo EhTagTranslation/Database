@@ -10746,6 +10746,7 @@ example:
 | sen yarizui | 枪水仙 | ![](https://static.wikia.nocookie.net/all-worlds-alliance/images/c/cd/De8ca7759d2b8a647c278570254f37ef.png)<br>出自作品:`ben-to` |  |
 | you satou | 佐藤洋 | ![](https://static.wikia.nocookie.net/all-worlds-alliance/images/2/2a/Satou_you.png)<br>出自作品:`ben-to` |  |
 | asebi inoue | 井上马醉木 | ![](https://lain.bgm.tv/r/400/pic/crt/l/23/fe/20698_crt_68P4a.jpg)<br>日语：井ノ上あせび<br>出自作品:`ben-to` |  |
+| hana oshiroi | 白粉花 | ![](https://static.tvtropes.org/pmwiki/pub/images/oshiroi_hana.png)<br>出自作品:`ben-to` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
