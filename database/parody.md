@@ -3084,6 +3084,7 @@ example:
 | kanojo no tomodachi | 女友的朋友 | ![](https://ehgt.org/w/02/558/31648-tni59yn2.webp)<br>作者：じゅら<br>日语：彼女の友達 |  |
 | sekai saikyou no kouei | 世界最强后卫 ～迷宫国的新人探索者～ | ![](https://bkimg.cdn.bcebos.com/pic/0dd7912397dda144ad3468f090eac7a20cf431ad2866)<br>日语：世界最強の後衛 ～迷宮国の新人探索者～ |  |
 | reiwa no dara-san | 令和妖神斑小姐 | ![](https://bkimg.cdn.bcebos.com/pic/0824ab18972bd40735fa51576ad589510fb30f24a35f)<br>日语：令和のダラさん |  |
+| resonance solstice | 雷索纳斯 | ![](https://bkimg.cdn.bcebos.com/pic/962bd40735fae6cd7b893de328e1182442a7d833a1ad)<br>临界工作室研发的策略卡牌手游 |  |
 
 <!--TEMPLATE: 
 |  |  |  | [维基百科]() (*) |
