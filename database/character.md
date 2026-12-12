@@ -8498,7 +8498,7 @@ example:
 | yasuhiro hagakure | 叶隐康比吕 | ![](https://static.wikia.nocookie.net/danganronpa/images/1/19/Yasuhiro_Hagakure_Illustration.png/revision/latest?cb=20250114211952)<br>所属作品:`danganronpa` | [萌娘百科](https://zh.moegirl.org.cn/叶隐康比吕) |
 | chihiro fujisaki | 不二咲千寻 | ![](https://static.wikia.nocookie.net/danganronpa/images/7/7e/Chihiro_Fujisaki_Illustration.png/revision/latest?cb=20170827162806)<br>所属作品:`danganronpa` | [萌娘百科](https://zh.moegirl.org.cn/不二咲千寻) |
 | byakuya togami | 十神白夜 | ![](https://static.wikia.nocookie.net/danganronpa/images/5/58/Byakuya_Togami_Illustration.png/revision/latest?cb=20170611004044)<br>所属作品:`danganronpa` | [萌娘百科](https://zh.moegirl.org.cn/十神白夜) |
-| villhaze | 薇儿赫泽 | ![](https://ehgt.org/w/02/131/00487-iaugy3ad.webp)<br>出自作品：`p:hikikomari kyuuketsuki no monmon`<br><br>薇儿赫泽（ヴィルヘイズ）自称“小鞠大人的忠实部下”。 | [萌娘百科](https://zh.moegirl.org.cn/家里蹲吸血姬的郁闷#角色介绍) |
+| villhaze | 薇儿海丝 | ![](https://bkimg.cdn.bcebos.com/pic/cf1b9d16fdfaaf51f3de8837b70d83eef01f3b29ccb8)<br>日语：ヴィルヘイズ<br>出自作品：`p:hikikomari kyuuketsuki no monmon` | [萌娘百科](https://zh.moegirl.org.cn/家里蹲吸血姬的郁闷#角色介绍) |
 | liu fei | 柳菲 |  | [百度百科](https://baike.baidu.com/item/柳菲/55977857) |
 | gu xun er | 萧薰儿 | ![](https://ehgt.org/w/01/770/33607-t1wiha04.webp)<br>动画形象<br>![](https://ehgt.org/w/01/722/83105-f04joi9m.webp)<br>漫画形象<br>所属作品：`doupo cangqiong`<br>本名古薰儿 | [百度百科](https://baike.baidu.com/item/萧薰儿/7534550) |
 | xuan yi | 玄衣 |  | [萌娘百科](https://zh.moegirl.org.cn/玄衣) |
