@@ -10750,6 +10750,7 @@ example:
 | raika shinohara | 篠原来夏 | ![](https://static.wikia.nocookie.net/yokaiwatch/images/1/13/Raika_Shinohara.png)<br>出自作品:`inazuma eleven`：胜利之路 |  |
 | shouko igarashi | 五十岚翔子 | ![](https://static.wikia.nocookie.net/blue-archive/images/f/f6/Shouko_No_Glasses_Portrait.png)<br>出自作品:`blue archive` |  |
 | karin yuuki | 结城夏凛 | ![](https://bkimg.cdn.bcebos.com/pic/09fa513d269759eee27c1f0eb8fb43166c22dfc3)<br>出自作品:`uq holder` |  |
+| yukihime | 雪姬 | ![](https://bkimg.cdn.bcebos.com/pic/359b033b5bb5c9ea12267026df39b6003bf3b319)<br>出自作品:`uq holder` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
