@@ -7317,7 +7317,7 @@ example:
 | kojou akatsuki | 晓古城 | ![](https://lain.bgm.tv/r/400/pic/crt/l/06/7c/21626_crt_7J556.jpg)<br>所属作品：`strike the blood`<br>被称为世界最强吸血鬼“第四真祖”的少年。 |  |
 | yuyu shirai | 白井梦结 |  |  |
 | klaudia valentz | 科洛蒂娅·巴兰茨 |  |  |
-| ruri tanigawa | 谷川琉璃 |  |  |
+| ruri tanigawa | 谷川琉璃 | ![](https://static.wikia.nocookie.net/yuripedia/images/b/bb/Ruri_tanigawa.png)<br>出自作品:`ruri no houseki` |  |
 | akane nonohara | 野野原茜 |  |  |
 | qiyana | 奇亚娜（元素女皇） | 所属作品：`league of legends`<br>![](https://patchwiki.biligame.com/images/lol/4/49/acq24x4te4jeh18mmeagv09nupzt4q4.jpg) |  |
 | xayah | 霞（逆羽） | 所属作品：`league of legends`<br>![](https://patchwiki.biligame.com/images/lol/c/cb/3cz2d09twlljz2m26n7353irwugwxe4.jpg) |  |
