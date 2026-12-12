@@ -10757,6 +10757,7 @@ example:
 | mei tachibana | 橘芽依 | ![](https://static.wikia.nocookie.net/villains/images/3/35/Domd_mei.jpg)<br>出自作品:`jashin-chan dropkick` |  |
 | xylo forbartz | 赛罗·弗巴茨 | ![](https://bkimg.cdn.bcebos.com/pic/a2cc7cd98d1001e939013902f2526cec54e736d13930)<br>出自作品:`yuusha-kei ni shosu` |  |
 | lululee ashford | 露露莉·艾修弗特 | ![](https://bkimg.cdn.bcebos.com/pic/d1a20cf431adcbef7609f2500df639dda3cc7cd93169)<br>出自作品:`girumasu` |  |
+| louis arneb | 鲁伊·阿内芙 | ![](https://static.wikia.nocookie.net/rezero/images/4/44/Rui_Arneb_Anime_Season_4_Design.png)<br>出自作品:`re zero kara hajimeru isekai seikatsu` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
