@@ -15936,6 +15936,7 @@ example:
 | date ren | 伊達レン |  |  |
 | geki-sum | ゲキサム |  |  |
 | ushigon | ウシゴン |  |  |
+| meeru | めえる |  |  |
 
 <!--TEMPLATE:
 |  |  |  |  |
