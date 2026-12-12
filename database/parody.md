@@ -148,7 +148,7 @@ example:
 | code geass | 叛逆的鲁鲁修 | ![](https://lain.bgm.tv/r/400/pic/cover/l/da/8c/793_3y432.jpg)<br>《Code Geass 反叛的鲁路修》<br>日语：コードギアス 反逆のルルーシュ | [萌娘百科](https://zh.moegirl.org.cn/CODE_GEASS) \| [维基百科](https://zh.wikipedia.org/wiki/Code_Geass_反叛的魯路修) |
 | naruto | 火影忍者 | ![](https://upload.wikimedia.org/wikipedia/en/9/94/NarutoCoverTankobon1.jpg)<br>《火影忍者》（日语：NARUTO -ナルト-），为日本漫画家岸本齐史创作的少年漫画，并有改编动画。 | [维基百科](https://zh.wikipedia.org/wiki/火影忍者)<br>[百度百科](https://baike.baidu.com/item/火影忍者/8702) |
 | school rumble | 校园迷糊大王 | ![](https://lain.bgm.tv/r/400/pic/cover/l/a8/ab/440_u01nF.jpg)<br>日语：スクールランブル |  |
-| mahou sensei negima | 魔法老师 | ![图](# "https://ehgt.org/df/d9/dfd98ed6b16847abf801eea4808bcd53a951cbff-1232496-2139-3040-jpg_l.jpg")![图](https://ehgt.org/f7/2a/f72a3eeaf14168631eeef64bbf21f641eba48d21-288643-1024-744-jpg_l.jpg) |  |
+| mahou sensei negima | 魔法老师 | ![](https://bkimg.cdn.bcebos.com/pic/86d6277f9e2f0708ac49917fef24b899a901f205)<br>日语：ネギま!? |  |
 | uq holder | 悠久持有者！ | ![](https://bkimg.cdn.bcebos.com/pic/d01373f082025aafa40f7cc45bbbbc64034f78f0ac3c)<br>日语：UQ HOLDER! ～魔法先生ネギま！2～ | [维基百科](https://zh.wikipedia.org/wiki/悠久持有者) (\*) |
 | neon genesis evangelion | 新世纪福音战士 | ![](https://ehgt.org/36/bc/36bc297b5931d32502b99f850ff7073aa77416dc-841515-1200-1719-jpg_l.jpg)<br>日语： 新世紀エヴァンゲリオン | [百度百科](https://baike.baidu.com/item/新世纪福音战士/55458) |
 | hidamari sketch | 向阳素描 | ![图](https://ehgt.org/b9/70/b970463d1bbba639509e84138d41857f8047127b-2215157-2449-3000-jpg_l.jpg)![图](# "https://ehgt.org/78/96/7896d7772fc198e1a115547c30fbf86c31dbfbd9-1471000-2104-3000-jpg_l.jpg")![图](https://ehgt.org/90/aa/90aac6d23db2079890b2ff2f5f8b0798db60d1c3-1889871-2449-3000-jpg_l.jpg) |  |
