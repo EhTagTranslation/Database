@@ -6506,7 +6506,7 @@ example:
 | amane suou | 周防天音 | ![](https://static.wikia.nocookie.net/grisaia/images/8/8f/Amane_School_Sprite.png)<br>日语：周防天音<br>所属作品：`grisaia no kajitsu` |  |
 | eblana dublinn | 死芒 | ![](https://patchwiki.biligame.com/images/arknights/f/fd/jew1e4dyryxn499pn2mmvk3a0ffl44t.png)<br><br>所属作品：`arknights`<br>全名 爱布拉娜·都柏林 | [PRTS Wiki](https://prts.wiki/w/死芒) |
 | yukime | 雪女 | ![](https://static.wikia.nocookie.net/to-be-a-power-in-the-shadows/images/0/01/Yukime_anime_.png)<br>所属作品: `p:kage no jitsuryokusha ni naritakute` |  |
-| haruhime sanjouno | 春姬 | ![](https://static.wikia.nocookie.net/dungeon-ni-deai-o-motomeru/images/f/f9/Haruhime_Orario_Rhapsodia_Character_Art.png)<br>所属作品：`dungeon ni deai o motomeru no wa machigatteiru darou ka`<br>日语：サンジョウノ・春姫 |  |
+| haruhime sanjouno | 三条野春姬 | ![](https://static.wikia.nocookie.net/dungeon-ni-deai-o-motomeru/images/f/f9/Haruhime_Orario_Rhapsodia_Character_Art.png)<br>所属作品：`dungeon ni deai o motomeru no wa machigatteiru darou ka`<br>日语：サンジョウノ・春姫 |  |
 | sharon holygrail | 莎朗·霍莉格雷尔 | ![](https://static.wikia.nocookie.net/project-engage/images/f/fd/Sharon_Game.png)<br>所属作品: `p:engage kiss` | [百度百科](https://baike.baidu.com/item/莎朗·霍莉格雷尔/61901637) |
 | kisara | 木更 | ![](https://static.wikia.nocookie.net/project-engage/images/2/24/Kisara_%28anime%29.png)<br>所属作品：`engage kiss` |  |
 | anira | 阿妮拉 | ![](https://huiji-public.huijistatic.com/gbf/uploads/b/bc/Zoom_3040479000_01.png)<br>![](https://huiji-public.huijistatic.com/gbf/uploads/7/71/Zoom_3040288000_01.png)<br>所属作品：`granblue fantasy` |  |
