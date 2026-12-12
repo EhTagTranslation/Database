@@ -10740,6 +10740,7 @@ example:
 | selimiye | 塞利米耶 | ![](https://azurlane.netojuu.com/images/thumb/6/65/SelimiyeRPGWithoutBG.png/1211px-SelimiyeRPGWithoutBG.png)<br>出自作品:`azur lane` |  |
 | ingraham | 英格拉罕 | ![](https://azurlane.netojuu.com/images/thumb/1/10/IngrahamWithoutBG.png/1350px-IngrahamWithoutBG.png)<br>出自作品:`azur lane` |  |
 | ilona | 伊洛娜 | ![](https://bkimg.cdn.bcebos.com/pic/1ad5ad6eddc451da81cb4df5fda54566d0160924942f)<br>出自作品:`resonance solstice` |  |
+| lainie cyan | 蕾妮·席昂 | ![](https://bkimg.cdn.bcebos.com/pic/9c16fdfaaf51f3deb48f10f548b4e71f3a292df5d355)<br>出自作品:`tensei oujo to tensai reijou no mahou kakumei` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
