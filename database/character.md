@@ -10216,7 +10216,7 @@ example:
 | dizzy dokuro | Dizzy Dokuro | ![](https://static.wikia.nocookie.net/virtualyoutuber/images/f/f0/Dizzy_Dokuro_Portrait.png)<br>日语：髑髏ディズィー<br>所属团体： Phase-Connect ，二期生“Phase Invaders”的成员之一 |  |
 | valeriy | 瓦列里 | ![](https://static.wikia.nocookie.net/gensin-impact/images/6/60/NPC_Valeriy.png)<br>出自作品:`genshin impact` |  |
 | mitya | 米提亚 | ![](https://static.wikia.nocookie.net/gensin-impact/images/f/f3/NPC_Mitya.png)<br>出自作品:`genshin impact` |  |
-| tilty claret | 缇尔蒂·克拉雷特 | ![](https://static.wikia.nocookie.net/tenten-kakumei/images/b/b2/Tilty_anime_design_%28v2%29.png)<br>日语：ティルティ・クラーレット<br>出自作品:`tensei oujo to tensai reijou no mahou kakumei` |  |
+| tilty claret | 缇尔蒂·克拉雷特 | ![](https://bkimg.cdn.bcebos.com/pic/9358d109b3de9c82d1587cc4b2db970a19d8bc3ee57f)<br>日语：ティルティ・クラーレット<br>出自作品:`tensei oujo to tensai reijou no mahou kakumei` |  |
 | fumino kotoyose | 琴寄文乃 | ![](https://i.namu.wiki/i/9VVDYSwWQ36hj0XTaQ8BlNPxK-aU5g5DIOCMkGI17O0SG9YKTFrgN7n2C_JOkN40tRL6pPwpJOUyiWWmdgJMmS9UUXcXrdRxIpiWWterwwbWgci6c5D4VjkKsvn8Fb9tMZvdKiq1SHgVFTH1qSj-Rw.webp)<br>出自作品:`nukige mitai na shima ni sunderu watashi wa dou surya ii desu ka` |  |
 | hazuki sendai | 仙台叶月 | ![](https://lain.bgm.tv/r/400/pic/crt/l/0d/64/125879_crt_h0nnz.jpg?r=1685105861)<br>出自作品:`shuu ni ichido classmate o kau hanashi` |  |
 | ushio okazaki | 冈崎汐 | ![](https://static.wikia.nocookie.net/c__/images/c/c9/Okazaki_ushio.png)<br>出自作品:`clannad` |  |
