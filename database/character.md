@@ -5420,7 +5420,7 @@ example:
 | nemo marine | 尼莫水兵 |  |  |
 | jun gotou | 五岛润 |  |  |
 | typhon | 提丰 | ![](https://media.prts.wiki/5/51/半身像_提丰_1.png)<br>所属作品`p:arknights` | [PRTS](https://prts.wiki/w/提丰) |
-| yurine hanazono | 花园百合铃 | 花園百合鈴（花園ゆりね）是由ユキヲ所創作的漫畫《邪神與廚二病少女》及其衍生作品的登場角色。<br>![](https://img.moegirl.org.cn/common/5/54/花园百合铃_动画.jpeg) |  |
+| yurine hanazono | 花园百合铃 | ![](https://bkimg.cdn.bcebos.com/pic/adaf2edda3cc7cd98d10e8534e57363fb80e7aec3bb8)<br>日语：花園ゆりね<br>出自作品:`jashin-chan dropkick` |  |
 | yinlin | 吟霖 | ![](https://patchwiki.biligame.com/images/wutheringwaves/thumb/0/06/oam1qsmo53qrj0tq4cwv3kfdn0na6bi.png/574px-Mc_wiki_role_yinlin_x1500.png)<br>所属作品：`wuthering waves` | [BILIGAME WIKI](https://wiki.biligame.com/wutheringwaves/共鸣者/吟霖) |
 | jinshi | 壬氏 | 所属作品：`kusuriya no hitorigoto`<br>![](https://i.pixiv.cat/img-master/img/2025/09/18/01/05/05/135227337_p0_master1200.jpg) |  |
 | jinhsi | 今汐 | ![](https://patchwiki.biligame.com/images/wutheringwaves/thumb/b/bc/o1upzayanl3qwzzimfljo6e1zejanuj.png/550px-角色_今汐_立绘.png)<br>所属作品：`wuthering waves` | [萌娘百科](https://zh.moegirl.org.cn/今汐)<br>[BILIGAME WIKI](https://wiki.biligame.com/wutheringwaves/共鸣者/今汐) |
