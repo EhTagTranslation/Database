@@ -10755,6 +10755,7 @@ example:
 | kuroumaru tokisaka | 时坂九郎丸 | ![](https://bkimg.cdn.bcebos.com/pic/2e2eb9389b504fc2e1fec2c0efdde71191ef6d55)<br>出自作品:`uq holder` |  |
 | touta konoe | 近卫刀太 | ![](https://bkimg.cdn.bcebos.com/pic/9213b07eca8065381508d4d69ddda144ac348210)<br>出自作品:`uq holder` |  |
 | mei tachibana | 橘芽依 | ![](https://static.wikia.nocookie.net/villains/images/3/35/Domd_mei.jpg)<br>出自作品:`jashin-chan dropkick` |  |
+| xylo forbartz | 赛罗·弗巴茨 | ![](https://bkimg.cdn.bcebos.com/pic/a2cc7cd98d1001e939013902f2526cec54e736d13930)<br>出自作品:`yuusha-kei ni shosu` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
