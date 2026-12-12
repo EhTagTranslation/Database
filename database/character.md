@@ -6720,7 +6720,7 @@ example:
 | yusa | 游佐 | ①所属作品：`angel beats`<br>![](https://static.wikia.nocookie.net/angelbeats/images/e/ec/Ab_character_yusa_image.png)<br>②所属作品：`jashin-chan dropkick`<br>![](https://static.wikia.nocookie.net/jashinchan/images/d/d7/Yusa.png) | [萌娘百科](https://zh.moegirl.org.cn/游佐%28邪神与厨二病少女%29) |
 | ecute | 伊库特 | 伊库特（日语：エキュート）是由ユキヲ所创作的漫画《邪神与厨二病少女》及其衍生作品的登场角色。 |  |
 | atre | 亚特蕾 | 亚特蕾（日语：アトレ）是由ユキヲ所创作的漫画《邪神与厨二病少女》及其衍生作品的登场角色。 |  |
-| lierre | 莉薇露 | 莉薇露（日语：リエール）是由ユキヲ所创作的漫画《邪神与厨二病少女》及其衍生作品的登场角色。 |  |
+| lierre | 莉薇露 | ![](https://bkimg.cdn.bcebos.com/pic/8d5494eef01f3a292df5b9d8bd7dab315c6034a8d6d7)<br>日语：リエール<br>出自作品:`jashin-chan dropkick` |  |
 | lauma | 菈乌玛 | ![](https://patchwiki.biligame.com/images/ys/6/64/0ty4wswcagkabmgrfyikz4o8ftwfijc.gif)<br>所属作品：`genshin impact` | [BILIGAME WIKI](https://wiki.biligame.com/ys/菈乌玛) |
 | shino kiryuu | 桐生紫乃 | ![](https://img.moegirl.org.cn/common/4/45/桐生紫乃-角色.png)<br><br>所属作品：`kanojo mo kanojo`<br>学习优秀，全科满分，常年考第一名，同时体育也擅长，也会做料理，但咲评价味道一般。 | [萌娘百科](https://zh.moegirl.org.cn/桐生紫乃) |
 | christina beltrum | 克莉丝汀娜·贝尔托姆 | ![](https://img.moegirl.org.cn/common/e/e5/Christina_Beltrum.png)<br><br>所属作品：`seirei gensouki`<br>贝尔托姆王国的第一公主，与夏洛特一样头脑灵活，但是较有常识，是一位聪明认真的公主。身为王族，拥有强烈的责任感，有不惜为国家牺牲自己的坚强意志力。 | [萌娘百科](https://zh.moegirl.org.cn/克莉丝汀娜·贝尔托姆) |
