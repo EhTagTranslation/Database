@@ -15937,6 +15937,7 @@ example:
 | geki-sum | ゲキサム |  |  |
 | ushigon | ウシゴン |  |  |
 | meeru | めえる |  |  |
+| kandanchi | 漢弾地 \| 成瀬川あおば |  |  |
 
 <!--TEMPLATE:
 |  |  |  |  |
