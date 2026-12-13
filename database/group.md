@@ -14438,6 +14438,7 @@ example:
 | mousou kai no juunin wa ikiteiru. | 妄想界の住人は生きている。 |  |  |
 | the devil you know | ザ・デビル・ユー・ノウ |  |  |
 | hormone shokudou | ホルモン食堂 |  |  |
+| masago 3-chome | 真砂3丁目 |  |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
