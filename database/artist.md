@@ -15942,6 +15942,7 @@ example:
 | tera midori | てらみどり |  |  |
 | zea lark | ゼア・ラーク |  |  |
 | arima sekai | アリマセカイ |  |  |
+| masago ryouichi | 真砂亮一 |  |  |
 
 <!--TEMPLATE:
 |  |  |  |  |
