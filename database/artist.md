@@ -15941,6 +15941,7 @@ example:
 | iokawa | 五百川 |  |  |
 | tera midori | てらみどり |  |  |
 | zea lark | ゼア・ラーク |  |  |
+| arima sekai | アリマセカイ |  |  |
 
 <!--TEMPLATE:
 |  |  |  |  |
