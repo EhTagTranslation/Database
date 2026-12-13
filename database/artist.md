@@ -15939,6 +15939,7 @@ example:
 | meeru | めえる |  |  |
 | kandanchi | 漢弾地 \| 成瀬川あおば |  |  |
 | iokawa | 五百川 |  |  |
+| tera midori | てらみどり |  |  |
 
 <!--TEMPLATE:
 |  |  |  |  |
