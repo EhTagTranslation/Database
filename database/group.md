@@ -14436,6 +14436,7 @@ example:
 | kirameki sanmyaku | きらめき山脈 |  |  |
 | gongon bokujou | ゴンゴン牧場 |  |  |
 | mousou kai no juunin wa ikiteiru. | 妄想界の住人は生きている。 |  |  |
+| the devil you know | ザ・デビル・ユー・ノウ |  |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
