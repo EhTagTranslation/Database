@@ -15945,6 +15945,7 @@ example:
 | masago ryouichi | 真砂亮一 |  |  |
 | yuuki yuki | 優希ユキ |  |  |
 | novak | のばく |  |  |
+| tonezato honu | 豊音里ホヌ |  |  |
 
 <!--TEMPLATE:
 |  |  |  |  |
