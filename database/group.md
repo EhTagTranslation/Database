@@ -14439,6 +14439,7 @@ example:
 | the devil you know | ザ・デビル・ユー・ノウ |  |  |
 | hormone shokudou | ホルモン食堂 |  |  |
 | masago 3-chome | 真砂3丁目 |  |  |
+| tonjiru stock kanryou desu wa | 豚汁ストック完了ですわっ! |  |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
