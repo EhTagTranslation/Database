@@ -15944,6 +15944,7 @@ example:
 | arima sekai | アリマセカイ |  |  |
 | masago ryouichi | 真砂亮一 |  |  |
 | yuuki yuki | 優希ユキ |  |  |
+| novak | のばく |  |  |
 
 <!--TEMPLATE:
 |  |  |  |  |
