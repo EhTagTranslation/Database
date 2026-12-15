@@ -2742,7 +2742,7 @@ example:
 | voicevox | VOICEVOX | VOICEVOX是由ヒホ（ヒロシバ）基于深度学习技术开发的开源、免费的文字朗读软件及歌声合成软件 | [萌娘百科](https://zh.moegirl.org.cn/VOICEVOX) |
 | da erduo tutu | 大耳朵图图 |  |  |
 | hulu xiongdi | 葫芦娃 | 又名《葫芦兄弟》 |  |
-| starward | 星之翼 |  |  |
+| starward | 星之翼 | ![](https://bkimg.cdn.bcebos.com/pic/ac345982b2b7d0a20cf4d21dbfb761094b36adaf2ca0)<br>游戏搅拌机工作室研发的竞技游戏。 |  |
 | detroit become human | 底特律：变人 |  | [维基百科](https://zh.wikipedia.org/wiki/底特律：變人) [STEAM](https://store.steampowered.com/app/1222140/Detroit_Become_Human/) |
 | dracu-riot | 学园与吸血鬼 | 制作社团：柚子社<br>日文：ドラクリオット |  |
 | rock wa lady no tashinami deshite | 摇滚乃是淑女的爱好 | ![](https://static.wikia.nocookie.net/rock-lady/images/7/7a/Rock_wa_Lady_no_Tashinamideshite.jpg)<br>福田宏创作的漫画作品，并有动漫改编。 |  |
