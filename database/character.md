@@ -10764,6 +10764,7 @@ example:
 | garo | 伽罗 | ![](https://game.gtimg.cn/images/yxzj/zlkdatasys/ip/hero/m//image/20210908/16310970616817.png)<br>出自作品:`honor of kings` |  |
 | sorceress sellen | 瑟濂 | 出自作品:`elden ring` |  |
 | hertrude sera fanoss | 赫尔特鲁德·赛拉·凡欧斯 | ![](https://static.wikia.nocookie.net/otome-games-is-tough-for-mobs/images/5/56/Hertrude-00_Anime_2nd.png)<br>出自作品:`otome game sekai wa mob ni kibishii sekai desu` |  |
+| chitose amano | 天野千岁 | ![](https://static.tvtropes.org/pmwiki/pub/images/mydress_chitose1.png)<br>出自作品:`sono bisque doll wa koi o suru` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
