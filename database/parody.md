@@ -3086,6 +3086,7 @@ example:
 | reiwa no dara-san | 令和妖神斑小姐 | ![](https://bkimg.cdn.bcebos.com/pic/0824ab18972bd40735fa51576ad589510fb30f24a35f)<br>日语：令和のダラさん |  |
 | resonance solstice | 雷索纳斯 | ![](https://bkimg.cdn.bcebos.com/pic/962bd40735fae6cd7b893de328e1182442a7d833a1ad)<br>临界工作室研发的策略卡牌手游 |  |
 | mob kara hajimaru tansaku eiyuutan | 从路人角色开始的探索英雄谭 | ![](https://bkimg.cdn.bcebos.com/pic/bba1cd11728b4710b9123dea7a96d4fdfc03924585c6)<br>日语：モブから始まる探索英雄譚 |  |
+| ameku takao no suiri karte | 天久鹰央的推理病历表 | ![](https://bkimg.cdn.bcebos.com/pic/8694a4c27d1ed21b0ef45e2bd837cac451da80cb91fe)<br>日语：天久鷹央の推理カルテ |  |
 
 <!--TEMPLATE: 
 |  |  |  | [维基百科]() (*) |
