@@ -3002,7 +3002,7 @@ example:
 | clover days | 四叶草的约定 | ![](https://t.vndb.org/cv.t/49/94749.jpg)<br>Clover Day's |  |
 | wet | 终极女猎人 |  |  |
 | uchi no shishou wa shippo ga nai | 我家师傅没有尾巴 | ![](https://lain.bgm.tv/r/400/pic/cover/l/0e/c7/344874_qS88b.jpg)<br>日语：うちの師匠はしっぽがない |  |
-| energy kyouka | えなじぃキョーカ |  |  |
+| energy kyouka | ENERGY杏佳 | ![](https://ehgt.org/w/00/478/20410-83sm4uib.webp)<br>日语：えなじぃキョーカ |  |
 | isekai shikkaku | 异世界失格 | ![](https://lain.bgm.tv/r/400/pic/cover/l/51/3f/391496_5G4nn.jpg)<br>作者: 野田宏 |  |
 | saikyou degarashi ouji no anyaku teii arasoi | 最强废渣皇子暗中活跃于帝位之争 | ![](https://lain.bgm.tv/r/400/pic/cover/l/a7/a6/456081_Bs2nE.jpg)<br>日语：最強出涸らし皇子の暗躍帝位争い<br>作者：タンバ |  |
 | maebashi witches | 前桥魔女 | ![](https://lain.bgm.tv/r/400/pic/cover/l/a8/e1/511207_gAoK3.jpg)<br>日语：前橋ウィッチーズ<br>作者： サンライズ |  |
