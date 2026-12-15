@@ -10773,6 +10773,7 @@ example:
 | cliffheart | 崖心 | ![](https://bkimg.cdn.bcebos.com/pic/55e736d12f2eb9389b50872377349235e5dde611c191)<br>出自作品:`arknights` |  |
 | lava | 炎熔 | ![](https://bkimg.cdn.bcebos.com/pic/9358d109b3de9c82d158d43e1acb970a19d8bc3ee562)<br>出自作品:`arknights` |  |
 | parasoul | 帕娜索 | ![](https://static.wikia.nocookie.net/vsbattles/images/f/f4/Parasoulrender.png)<br>出自作品:`skullgirls` |  |
+| yuuka houkou | 宝交祐佳 | ![](https://t.vndb.org/ch/88/14788.jpg)<br>出自游戏：Berry's |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
