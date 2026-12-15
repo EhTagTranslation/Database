@@ -10770,6 +10770,7 @@ example:
 | pliszka | 鹡鸰 | ![](https://bkimg.cdn.bcebos.com/pic/e1fe9925bc315c6034a83cd8adecdc1349540923d9cd)<br>出自作品:`starward` |  |
 | manaka sajou | 沙条爱歌 | ![](https://static.wikia.nocookie.net/typemoon/images/a/a5/Manaka_Fragments_of_Blue_and_Silver.png)<br>日语：さじょう まなか<br>出自作品:`fate prototype` |  |
 | takao ameku | 天久鹰央 | ![](https://bkimg.cdn.bcebos.com/pic/5d6034a85edf8db1cb13a1a0947aca54564e9358dee7)<br>出自作品:`ameku takao no suiri karte` |  |
+| cliffheart | 崖心 | ![](https://bkimg.cdn.bcebos.com/pic/55e736d12f2eb9389b50872377349235e5dde611c191)<br>出自作品:`arknights` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
