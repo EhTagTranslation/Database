@@ -2234,7 +2234,7 @@ example:
 | isuzu sento | 千斗五十铃 | ![](https://img.moegirl.org.cn/common/6/69/Sento_Isuzu.png)<br>所属作品: `p:amagi brilliant park`<br>美少女转学生、理论上的三无本体为粉红色二头身河童。有两个明显的呆毛。<br>其正体是“甘辉”引以为豪的近卫队军士，原代理经理，本名伊丝兹露哈·森托西雅。在可儿江西也担任代理经理后，成为他的首席秘书。 | [萌娘百科](https://zh.moegirl.org.cn/千斗五十铃) |
 | latifa fleuranza | 拉媞珐·芙尔兰札 | ![](https://img.moegirl.org.cn/common/2/2e/Latifah_Fleuranza.png)<br>出自作品:`amagi brilliant park` | [萌娘百科](https://zh.moegirl.org.cn/拉媞珐·芙尔兰札) |
 | salama | 莎罗曼 | ![](https://img.moegirl.org.cn/common/3/38/Saramā.png)<br>所属作品：`amagi brilliant park`<br>出身于魔法国度“艾勒门提姆（Elementium）法国”的火之妖精，有一点点使用火的能力，但是无法熄灭火。<br>现任歌舞剧场“元素馆”内表演歌舞剧的演员，与缪斯、席尔菲和柯波莉是队友。 | [萌娘百科](https://zh.moegirl.org.cn/莎罗曼) |
-| sylphy | 西尔菲 | ![](https://img.moegirl.org.cn/common/f/fe/Shirufi.png)<br>所属作品：`amagi brilliant park`<br>出身于魔法国度“艾勒门提姆（Elementium）法国”的风之妖精。<br>现任歌舞剧场“元素馆”内表演歌舞剧的演员，与缪斯、莎罗曼和柯波莉是同僚。 | [萌娘百科](https://zh.moegirl.org.cn/席尔菲) |
+| sylphy | 西尔菲 | ①![](https://bkimg.cdn.bcebos.com/pic/96dda144ad345982b2b7533cdeac26adcbef76092e5e)<br>出自作品:`mob kara hajimaru tansaku eiyuutan`<br>②![](https://img.moegirl.org.cn/common/f/fe/Shirufi.png)<br>出自作品：`amagi brilliant park` | [萌娘百科](https://zh.moegirl.org.cn/席尔菲) |
 | muse | 缪斯 | ![](https://img.moegirl.org.cn/common/8/86/Myu.png)<br>所属作品：`amagi brilliant park`<br>出身于甘城光辉游乐园所属的魔法国度"红枫乐园"之友邦"Elementium法国"的水之妖精。是一位欧系元气美少女。 | [萌娘百科](https://zh.moegirl.org.cn/缪斯%28甘城光辉游乐园%29#) |
 | kobory | 柯波莉 | ![](https://img.moegirl.org.cn/common/c/c5/Kobori.png)<br>所属作品：`amagi brilliant park`<br>出身于魔法国度“艾勒门提姆（Elementium）法国”的土之妖精，喜欢腐叶土，会使用让腐烂早一点发生的魔法。现任歌舞剧场“元素馆”内表演歌舞剧的演员，与缪斯、莎罗曼和席尔菲是同僚。 | [萌娘百科](https://zh.moegirl.org.cn/柯波莉) |
 | eiko adachi | 安达映子 |  |  |
