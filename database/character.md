@@ -10774,6 +10774,7 @@ example:
 | lava | 炎熔 | ![](https://bkimg.cdn.bcebos.com/pic/9358d109b3de9c82d158d43e1acb970a19d8bc3ee562)<br>出自作品:`arknights` |  |
 | parasoul | 帕娜索 | ![](https://static.wikia.nocookie.net/vsbattles/images/f/f4/Parasoulrender.png)<br>出自作品:`skullgirls` |  |
 | yuuka houkou | 宝交祐佳 | ![](https://t.vndb.org/ch/88/14788.jpg)<br>出自游戏：Berry's |  |
+| setarau tetora | 塞塔劳·特特拉 | 出自作品:`shuukan watashi no onii-chan` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
