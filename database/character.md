@@ -10767,6 +10767,7 @@ example:
 | chitose amano | 天野千岁 | ![](https://static.tvtropes.org/pmwiki/pub/images/mydress_chitose1.png)<br>出自作品:`sono bisque doll wa koi o suru` |  |
 | herja | ‌赫丽雅 | ![](https://gbf.wiki/images/thumb/2/2e/Npc_profile_3040271000_01.png/493px-Npc_profile_3040271000_01.png.webp)<br>出自作品:`granblue fantasy` |  |
 | filgia parvain | 菲尔吉雅·帕尔文 | ![](https://ehgt.org/w/02/877/16504-3udwa2cl.webp)<br>日语：フィルギア・パーヴェイン<br>出自作品:`dark summoner to dekiteiru` |  |
+| pliszka | 鹡鸰 | ![](https://bkimg.cdn.bcebos.com/pic/e1fe9925bc315c6034a83cd8adecdc1349540923d9cd)<br>出自作品:`starward` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
