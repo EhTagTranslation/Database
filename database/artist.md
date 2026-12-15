@@ -15946,6 +15946,7 @@ example:
 | yuuki yuki | 優希ユキ |  |  |
 | novak | のばく |  |  |
 | tonezato honu | 豊音里ホヌ |  |  |
+| gennsui | 元帥 |  |  |
 
 <!--TEMPLATE:
 |  |  |  |  |
