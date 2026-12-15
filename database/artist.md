@@ -15947,6 +15947,7 @@ example:
 | novak | のばく |  |  |
 | tonezato honu | 豊音里ホヌ |  |  |
 | gennsui | 元帥 |  |  |
+| aoi yoru | アオイヨル |  |  |
 
 <!--TEMPLATE:
 |  |  |  |  |
