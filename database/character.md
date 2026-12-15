@@ -10761,6 +10761,7 @@ example:
 | jun sakurada | 樱田纯 |  |  |
 | hikari kuroda | 黑田光 |  |  |
 | nu wa | 女娲 | ![](https://game.gtimg.cn/images/yxzj/zlkdatasys/ip/hero/m//image/20210909/16311719346553.png)<br>出自作品:`honor of kings` |  |
+| garo | 伽罗 | ![](https://game.gtimg.cn/images/yxzj/zlkdatasys/ip/hero/m//image/20210908/16310970616817.png)<br>出自作品:`honor of kings` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
