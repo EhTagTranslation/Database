@@ -692,7 +692,7 @@ example:
 | snow white and the seven dwarfs | 白雪公主和七个小矮人 |  |  |
 | shadowverse | 影之诗 |  | [萌娘百科](https://zh.moegirl.org.cn/影之诗) |
 | eyeshield 21 | 光速跑者21号 |  |  |
-| skullgirls | 骷髅女孩 |  |  |
+| skullgirls | 骷髅女孩 | ![](https://bkimg.cdn.bcebos.com/pic/9f510fb30f2442a7e436559cdf43ad4bd11302ca) |  |
 | the ring | 午夜凶铃 |  |  |
 | the lord of the rings | 指环王 |  |  |
 | the matrix | 黑客帝国 |  |  |
