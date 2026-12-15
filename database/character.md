@@ -10760,6 +10760,7 @@ example:
 | louis arneb | 鲁伊·阿内芙 | ![](https://static.wikia.nocookie.net/rezero/images/4/44/Rui_Arneb_Anime_Season_4_Design.png)<br>出自作品:`re zero kara hajimeru isekai seikatsu` |  |
 | jun sakurada | 樱田纯 |  |  |
 | hikari kuroda | 黑田光 |  |  |
+| nu wa | 女娲 | ![](https://game.gtimg.cn/images/yxzj/zlkdatasys/ip/hero/m//image/20210909/16311719346553.png)<br>出自作品:`honor of kings` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
