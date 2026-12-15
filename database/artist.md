@@ -11934,7 +11934,7 @@ example:
 | yuzuki yuno | 柚木ゆの |  |  |
 | yuzuko syou | ゆずこしょう |  |  |
 | yuzupon | ゆずぽん |  |  |
-| yuzuriha | 让叶 |  |  |
+| yuzuriha | 让叶 | 譲葉 |  |
 | yuzushiko | ゆずしこ |  |  |
 | yuzuyoukan | ゆずようかん |  |  |
 | z-s-e | z-s-e |  |  |
