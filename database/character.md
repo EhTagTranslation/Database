@@ -10775,7 +10775,7 @@ example:
 | parasoul | 帕娜索 | ![](https://static.wikia.nocookie.net/vsbattles/images/f/f4/Parasoulrender.png)<br>出自作品:`skullgirls` |  |
 | yuuka houkou | 宝交祐佳 | ![](https://t.vndb.org/ch/88/14788.jpg)<br>出自游戏：Berry's |  |
 | setarau tetora | 塞塔劳·特特拉 | 出自作品:`shuukan watashi no onii-chan` |  |
-| clarice fia atlee | 克拉莉丝·菲亚·亚托利 | ![](https://static.wikia.nocookie.net/otome-games-is-tough-for-mobs/images/d/d3/Cla-01.png)<br>日语：クラリス・ フィア・アトリー<br>出自作品:`otome game sekai wa mob ni kibishii sekai desu` |  |
+| clarice fia atlee | 克拉莉丝·菲亚·亚托利 | ![](https://lain.bgm.tv/r/400/pic/crt/l/7e/ce/111244_crt_XzkIz.jpg?r=1653870707)<br>日语：クラリス・ フィア・アトリー<br>出自作品:`otome game sekai wa mob ni kibishii sekai desu` |  |
 | marie fou lafan | ‌玛丽艾·冯·拉梵 | ![](https://static.wikia.nocookie.net/otome-games-is-tough-for-mobs/images/c/c4/Marie-00.png)<br>日语：マリエ・フォウ・ラーファン<br>出自作品:`otome game sekai wa mob ni kibishii sekai desu` |  |
 
 <!--TEMPLATE: 
