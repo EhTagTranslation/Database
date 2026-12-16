@@ -10779,6 +10779,7 @@ example:
 | marie fou lafan | ‌玛丽艾·冯·拉梵 | ![](https://static.wikia.nocookie.net/otome-games-is-tough-for-mobs/images/c/c4/Marie-00.png)<br>日语：マリエ・フォウ・ラーファン<br>出自作品:`otome game sekai wa mob ni kibishii sekai desu` |  |
 | krai andrey | 克莱‧安东黎西 | ![](https://bkimg.cdn.bcebos.com/pic/5243fbf2b2119313b07e07d31a611bd7912397dd2704)<br>出自作品:`nageki no bourei ha intai shitai` |  |
 | rhuda runebeck | 露妲·伦贝克 | ![](https://bkimg.cdn.bcebos.com/pic/8ad4b31c8701a18b87d65b16e176100828381f30506a)<br>出自作品:`nageki no bourei ha intai shitai` |  |
+| yuki yukishita | 雪下祐树 | ![](https://bkimg.cdn.bcebos.com/pic/96dda144ad345982b2b74c07b5a826adcbef77092eab)<br>日语：ゆきした ゆうき<br>出自作品:`yowayowa sensei` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
