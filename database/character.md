@@ -9959,7 +9959,7 @@ example:
 | ash | 艾绪 | ![](https://static.wikia.nocookie.net/fireemblem/images/1/17/Ash_Borrowed_Power_Heroes.png/revision/latest?cb=20250904061526)<br>所属作品:`fire emblem heroes` | [Fandom](https://fireemblem.fandom.com/wiki/Ash) |
 | meliai | 墨利亚 | ![](https://static.wikia.nocookie.net/fireemblem/images/d/d1/Melíai_Heroes.png/revision/latest?cb=20250707224052)<br>所属作品:`fire emblem heroes` | [Fandom](https://fireemblem.fandom.com/wiki/Melíai) |
 | paula mccoy | 宝拉·马可伊 | ![](https://lain.bgm.tv/r/400/pic/crt/l/dd/1a/27076_crt_pG3gO.jpg?r=1429270767)<br>出自作品：`p:nisekoi` |  |
-| hiyori hiwamura | 鶸村日和 | ![](https://www.yowayowasensei-anime.com/assets/character/1c.webp?v3)<br>所属作品:`yowayowa sensei` |  |
+| hiyori hiwamura | 鶸村日和 | ![](https://bkimg.cdn.bcebos.com/pic/d0c8a786c9177f3e67092399c9932cc79f3df9dcf8a8)<br>日语：ひわむら ひより<br>所属作品:`yowayowa sensei` |  |
 | seri awashima | 淡岛世理 | ![](https://ami.animecharactersdatabase.com/images%20of/Seri%20Awashima/from/K/uploads/chars/5092-511398836.png)<br>所属作品：`p:k` |  |
 | liya | 莉雅 | ![](https://static.wikia.nocookie.net/dnsea/images/7/7e/Liya_movie.png)<br>出自作品:`dragon nest` |  |
 | lacrimosa | 安魂曲 | ![](https://static.wikia.nocookie.net/neverness-to-everness/images/c/c1/Lacrimosa_Portrait.png)<br>出自作品:`neverness to everness` |  |
