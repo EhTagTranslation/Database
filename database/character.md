@@ -10777,6 +10777,7 @@ example:
 | setarau tetora | 塞塔劳·特特拉 | 出自作品:`shuukan watashi no onii-chan` |  |
 | clarice fia atlee | 克拉莉丝·菲亚·亚托利 | ![](https://lain.bgm.tv/r/400/pic/crt/l/7e/ce/111244_crt_XzkIz.jpg?r=1653870707)<br>日语：クラリス・ フィア・アトリー<br>出自作品:`otome game sekai wa mob ni kibishii sekai desu` |  |
 | marie fou lafan | ‌玛丽艾·冯·拉梵 | ![](https://static.wikia.nocookie.net/otome-games-is-tough-for-mobs/images/c/c4/Marie-00.png)<br>日语：マリエ・フォウ・ラーファン<br>出自作品:`otome game sekai wa mob ni kibishii sekai desu` |  |
+| krai andrey | 克莱‧安东黎西 | ![](https://bkimg.cdn.bcebos.com/pic/5243fbf2b2119313b07e07d31a611bd7912397dd2704)<br>出自作品:`nageki no bourei ha intai shitai` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
