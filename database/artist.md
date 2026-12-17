@@ -15949,6 +15949,7 @@ example:
 | gennsui | 元帥 |  |  |
 | aoi yoru | アオイヨル |  |  |
 | egawa tatsuya | 江川达也 | 江川達也 |  |
+| yakuya | やくや |  |  |
 
 <!--TEMPLATE:
 |  |  |  |  |
