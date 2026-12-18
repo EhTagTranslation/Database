@@ -6587,7 +6587,7 @@ example:
 | sonya blade | 索尼娅・布雷德 | 刀锋索尼娅 |  |
 | meguru inaba | 因幡巡 | 因幡巡是YUZU SOFT所创作的美少女游戏《魔女的夜宴》的登场角色，女主角之一。<br>![](https://img.moegirl.org.cn/common/thumb/2/2c/因幡巡立绘.png/320px-因幡巡立绘.png)<br>因幡めぐる | [萌娘百科](https://zh.moegirl.org.cn/因幡巡) |
 | rurudo lion | Rurudo Lion | 女性画师rurudo的虚拟形象 |  |
-| tan otori | 尾鸟绽 | 尾鸟绽（日语：尾鳥（おとり） 綻（たん））是由无知麻吕创作的漫画《脑洞学生会》的登场角色。<br>尾鳥綻<br>![](https://img.moegirl.org.cn/common/5/53/Otori_Tan.jpg) | [萌娘百科](https://zh.moegirl.org.cn/尾鸟绽) |
+| tan otori | 尾鸟绽 | ![](https://bkimg.cdn.bcebos.com/pic/a6efce1b9d16fdfaaf514e9a0dd29b5494eef01fcd0b)<br>出自作品:`seitokai ni mo ana wa aru` | [萌娘百科](https://zh.moegirl.org.cn/尾鸟绽) |
 | houjou | 北条 | ![](https://static.wikia.nocookie.net/karakai-jouzu-no-takagi-san/images/a/ae/Houjou_Anime_Design.jpeg)<br>出自作品:`karakai jouzu no takagi-san` | [Fandom](https://karakai-jouzu-no-takagi-san.fandom.com/wiki/Houjou) |
 | nefelpitou | 尼飞比特 | ![](https://static.wikia.nocookie.net/hunterxhunter/images/1/19/Neferpitou_2011_Design.png)<br>所属作品：`hunter x hunter` |  |
 | goreinu | 果列奴 |  |  |
