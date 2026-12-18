@@ -10758,7 +10758,7 @@ example:
 | xylo forbartz | 赛罗·弗巴茨 | ![](https://bkimg.cdn.bcebos.com/pic/a2cc7cd98d1001e939013902f2526cec54e736d13930)<br>出自作品:`yuusha-kei ni shosu` |  |
 | lululee ashford | 露露莉·艾修弗特 | ![](https://bkimg.cdn.bcebos.com/pic/d1a20cf431adcbef7609f2500df639dda3cc7cd93169)<br>出自作品:`girumasu` |  |
 | louis arneb | 鲁伊·阿内芙 | ![](https://static.wikia.nocookie.net/rezero/images/4/44/Rui_Arneb_Anime_Season_4_Design.png)<br>出自作品:`re zero kara hajimeru isekai seikatsu` |  |
-| jun sakurada | 樱田纯 |  |  |
+| jun sakurada | 樱田纯 | ![](https://bkimg.cdn.bcebos.com/pic/d4628535e5dde71146ffdf59adefce1b9d166174)<br>出自作品:`rozen maiden` |  |
 | hikari kuroda | 黑田光 | ![](https://ehgt.org/w/02/485/18209-scqg2nsm.webp)<br>出自作品：泡我家的黑田同学 |  |
 | nu wa | 女娲 | ![](https://game.gtimg.cn/images/yxzj/zlkdatasys/ip/hero/m//image/20210909/16311719346553.png)<br>出自作品:`honor of kings` |  |
 | garo | 伽罗 | ![](https://game.gtimg.cn/images/yxzj/zlkdatasys/ip/hero/m//image/20210908/16310970616817.png)<br>出自作品:`honor of kings` |  |
