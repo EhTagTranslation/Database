@@ -10782,6 +10782,7 @@ example:
 | yuki yukishita | 雪下祐树 | ![](https://bkimg.cdn.bcebos.com/pic/96dda144ad345982b2b74c07b5a826adcbef77092eab)<br>日语：ゆきした ゆうき<br>出自作品:`yowayowa sensei` |  |
 | rintaro tsumugi | 䌷凜太郎 | ![](https://bkimg.cdn.bcebos.com/pic/8b13632762d0f703918f0ab862a7463d269759ee6f1b)<br>出自作品:`kaoru hana wa rin to saku` |  |
 | liverpool | 利物浦 | ![](https://azurlane.netojuu.com/images/thumb/e/e3/LiverpoolRPGWithoutBG.png/1398px-LiverpoolRPGWithoutBG.png)<br>出自作品:`azur lane` |  |
+| chloe honma | 本间黑江 | ![](https://lain.bgm.tv/r/400/pic/crt/l/79/76/160264_crt_4ZJE2.jpg)<br>日语：本間クロエ<br>出自作品:`seitokai ni mo ana wa aru` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
