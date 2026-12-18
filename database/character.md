@@ -10415,7 +10415,7 @@ example:
 | shitotsu tomesode | 留袖四衲 | 出自作品:`nue no onmyouji` |  |
 | shiroha fujino | 藤乃代叶 | ![](https://lain.bgm.tv/r/400/pic/crt/l/8e/b6/190362_crt_mG005.jpg)<br>出自作品:`nue no onmyouji` |  |
 | kathy | 凯西 | 日语：キャシー<br>出自作品:`nue no onmyouji` |  |
-| satomi hiratsuka | 平冢敏深 | ![](https://lain.bgm.tv/r/400/pic/crt/l/96/d7/160256_crt_jXirQ.jpg)<br>出自作品:`seitokai ni mo ana wa aru` |  |
+| satomi hiratsuka | 平冢敏深 | ![](https://bkimg.cdn.bcebos.com/pic/9825bc315c6034a85edf47f5724e5e540923dd54d80b)<br>出自作品:`seitokai ni mo ana wa aru` |  |
 | bartolomeo colleoni | 巴托洛梅奥· 科莱奥尼 | ![](https://azurlane.netojuu.com/images/thumb/2/22/Bartolomeo_ColleoniWithoutBG.png/1630px-Bartolomeo_ColleoniWithoutBG.png)<br><br>出自作品:`azur lane` |  |
 | gallant | 勇气 | ![](https://azurlane.netojuu.com/images/thumb/2/2f/GallantHome_RelaxationWithoutBG.png/601px-GallantHome_RelaxationWithoutBG.png)<br>![](https://azurlane.netojuu.com/images/thumb/0/08/GallantWithoutBG.png/842px-GallantWithoutBG.png)<br>出自作品:`azur lane` |  |
 | kazan | 喀山 | ![](https://azurlane.netojuu.com/images/thumb/c/c9/KazanHome_RelaxationWithoutBG.png/480px-KazanHome_RelaxationWithoutBG.png)<br>![](https://azurlane.netojuu.com/images/thumb/3/33/Kazan.png/1397px-Kazan.png)<br>出自作品:`azur lane` |  |
