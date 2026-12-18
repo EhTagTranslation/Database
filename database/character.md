@@ -10364,7 +10364,7 @@ example:
 | marielle | 玛莉艾儿（坂本鞠绘） | ![](https://static.wikia.nocookie.net/log-horizon/images/c/c8/Maryelle_sng_ur.png)<br>日语：マリエール<br>出自作品:`log horizon` |  |
 | shiroe | 城惠（城钟惠） | ![](https://static.wikia.nocookie.net/log-horizon/images/4/42/Shiroe_sng_lr.png)<br>日语：シロエ<br>外号：腹黑眼镜<br>出自作品:`log horizon` |  |
 | cardin winchester | 卡登·温彻斯特‌ | 出自作品:`rwby` |  |
-| arisu terui | 照井有栖 | ![](https://lain.bgm.tv/r/400/pic/crt/l/ed/f3/133206_crt_c3txF.jpg)<br>日语：照井ありす<br>出自作品:`seitokai ni mo ana wa aru` |  |
+| arisu terui | 照井有栖 | ![](https://bkimg.cdn.bcebos.com/pic/3b292df5e0fe9925bc319b248df549df8db1cb13db0b)<br>日语：照井ありす<br>出自作品:`seitokai ni mo ana wa aru` |  |
 | fukuma | 伏摩 | ![](https://static.wikia.nocookie.net/mato-seihei-no-slave/images/b/b1/Fukuma_manga_pfp.webp)<br>出自作品:`mato seihei no slave` |  |
 | senta yamada asaemon | 山田浅卫门仙汰 | ![](https://static.wikia.nocookie.net/jigokuraku/images/9/96/Yamada_Asaemon_Senta_Anime_Concept_Art.png)<br>出自作品:`jigokuraku` |  |
 | anju nabari | 隐杏珠 | ![](https://t.vndb.org/ch/99/180599.jpg)<br>出自作品:`limelight lemonade jam` |  |
