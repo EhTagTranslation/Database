@@ -15950,6 +15950,7 @@ example:
 | aoi yoru | アオイヨル |  |  |
 | egawa tatsuya | 江川达也 | 江川達也 |  |
 | yakuya | やくや |  |  |
+| maruko tooto | 丸子とーと |  |  |
 
 <!--TEMPLATE:
 |  |  |  |  |
