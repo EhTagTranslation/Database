@@ -10784,6 +10784,7 @@ example:
 | liverpool | 利物浦 | ![](https://azurlane.netojuu.com/images/thumb/e/e3/LiverpoolRPGWithoutBG.png/1398px-LiverpoolRPGWithoutBG.png)<br>出自作品:`azur lane` |  |
 | chloe honma | 本间黑江 | ![](https://lain.bgm.tv/r/400/pic/crt/l/79/76/160264_crt_4ZJE2.jpg)<br>日语：本間クロエ<br>出自作品:`seitokai ni mo ana wa aru` |  |
 | anais | 艾妮丝 | ![](https://patchwiki.biligame.com/images/ap/thumb/f/f3/j8cunr2y3nfml9nn72hcft68nk5pbqg.png/1740px-Tex_icon_hero_get_112002.png)<br>出自作品:`azur promilia` |  |
+| hatsumi hanamura | 花邑初实 | ![](https://static.wikia.nocookie.net/magiex/images/2/2f/Magicalexplorer-chara-hatsumi-anime.png)<br>出自作品:`magical explorer` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
