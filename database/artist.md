@@ -15952,6 +15952,7 @@ example:
 | yakuya | やくや |  |  |
 | maruko tooto | 丸子とーと |  |  |
 | leveen | Leveen | 国人画师 | [pixiv](https://www.pixiv.net/users/47042747) |
+| omuankou | おむあんこ |  |  |
 
 <!--TEMPLATE:
 |  |  |  |  |
