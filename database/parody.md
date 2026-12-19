@@ -2481,7 +2481,7 @@ example:
 | crosscode | 远星物语 |  | [维基百科](https://zh.wikipedia.org/wiki/遠星物語) |
 | love live bluebird | ![LL](https://raw.githubusercontent.com/wiki/EhTagTranslation/Database/database-icon/love%20live.webp)生如百戏难！LOVELIVE! 青鸟 | ![](https://static.wikia.nocookie.net/love-live/images/e/e3/Ikizu_Live!_LOVE_LIVE!_BLUEBIRD_Key_Visual.jpg)<br>生如百戏难！LOVELIVE! 青鸟（日语：イキヅライブ！ LOVELIVE! BLUEBIRD；英语：IKIZULIVE! LOVELIVE! BLUEBIRD）是2025年2月公布的LoveLive!系列的学园偶像企划。 | [萌娘百科](https://zh.moegirl.org.cn/生如百戏难！LOVELIVE!_BLUEBIRD) \| [Fandom](https://love-live.fandom.com/wiki/Ikizu_Live!_LOVE_LIVE!_BLUEBIRD)<br>[企划官网](https://www.lovelive-anime.jp/lovehigh) |
 | manyuu hikenchou | 魔乳秘劍帖 |  |  |
-| shangri-la frontier | 香格里拉边境～粪作猎人向神作游戏发起挑战 |  | [百度百科](https://baike.baidu.com/item/香格里拉边境～粪作猎人向神作游戏发起挑战～/63424625) |
+| shangri-la frontier | 香格里拉边境～粪作猎人向神作游戏发起挑战 | ![](https://bkimg.cdn.bcebos.com/pic/b3fb43166d224f4a20a4106cc3a087529822720e7b0e)<br>日语：シャングリラ・フロンティア～クソゲーハンター、神ゲーに挑まんとす～ | [百度百科](https://baike.baidu.com/item/香格里拉边境～粪作猎人向神作游戏发起挑战～/63424625) |
 | dragon poker | 龙族扑克 |  | [百度百科](https://baike.baidu.com/item/龍族撲克) |
 | project zomboid | 僵尸毁灭工程 |  | [维基百科](https://zh.wikipedia.org/wiki/僵尸毁灭工程) |
 | liars bar | 骗子酒吧 |  | [tvtropes.org](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/LiarsBar) [Steam](https://store.steampowered.com/app/3097560/Liars_Bar/) |
