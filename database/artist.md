@@ -15956,6 +15956,7 @@ example:
 | heisei | へいせい |  |  |
 | namiki nazu | 並木なず |  |  |
 | moeno yukiji | 萠乃雪路 |  |  |
+| pucachi | ぷかち |  |  |
 
 <!--TEMPLATE:
 |  |  |  |  |
