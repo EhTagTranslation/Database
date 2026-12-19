@@ -14442,6 +14442,7 @@ example:
 | tonjiru stock kanryou desu wa | 豚汁ストック完了ですわっ! |  |  |
 | aoi-dou | アオイ堂 |  |  |
 | atuworks | あてゅわぁくす | Atuworks，あてゅ・わぁくす |  |
+| room101 | 101号室 |  |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
