@@ -14443,6 +14443,7 @@ example:
 | aoi-dou | アオイ堂 |  |  |
 | atuworks | あてゅわぁくす | Atuworks，あてゅ・わぁくす |  |
 | room101 | 101号室 |  |  |
+| puccacino | ぷかちーの |  |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
