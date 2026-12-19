@@ -15951,6 +15951,7 @@ example:
 | egawa tatsuya | 江川达也 | 江川達也 |  |
 | yakuya | やくや |  |  |
 | maruko tooto | 丸子とーと |  |  |
+| leveen | Leveen | 国人画师 | [pixiv](https://www.pixiv.net/users/47042747) |
 
 <!--TEMPLATE:
 |  |  |  |  |
