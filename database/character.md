@@ -10166,7 +10166,7 @@ example:
 | sarasa watanabe | 渡边更纱 | ![](https://static.wikia.nocookie.net/kageki-shojo/images/a/ae/67712-245431534.png)<br>日语：渡辺さらさ<br>出自作品:`kageki shojo` |  |
 | kitakoji hisui | 北小路翡翠 | ![](https://static.wikia.nocookie.net/virtualyoutuber/images/9/91/Kitakoji_Hisui_Portrait_2.png)<br>日语：北小路ヒスイ / きたこうじひすい<br>所属社团：`p:nijisanji` | [Fandom](https://virtualyoutuber.fandom.com/wiki/Kitakoji_Hisui) \| [萌娘百科](https://zh.moegirl.org.cn/北小路翡翠) |
 | cure eclair | 帆羽来爱 (闪耀天使) | ![](https://static.wikia.nocookie.net/prettycure/images/9/9b/Kurea_Cure_Eclair_Profile.png)<br>日语：帆羽くれあ / ほわくれあ<br>出自作品：`p:meitantei precure` | [萌娘百科](https://zh.moegirl.org.cn/帆羽来爱) \| [Fandom](https://prettycure.fandom.com/wiki/Howa_Kurea) |
-| claret flint | 克拉蕾·弗林特 | ![](https://static.wikia.nocookie.net/zenless-zone-zero/images/7/7c/Agent_Claret_Flint_Portrait.png)<br>出自作品:`zenless zone zero` |  |
+| claret flint | 克拉蕾·弗林特 | ![](https://bkimg.cdn.bcebos.com/pic/eac4b74543a98226cffc96e4d4dfae014a90f703bdf9)<br>出自作品:`zenless zone zero` |  |
 | qingxiao | 清霄 | ![](https://static.wikia.nocookie.net/wutheringwaves/images/2/26/Qingxiao_Full_Sprite.png)<br>出自作品:`wuthering waves` |  |
 | red rose | 红蔷薇 | ![](https://static.wikia.nocookie.net/silverpalace/images/4/47/Red_Rose_Splash_Art.png)<br>出自作品:`silver palace` |  |
 | marian andreotti | 茉莉安·安德烈奥蒂 | ![](https://static.wikia.nocookie.net/snowbreak/images/e/ef/Mariansprite.png)<br>![](https://static.wikia.nocookie.net/snowbreak/images/9/9d/Aquila.gif)<br>出自作品:`snowbreak containment zone` |  |
