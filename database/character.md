@@ -10791,6 +10791,7 @@ example:
 | lailah | 莱拉 | ![](https://bkimg.cdn.bcebos.com/pic/54fbb2fb43166d22ba321c79412309f79152d292)<br>日语：ライラ<br>出自作品:`tales of zestiria` |  |
 | symonne | 希蒙 | ![](https://static.wikia.nocookie.net/tales-of-the-rays/images/c/c1/-portrait-_Symonne.png)<br>出自作品:`tales of zestiria` |  |
 | edna | 艾德娜 | ![](https://bkimg.cdn.bcebos.com/pic/b2de9c82d158ccbf5599e9e91ed8bc3eb135413f)<br>日语：エドナ<br>出自作品:`tales of zestiria` |  |
+| alisha diphda | 艾丽夏 | ![](https://bkimg.cdn.bcebos.com/pic/5bafa40f4bfbfbed1a1338927ff0f736aec31f90)<br>日语：アリーシャ<br>出自作品:`tales of zestiria` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
