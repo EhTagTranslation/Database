@@ -10787,6 +10787,7 @@ example:
 | hatsumi hanamura | 花邑初实 | ![](https://static.wikia.nocookie.net/magiex/images/2/2f/Magicalexplorer-chara-hatsumi-anime.png)<br>出自作品:`magical explorer` |  |
 | ruija | 路易贾 | ![](https://lain.bgm.tv/r/400/pic/crt/l/3b/a4/148117_crt_Hww9l.jpg)<br>日语：ルイージャ<br>出自作品:`magical explorer` |  |
 | matama akoya | 阿古屋真珠 |  |  |
+| lisette | 莉泽特 | ![](https://static.wikia.nocookie.net/stella-glow/images/1/11/Lisettewitch.png)<br>日语：リゼット<br>出自作品:`stella glow` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
