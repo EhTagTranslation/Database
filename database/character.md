@@ -10795,6 +10795,7 @@ example:
 | sorey | 史雷 | ![](https://bkimg.cdn.bcebos.com/pic/9e3df8dcd100baa1e4d3e6574010b912c9fc2e5a)<br>出自作品:`tales of zestiria` |  |
 | mikleo | 米库里欧 | ![](https://bkimg.cdn.bcebos.com/pic/6d81800a19d8bc3edda20927858ba61ea9d345b0)<br>出自作品:`tales of zestiria` |  |
 | rita mordio | 莉塔·莫尔帝欧 | ![](https://bkimg.cdn.bcebos.com/pic/8435e5dde71190ef776526a2c61b9d16fdfa6034)<br>出自作品:`tales of vesperia` |  |
+| zaveid | 札维塔 | ![](https://bkimg.cdn.bcebos.com/pic/b8389b504fc2d56293da8c3ee01190ef77c66c16)<br>出自作品:`tales of zestiria` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
