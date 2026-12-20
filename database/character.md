@@ -9245,7 +9245,7 @@ example:
 | mei kinosaki | 城崎芽 | ![](https://static.wikia.nocookie.net/marriagetoxin/images/8/8c/Mei_Kinosaki_-_anime_design_2.png)<br>日语：城崎メイ<br>所属作品：`marriagetoxin` |  |
 | tsukushi aria | 月紫亚里亚 | ![](https://static.wikia.nocookie.net/virtualyoutuber/images/f/fa/Aria_full_body.png)<br>日语：月紫アリア<br>所属团体：Re:AcT |  |
 | machika | 玛奇卡 | ![](https://static.wikia.nocookie.net/megaman/images/d/d0/Dragon_Poker_Machika_%28Serenade_Ver%29.png)<br>日语：マチカ<br>所属作品：`dragon poker` |  |
-| velina airgid | 维琳娜·艾嘉德 | ![](https://static.wikia.nocookie.net/zenless-zone-zero/images/c/cf/Agent_Velina_Airgid_Portrait.png)<br>所属作品：`zenless zone zero` |  |
+| velina airgid | 维琳娜·艾嘉德 | ![](https://bkimg.cdn.bcebos.com/pic/50da81cb39dbb6fd526621ebd878bc18972bd50799f3)<br>所属作品：`zenless zone zero` |  |
 | norma hollowell | 诺姆·霍洛维尔 | ![](https://bkimg.cdn.bcebos.com/pic/7aec54e736d12f2eb9380c5d9d9ec2628535e5ddc2c3)<br>所属作品：`zenless zone zero` |  |
 | catcher | 阿列什 | ![](https://patchwiki.biligame.com/images/zmd/6/6a/ghpzulbxkn3ti4w1ohmqnb5yaszgqk7.png)<br>所属作品：`arknights endfield` | [BILIGAME WIKI](https://wiki.biligame.com/zmd/?curid=323) |
 | elan ceres | 伊兰·凯莱斯 | ![](https://static.wikia.nocookie.net/gundam/images/c/c4/Lelelelelelel.png)<br>所属作品：`mobile suit gundam the witch from mercury` |  |
