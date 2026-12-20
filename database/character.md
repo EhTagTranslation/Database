@@ -10427,7 +10427,7 @@ example:
 | hai chou | 海筹 | ![](https://azurlane.netojuu.com/images/thumb/1/1e/Hai_ChouSpringWithoutBG.png/1046px-Hai_ChouSpringWithoutBG.png)<br>![](https://azurlane.netojuu.com/images/thumb/b/bc/Hai_ChouWithoutBG.png/1570px-Hai_ChouWithoutBG.png)<br>出自作品:`azur lane` |  |
 | gotz von berlichingen | 戈达·冯·贝格海姆 | ![](https://azurlane.netojuu.com/images/thumb/c/c3/Götz_von_BerlichingenSummerWithoutBG.png/1176px-Götz_von_BerlichingenSummerWithoutBG.png)<br>![](https://azurlane.netojuu.com/images/thumb/9/9a/Götz_von_BerlichingenWithoutBG.png/1243px-Götz_von_BerlichingenWithoutBG.png)<br>出自作品:`azur lane` |  |
 | asmoday | 阿斯莫代 | ![](https://static.wikia.nocookie.net/gensin-impact/images/e/e8/NPC_Asmoday.png)<br>出自作品:`genshin impact` |  |
-| phoenix reffaella | 菲欧妮·蕾法爱菈‌ | ![](https://static.wikia.nocookie.net/zenless-zone-zero/images/0/03/Agent_Phoenix_Reffaella_Portrait.png)<br>出自作品:`zenless zone zero` |  |
+| phoenix reffaella | 菲欧妮·蕾法爱菈‌ | ![](https://bkimg.cdn.bcebos.com/pic/7aec54e736d12f2eb9386a2f379fc2628535e5ddc274)<br>出自作品:`zenless zone zero` |  |
 | lane aim | 雷恩·艾姆 | ![](https://static.wikia.nocookie.net/gundam/images/6/62/Lane_Aim.png)<br>出自作品:`mobile suit gundam hathaways flash` |  |
 | hyakuto kyoko | 百灯响子 | ![](https://hololive.hololivepro.com/wp-content/uploads/2023/09/Hyakuto-Kyoko_pr-img_01.webp)<br>日语：百灯キョーコ<br>所属社团:`hololive` |  |
 | biko pegasus | 微光飞驹 | ![](https://static.wikia.nocookie.net/umamusume/images/2/2c/Biko_Pegasus_%28Race%29.png)<br>出自作品:`uma musume pretty derby` |  |
