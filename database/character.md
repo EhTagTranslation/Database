@@ -9231,7 +9231,7 @@ example:
 | koganei niko | 虎金妃笑虎 | ![](https://hololive.hololivepro.com/wp-content/uploads/2023/09/Koganei-Niko_pr-img_01_a.png)<br>所属社团`hololive` |  |
 | bouquet | 布凯‧拉 | ![](https://static.wikia.nocookie.net/bluedragon/images/9/9e/Blue-dragon-53ef20f10affd.png)<br>日语：ブーケ<br>所属作品：`blue dragon` |  |
 | zola | 左拉 | ![](https://static.wikia.nocookie.net/bluedragon/images/3/3f/Blue-Dragon_Zolaboxart_160w-1-.jpg)<br>日语：ゾラ<br>所属作品：`blue dragon` |  |
-| promeia | 普罗米娅 | ![](https://fastcdn.hoyoverse.com/content-v2/nap/163316/ae8fea3490c208e1ec5472225d95f9bc_8958211200051508612.png)<br>所属作品：`zenless zone zero` |  |
+| promeia | 普罗米娅 | ![](https://bkimg.cdn.bcebos.com/pic/d8f9d72a6059252dd42ab63baec7143b5bb5c9ea13c5)<br>所属作品：`zenless zone zero` |  |
 | yuriko okada | 冈田百合子 | ![](https://lain.bgm.tv/r/400/pic/crt/l/cb/8d/178962_crt_k80fH.jpg?r=1773923307)<br>日语：岡田ユリコ<br>所属作品：`tojima tanzaburo wa kamen rider ni naritai` |  |
 | hiyuki | 绯雪 | ![](https://prod-alicdn-community.kurobbs.com/forum/70016b8f266e451b898b2003b047722c20260430.png?x-oss-process=image/format,webp)<br>所属作品：`wuthering waves` |  |
 | xaihi | 赛希 | ![](https://endfield.wiki.gg/images/thumb/Xaihi_Splash_Art.png/1024px-Xaihi_Splash_Art.png?390452)<br>所属作品：`arknights endfield` |  |
