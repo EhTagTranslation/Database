@@ -9989,7 +9989,7 @@ example:
 | lawine | 拉比涅 | ![](https://static.wikia.nocookie.net/frieren/images/1/14/Lawine_anime_profile.png)<br>出自作品:`sousou no frieren` |  |
 | kirika rosequartz | 绮莉卡·罗丝奎兹 | ![](https://ehgt.org/w/02/138/39958-1grs2uqm.webp)<br>日语：キリカ・ローズクォーツ<br>出自作品:`ansatsusha de aru ore no status ga yuusha yori mo akiraka ni tsuyoi no da ga` |  |
 | latticenail | 拉提斯内尔 | ![](https://static.wikia.nocookie.net/assassin-sutetasu-yuusha-akiraka-tsuyoi-nodaga/images/1/1c/Latticenail_Anime.png)<br>日语：ラティスネイル<br>出自作品:`ansatsusha de aru ore no status ga yuusha yori mo akiraka ni tsuyoi no da ga` |  |
-| dracaene sunbringer | 德蕾琪娜·挽昼 | ![](https://static.wikia.nocookie.net/zenless-zone-zero/images/2/2f/NPC_Dracaene_Sunbringer.png)<br>出自作品:`zenless zone zero` |  |
+| dracaene sunbringer | 德蕾琪娜·挽昼 | ![](https://bkimg.cdn.bcebos.com/pic/1e30e924b899a9014c081fe48ec81d7b02087af45fe9)<br>出自作品:`zenless zone zero` |  |
 | aki jougamine | 城峰亚希 | 出自作品:`yuusha no kuzu` |  |
 | bird kazami | 风见巴德 | ![](https://static.wikia.nocookie.net/beyblade/images/9/9b/Beyblade_X_-_Bird_Kazami_%28Remastered_Render%29.png)<br>日语：風見バード<br>出自作品:`beyblade` |  |
 | meiko meiden | 冥殿芽衣子 | ![](https://static.wikia.nocookie.net/beyblade/images/c/c0/Beyblade_X_-_Meiko_Meiden.png)<br>日语：冥殿メイコ<br>出自作品:`beyblade` |  |
