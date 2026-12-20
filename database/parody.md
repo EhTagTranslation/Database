@@ -932,7 +932,7 @@ example:
 | tales of hearts | 心灵传说 |  |  |
 | tales of graces | 圣恩传说 |  |  |
 | tales of xillia | 无尽传说 |  |  |
-| tales of zestiria | 情热传说 |  |  |
+| tales of zestiria | 情热传说 | ![](https://bkimg.cdn.bcebos.com/pic/9922720e0cf3d7ca7bcb25810b45a9096b63f724038b) |  |
 | tales of berseria | 狂战传说 |  |  |
 | tales of asteria | 星彩传说 |  |  |
 |  | ↑传说 系列 |  |  |
