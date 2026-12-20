@@ -5428,7 +5428,7 @@ example:
 | ethan winters | 伊森·温特斯 | 生化危机7.8角色 | [百度百科](https://baike.baidu.com/item/伊森·温特斯/20799755) |
 | avenger | 安哥拉曼纽 |  |  |
 | jtf mob | 正义实现委员会杂鱼酱 | ![](https://i.pixiv.cat/img-master/img/2025/03/24/22/55/43/128570413_p0_master1200.jpg)<br>所属作品：`p:blue archive` |  |
-| mana nekomiya | 猫宫又奈 | ![](https://act-upload.mihoyo.com/nap-obc-indep/2024/07/29/76099754/3762cc4676b341f6bd53127827645e6e_8663005375158146409.png?x-oss-process=image/format,webp)<br>所属作品：`zenless zone zero` | [萌娘百科](https://zh.moegirl.org.cn/猫宫又奈) |
+| mana nekomiya | 猫宫又奈 | ![](https://bkimg.cdn.bcebos.com/pic/738b4710b912c8fcc3cee599765e8545d688d43f8b68?x-bce-process=image/format,f_auto/quality,Q_70/resize,m_lfit,limit_1,w_536)<br>所属作品：`zenless zone zero` | [萌娘百科](https://zh.moegirl.org.cn/猫宫又奈) |
 | verina | 维里奈 | ![](https://patchwiki.biligame.com/images/wutheringwaves/thumb/6/63/h2v753e62fuxoyccygireroa76zkbz4.png/660px-Mc_wiki_role_verina_x1500.png)<br>出自作品:`wuthering waves` | [萌娘百科](https://zh.moegirl.org.cn/维里奈) |
 | agnes digital | 爱丽数码 | ![](https://static.wikia.nocookie.net/umamusume/images/4/4f/Agnes_Digital_%28Race%29.png)<br>所属作品：`uma musume pretty derby`<br>原型为日本纯血竞赛马匹アグネスデジタル（Agnes Digital）。 | [ピクシブ百科事典](https://dic.pixiv.net/a/アグネスデジタル%28ウマ娘%29)<br>[萌娘百科](https://zh.moegirl.org.cn/爱丽数码#google_vignette) |
 | hishi miracle | 菱钻奇宝 | ![](https://static.wikia.nocookie.net/umamusume/images/5/5e/Hishi_Miracle_%28Race%29.png)<br>所属作品：`uma musume pretty derby`<br>原型为日本纯血竞赛马匹ヒシミラクル（Hishi Miracle）。 | [萌娘百科](https://zh.moegirl.org.cn/菱钻奇宝) |
