@@ -10281,7 +10281,7 @@ example:
 | shizuno urushibara | 漆原静乃 | ![](https://static.wikia.nocookie.net/warubure/images/0/0a/Shizuno.png)<br>出自作品:`seiken tsukai no world break` |  |
 | melody wave | 美洛蒂·维芙 | ![](https://ami.animecharactersdatabase.com/images%20of/セレスティ・マクマーデン/from/ヒロイン？聖女？いいえ、オールワークスメイドです（誇）！/uploads/chars/67712-1421517838.png)<br>日语：メロディ・ウェーブ<br>出自作品:`heroine seijo iie all works maid desu hokori` |  |
 | victoire pisa | 比萨胜驹 | ![](https://patchwiki.biligame.com/images/umamusume/thumb/7/7c/cvlb3bm79lz1wphuu29u3yevk8e74zk.png/600px-Jsf_114301.png)<br>日语：ヴィクトワールピサ<br>出自作品:`uma musume pretty derby` |  |
-| roxy ifrita pryce | 洛克茜·伊芙莉塔·普莱斯 | ![](https://lain.bgm.tv/r/400/pic/crt/l/a6/ad/210065_crt_zwjMa.jpg)<br>出自作品:`zenless zone zero` |  |
+| roxy ifrita pryce | 洛克茜·伊芙莉塔·普莱斯 | ![](https://bkimg.cdn.bcebos.com/pic/9825bc315c6034a85edfa935944e5e540923dd54d848)<br>出自作品:`zenless zone zero` |  |
 | isolde | 伊瑟尔德 | ![](https://lain.bgm.tv/r/400/pic/crt/l/2f/c2/179652_crt_xd7Zr.jpg)<br>出自作品:`zenless zone zero` |  |
 | danica postelnitskaya | 达妮卡·别捷尼茨卡娅 | 出自作品:`genshin impact` |  |
 | mecha eli-chan | 机械伊丽亲 | ![](https://static.wikia.nocookie.net/typemoon/images/9/93/MechaEliMk1.png)<br>出自作品:`fate grand order` |  |
