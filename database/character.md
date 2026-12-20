@@ -10789,6 +10789,7 @@ example:
 | matama akoya | 阿古屋真珠 |  |  |
 | lisette | 莉泽特 | ![](https://static.wikia.nocookie.net/stella-glow/images/1/11/Lisettewitch.png)<br>日语：リゼット<br>出自作品:`stella glow` |  |
 | lailah | 莱拉 | ![](https://bkimg.cdn.bcebos.com/pic/54fbb2fb43166d22ba321c79412309f79152d292)<br>日语：ライラ<br>出自作品:`tales of zestiria` |  |
+| symonne | 希蒙 | ![](https://static.wikia.nocookie.net/tales-of-the-rays/images/c/c1/-portrait-_Symonne.png)<br>出自作品:`tales of zestiria` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
