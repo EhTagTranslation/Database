@@ -1492,7 +1492,7 @@ example:
 | mad order | MAD ORDER |  |  |
 | ochikonium | おちこにうむ |  |  |
 | arusenchioratatema | アルセンチオラタテマ |  |  |
-| fonchau | 蜂巢 |  |  |
+| beeeee nest | 蜂巢 |  |  |
 | abalone soft | Abalone Soft |  |  |
 | randou house | 乱道ハウス |  |  |
 | chocolate chuudoku | チョコレイト中毒 |  |  |
@@ -12607,7 +12607,6 @@ example:
 | kazumiya | かずみ屋 |  |  |
 | high land | HIGH:LAND |  |  |
 | shibasaki shouji | 柴崎障子 |  |  |
-| ecchi ecchi daifuku | えちえち大福 |  | - [DLsite](https://www.dlsite.com/maniax/circle/profile/=/maker_id/RG70597.html) |
 | hoyhoy colo | ホイホイこーろ |  |  |
 | higashinodou | 東ノ堂 |  |  |
 | imagescript | イメージscript |  |  |
@@ -12792,7 +12791,7 @@ example:
 | orutama | オルタマ |  |  |
 | gelatin koubou | ゼラチン工房 |  |  |
 | marukuramaru | まる鞍丸 |  | [FANBOX](https://kurasss000.fanbox.cc/) |
-| shigaeya | しがえ屋 |  |  |
+| osunuya | おすぬ屋 |  |  |
 | nemaki wa sailor fuku | 寝間着はセーラー服 |  |  |
 | mochigometei | もちごめ亭 |  | [X](https://x.com/amatuji_) |
 | ikkyuu nyuukon | 一球入魂 |  |  |
@@ -13051,7 +13050,7 @@ example:
 | rokuchounome | 六丁の目/六丁目 |  |  |
 | arisugawa no miya | 有栖川ノ宮 |  |  |
 | lillian | Lilian |  |  |
-| hachinosu | hachinosu | 请勿与`g:fonchau` \| Beeeee Nest 混淆，对应艺术家`apoidea`<br>词标签对应社团：[DLsite](https://www.dlsite.com/maniax/circle/profile/=/maker_id/RG29338.html) |  |
+| hachinosu | hachinosu | 请勿与`g:beeeee nest` \| Beeeee Nest 混淆，对应艺术家`apoidea`<br>词标签对应社团：[DLsite](https://www.dlsite.com/maniax/circle/profile/=/maker_id/RG29338.html) |  |
 | peassoft | PeasSoft |  |  |
 | apocalypse nibitashi | アポカリプス煮浸し |  |  |
 | hitsuji no koshoten | 羊の古書店 |  |  |
@@ -13075,7 +13074,6 @@ example:
 | syakunage | しゃくなげ |  |  |
 | jast usa | JAST USA | 步兵游戏贩卖网站 |  |
 | yoga dojo | ヨガ道場 |  |  |
-| parasute | みずのウロ（ぷらすて） |  |  |
 | misanga | ミサンガ |  |  |
 | panda ekisu | パンダエキス |  |  |
 | weiss children | ヴァイスチルドレン |  |  |
@@ -14008,7 +14006,6 @@ example:
 | rocinante | ロシナンテ |  | [FANZA](https://www.dmm.co.jp/dc/doujin/-/list/=/article=maker/id=200874/) \| [FANBOX](https://roci.fanbox.cc/) \| [pixiv](https://www.pixiv.net/users/48757687) \| [X](https://x.com/rocin_ante) \| [DLsite](https://www.dlsite.com/maniax/circle/profile/=/maker_id/RG53214.html) |
 | nana no moe | Nana no moe |  | [DLsite](https://www.dlsite.com/maniax/circle/profile/=/maker_id/RG74103.html) \| [FANZA](https://www.dmm.co.jp/dc/doujin/-/list/=/article=maker/id=206926/) |
 | upstick | upStick |  | [DLsite](https://www.dlsite.com/maniax/circle/profile/=/maker_id/RG64667.html) \| [Ci-en](https://ci-en.dlsite.com/creator/20163) |
-| kakun | カークン |  | [FANBOX](https://kakunr18.fanbox.cc/) \| [pixiv](https://www.pixiv.net/users/86937522) \| [X](https://x.com/karkun369) \| [X](https://x.com/karkunr18) |
 | myajima | みゃ島 |  |  |
 | tokyo gunjo | 东京群青 |  |  |
 | ichigo no monogatari | 草莓的故事 | いちごのものがたり |  |
@@ -14105,7 +14102,7 @@ example:
 | bottebote | ボッテボテ |  |  |
 | ringokai | 林檎会 |  |  |
 | asia no hiraki | あじあのひらき |  |  |
-| mizu no uro | みずのウロ |  |  |
+| mizu no uro | みずのウロ（ぷらすて） |  |  |
 | maguro fiction | マグロ☆フィクション |  | [FANZA](https://www.dmm.co.jp/dc/doujin/-/list/=/article=maker/id=200487/) \| [DLsite](https://www.dlsite.com/maniax/circle/profile/=/maker_id/RG51855.html) |
 | tsubakitei | 椿亭 |  |  |
 | morningstar rush | モニスタラッシュ |  |  |
@@ -14161,7 +14158,7 @@ example:
 | nani | なに |  |  |
 | yokokuhan | 予告犯 |  |  |
 | yosuga no su | よすがの巣 |  |  |
-| echi echi daifuku | 色色大福（えちえち大福） |  |  |
+| echi echi daifuku | 色色大福（えちえち大福） |  | [DLsite](https://www.dlsite.com/maniax/circle/profile/=/maker_id/RG70597.html) |
 | totomi ya | totomi屋 |  | [DLsite](https://www.dlsite.com/maniax/circle/profile/=/maker_id/RG01023221.html) \| [FANZA](https://www.dmm.co.jp/dc/doujin/-/list/=/article=maker/id=221457/) |
 | red boro | Red boro |  | [FANZA](https://www.dmm.co.jp/dc/doujin/-/list/=/article=maker/id=210071/) \| [DLsite](https://www.dlsite.com/maniax/circle/profile/=/maker_id/RG01009211.html) |
 | nakahara dragon | なかはらドラゴン |  |  |

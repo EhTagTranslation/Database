@@ -144,7 +144,6 @@ example:
 | okazaki takeshi | 岡崎武士 |  | [X](https://x.com/hapoi) [日文维基](https://ja.wikipedia.org/wiki/岡崎武士) |
 | harukaze soyogu | 春风ソヨグ |  | [X](https://x.com/harusoyo) [pixiv](https://www.pixiv.net/users/287296) |
 | kasi | 华师 | ![作者头像](https://i.jpg.dog/file/jpg-dog/d268e06f5d2b6ccb06234fa10582e621.jpg) | [X](https://x.com/sitekasi) [pixiv](https://www.pixiv.net/users/124630) |
-| cheru | ちぇる |  |  |
 | umedama nabu | 梅玉奈部 |  | [X](https://x.com/umedama_black) |
 | aranmaru | 亚兰丸 |  | [X](https://x.com/rensanma) [pixiv](https://www.pixiv.net/users/367218) |
 | tachibana omina | 立花オミナ | ![立花オミナ头像](https://i.jpg.dog/file/jpg-dog/2797d0df1e051788f5694e14d9fd5c5c.png) | [X](https://x.com/t_omina) [pixiv](https://www.pixiv.net/users/1248038) [日文维基](https://ja.wikipedia.org/wiki/立花オミナ) |
@@ -1834,7 +1833,7 @@ example:
 | torosawa | とろさわ |  |  |
 | sekira ame | せきらあめ |  |  |
 | koayako | コアヤアコ |  |  |
-| yagami shuuichi | 八神秋一 |  |  |
+| yagami shuichi | 八神秋一 |  |  |
 | aimaitei umami | 愛昧亭うまみ |  |  |
 | ohara hiroki | 绪原博绮 |  |  |
 | hanaduka ryouji | 华塚良治 |  |  |
@@ -5359,7 +5358,7 @@ example:
 | goma satoshi | ごまさとし |  |  |
 | gomabura | ごまぶら |  |  |
 | gomashi | ごまし |  |  |
-| gomatamago | ゴマタマゴ |  |  |
+| akane midori | 朱音ミドリ |  |  |
 | gomoku tsukune | ごもくつくね |  |  |
 | gomtang | GomTang |  |  |
 | gomu | ゴム |  | [X](https://x.com/chewinggom) [pixiv](https://www.pixiv.net/users/136544) |
@@ -7321,7 +7320,7 @@ example:
 | kurosawa | クロサワ |  |  |
 | kurosawa shouhei | 黒沢庄平 |  |  |
 | kuroshiki | 玄式 |  |  |
-| kurosirogurei | 黒白ぐれい |  |  |
+| ushi daifuku | 牛大福 |  |  |
 | kurosu | 黒須 |  |  |
 | kurosuke | 黒すけ |  | [pixiv](https://www.pixiv.net/users/5704) [X](https://x.com/idomizuya) |
 | kurota | くろた |  |  |
@@ -15005,7 +15004,6 @@ example:
 | karigura | カリぐら |  |  |
 | hotate innovation studio | ほたてイノベーションスタジオ |  |  |
 | fusatsugu | ふさつぐ |  |  |
-| siroi sio | 白麹シヲ |  |  |
 | kouheki | 紅碧 |  |  |
 | res | res |  | [FANBOX](https://zireta2056.fanbox.cc/) \| [pixiv](https://www.pixiv.net/users/71297438) \| [X](https://x.com/res96547167) \| [Skeb](https://skeb.jp/@res96547167) |
 | junn | JUNN |  | [DLsite](https://www.dlsite.com/maniax/fsr/=/keyword_creater/%22JUNN%22/ana_flg/all) |
@@ -15399,14 +15397,13 @@ example:
 | gurasion | ぐらしおん |  |  |
 | osushi 961 | おすし961 |  |  |
 | tomochi | ともち |  |  |
-| koyama sunao | こやま沙緒 |  |  |
 | inukai mofu | 犬養モフ |  | [pixiv](https://www.pixiv.net/users/34673258) \| [FANBOX](https://inukai-mofu.fanbox.cc/) |
 | sarako | こじまたけし |  | [FANBOX](https://www.fanbox.cc/@kojimasarako) \| [pixiv](https://www.pixiv.net/users/6580803) \| [X](https://x.com/kojimasarako) |
 | aa hoshikawa | あゝほしかわ |  |  |
 | kaimei | 海冥 |  |  |
 | suisogenshi | すいそげんし |  |  |
 | fujiwara tatsuro | 藤原たつろー |  |  |
-| kakun | カークン |  | [pixiv](https://www.pixiv.net/users/86937522) \| [X](https://x.com/karkun369) \| [FANBOX](https://www.fanbox.cc/@kakunr18) |
+| kakun | カークン |  | [pixiv](https://www.pixiv.net/users/86937522) \| [X](https://x.com/karkun369) \| [X](https://x.com/karkunr18) \| [FANBOX](https://www.fanbox.cc/@kakunr18) |
 | alali | AlAli |  | [pixiv](https://www.pixiv.net/users/126536667) \| [X](https://x.com/Alcola030) |
 | taima miko nono-sama | 退魔巫女のの様&退魔道女ノノ様 | 退魔道女ノノ～喜欢的事情是、和我一样强大的女性打败怪物和妖魔、那个帅气的身姿～<br>基本上不会做回复、但我喜欢读大家的评论、请不要顾虑一起评论作品吧。<br>日本語 オッケー！<br>中国语 可以！<br>English OK！ | [FANBOX](https://ononosama.fanbox.cc/)<br>[pixiv](https://www.pixiv.net/users/10866428)<br>[pixiv](https://www.pixiv.net/users/99415511) |
 | natsuzo | なつぞう |  |  |
@@ -15599,8 +15596,7 @@ example:
 | samo | サモ |  |  |
 | hashiba kanpachi | 羽柴かんぱち |  |  |
 | lftn | LFTN |  | [pixiv](https://www.pixiv.net/users/23980562) \| [X](https://x.com/NTFL520785) \| [FANBOX](https://i7bqryh4.fanbox.cc/) \| [Skeb](https://skeb.jp/@LUFUtyan) |
-| tsukasa yuuki | 司由纪(司ゆうき) |  |  |
-| sonora | ソノラ |  |  |
+| tsukasa yuuki | 司由纪 | 司ゆうき |  |
 | ichihi | イチヒ |  |  |
 | minchi | みんち |  |  |
 | tel-o | TEL-O |  |  |
@@ -15874,7 +15870,6 @@ example:
 | kotamatimo | こたまちも |  |  |
 | akifn | AkiFn |  |  |
 | shikoutsubo | シコウツボ |  |  |
-| furry | オルトロスは恋がしたい | [TACOON] オルトロスは恋がしたい [Japanese] [Digital] | [https://e-hentai.org/g/4202853/7905bb2779/](https://e-hentai.org/g/4202853/7905bb2779/) |
 | un equals shokutarou | うん＝食太郎 |  | [X](https://x.com/unktbtr) |
 | ninoji | にのじ |  |  |
 | rinon9 | riNon9 |  | [pixiv](https://www.pixiv.net/users/3919298) |

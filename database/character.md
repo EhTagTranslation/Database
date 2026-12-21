@@ -2470,7 +2470,7 @@ example:
 | cagalli yula athha | 卡嘉莉·尤拉·阿斯哈 | ![头像](https://upload.wikimedia.org/wikipedia/zh/b/b1/Cagalli.jpg) |  |
 | lacus clyne | 拉克丝·克莱茵 | ![](https://static.wikia.nocookie.net/gundam/images/d/d2/Lacus_Clyne_%28CE_75%29_01.png)<br>出自作品:`gundam seed` | [百度百科](https://baike.baidu.com/item/拉克丝·克莱茵/9244612) |
 |  | ▼ 无彩限的怪灵世界 |  |  |
-| haruhiko ichijou | 一条晴彦 |  |  |
+| haruhiko ichijo | 一条晴彦 |  |  |
 | mai kawakami | 川神舞 | ![](https://ehgt.org/w/01/969/25863-0cgf2592.webp)<br><br>所属作品：`myriad colors phantom world` |  |
 | reina izumi | 和泉玲奈 |  |  |
 | koito minase | 水无濑小糸 |  |  |
@@ -3885,7 +3885,6 @@ example:
 | sukuna | 两面宿傩 | 所属作品: `p:jujutsu kaisen` | [萌娘百科](https://zh.moegirl.org.cn/两面宿傩) [Fandom](https://jujutsu-kaisen.fandom.com/wiki/Sukuna) |
 | yuuji itadori | 虎杖悠仁 | 所属作品: `p:jujutsu kaisen` | [萌娘百科](https://zh.moegirl.org.cn/虎杖悠仁) [Fandom](https://jujutsu-kaisen.fandom.com/wiki/Yuji_Itadori) [维基百科（英语）](https://en.wikipedia.org/wiki/Yuji_Itadori) |
 | megumi fushiguro | 伏黑惠 | 所属作品: `p:jujutsu kaisen` | [萌娘百科](https://zh.moegirl.org.cn/伏黑惠) [Fandom](https://jujutsu-kaisen.fandom.com/wiki/Megumi_Fushiguro) [维基百科（英语）](https://en.wikipedia.org/wiki/Megumi_Fushiguro) |
-| caitlyn | 凯特琳（皮城女警） | 所属作品：`league of legends`<br>![](https://patchwiki.biligame.com/images/lol/1/18/8cgeiu1rj2jn4jvh4q0y3aj2patcmbt.jpg) | [百度百科](https://baike.baidu.com/item/皮城女警/7770355) |
 | nikaido | 二阶堂 |  |  |
 | reno | 里诺 | 所属作品：`azur lane`<br>![](https://i0.hdslb.com/bfs/new_dyn/504a1bd65673f2b3ef34fd97fa54af15262400697.png) |  |
 | aegir | 埃吉尔 | ![](https://azurlane.netojuu.com/images/thumb/3/38/ÄgirWithoutBG.png/1302px-ÄgirWithoutBG.png)<br>![](https://azurlane.netojuu.com/images/thumb/8/8b/ÄgirHome_RelaxationWithoutBG.png/1149px-ÄgirHome_RelaxationWithoutBG.png)<br>所属作品：`azur lane` |  |
@@ -6423,7 +6422,6 @@ example:
 | cid kagenou | 希德·卡盖诺（暗影） | ![](https://static.wikia.nocookie.net/to-be-a-power-in-the-shadows/images/e/e3/Shadow_-_Anime_Design.png)<br>所属作品: `p:kage no jitsuryokusha ni naritakute` | [萌娘百科](https://zh.moegirl.org.cn/想要成为影之实力者#.E7.99.BB.E5.9C.BA.E8.A7.92.E8.89.B2) [Fandom](https://the-eminence-in-shadow.fandom.com/wiki/Cid_Kagenou) |
 | eta | 伊塔 | ![](https://bkimg.cdn.bcebos.com/pic/30adcbef76094b36acaff2f9239f6bd98d1001e937d1?)<br>所属作品: `p:kage no jitsuryokusha ni naritakute` | [Fandom](https://the-eminence-in-shadow.fandom.com/wiki/Eta) [萌娘百科](https://zh.moegirl.org.cn/想要成为影之实力者#.E7.99.BB.E5.9C.BA.E8.A7.92.E8.89.B2) |
 | mona kawai | 川井百奈 | ![](https://ehgt.org/w/01/990/30421-l0nchh5t.webp)<br>所属作品：`kuroiwa medaka ni watashi no kawaii ga tsuujinai` |  |
-| lux | 拉克丝 |  |  |
 | naga the serpent | 白蛇娜卡 |  |  |
 | tsukasa akeuraji | 明浦路司 |  |  |
 | jun yodaka | 夜鹰纯 |  |  |
@@ -7619,7 +7617,7 @@ example:
 | karma | 卡尔玛（天启者） | 所属作品：`league of legends`<br>![](https://patchwiki.biligame.com/images/lol/a/a2/bpszzr545b8n5taxnanh4th5y0mhkb1.jpg) |  |
 | veigar | 维迦（邪恶小法师） | 所属作品：`league of legends`<br>![](https://patchwiki.biligame.com/images/lol/e/ea/grmua3042vedxg90txvnxfrj9ntxsw2.jpg) |  |
 | shyvana | 希瓦娜（龙血武姬） | 所属作品：`league of legends`<br>![](https://patchwiki.biligame.com/images/lol/0/09/qiudb1wnakkf2txtkggm4c0hdbzaos0.jpg) |  |
-| garen | 盖伦（德玛西亚之力） | 所属作品：`league of legends`<br>![](https://patchwiki.biligame.com/images/lol/4/44/3uo4zylswypf3iipi0q5rxvypi8e7zp.jpg) |  |
+| garen crownguard | 盖伦（德玛西亚之力） | 所属作品：`league of legends`<br>![](https://patchwiki.biligame.com/images/lol/4/44/3uo4zylswypf3iipi0q5rxvypi8e7zp.jpg) |  |
 | fiora laurent | 菲奥娜（无双剑姬） | 所属作品：`league of legends`<br>![](https://patchwiki.biligame.com/images/lol/a/a3/lvd233fqb8ngbjv9d4stdp25v0u1efy.jpg) |  |
 | ryze | 瑞兹（符文法师） | 所属作品：`league of legends`<br>![](https://patchwiki.biligame.com/images/lol/4/48/qhqltf4u8vm48wq8i4y0gzh33o9b4h4.jpg) |  |
 | tristana | 崔丝塔娜（麦林炮手） | 所属作品：`league of legends`<br>![](https://patchwiki.biligame.com/images/lol/e/eb/sdymfj8chicz7r633cpnquwc1xyg2rq.jpg) |  |
@@ -8414,7 +8412,6 @@ example:
 | miary zo | 米娅莉·佐 | 所属作品：`tekken` |  |
 | jodie karen bakuryuu | 裘蒂‧爆龙‧卡莲 | 所属作品：`kochikame` |  |
 | ume mizunoe | 水之江梅 | ![](https://bkimg.cdn.bcebos.com/pic/e61190ef76c6a7efce1b275244a7b851f3deb48fc80b)<br>所属作品：`seitokai ni mo ana wa aru` |  |
-| komaro michinoko | 陆奥小麻吕 | ![](https://bkimg.cdn.bcebos.com/pic/b58f8c5494eef01f3a29eeb159a38e25bc315c60d70b)<br>所属作品：`seitokai ni mo ana wa aru` |  |
 | yuta okkotsu | 乙骨忧太 | ![](https://static.wikia.nocookie.net/jujutsu-kaisen/images/e/e6/Yuta_Okkotsu_%28Anime_2%29.png)<br>出自作品：`p:jujutsu kaisen`<br>日语：乙骨 憂太（おつこつ ゆうた） | [萌娘百科](https://zh.moegirl.org.cn/乙骨忧太) |
 | euphausia etoreika | 尤法西娅·艾托蕾卡 | ![](https://static.wikia.nocookie.net/megamitensei/images/b/b0/Eupha.png/revision/latest?cb=20240930145554)<br>所属作品:`metaphor refantazio` | [百度百科](https://baike.baidu.com/item/尤法西娅·艾托蕾卡/65129965)<br>[Fandom](https://megamitensei.fandom.com/wiki/Euphausia_Etoreika) |
 | meiya mitsurugi | 御剑冥夜 | ![](https://static.wikia.nocookie.net/muvluv/images/6/6f/Meiya_Chronicles_04_Uniform.png)<br>所属作品：`muv-luv` |  |
@@ -10101,7 +10098,7 @@ example:
 | seika | 圣华 | ![](https://ami.animecharactersdatabase.com/images%20of/Seika/from/Busamen%20Gachi%20Fighter/uploads/chars/67712-1074649385.png)<br>出自作品:`busa-men gachi-fighter` |  |
 | wada | 和田 | ![](https://lain.bgm.tv/r/400/pic/crt/l/29/cb/77400_crt_w4H33.jpg?r=1753888054)<br>出自作品:`food court de mata ashita.` |  |
 | yamamoto | 山本 | ![](https://lain.bgm.tv/r/400/pic/crt/l/f4/7e/77401_crt_Wupvm.jpg?r=1749824602)<br>出自作品:`food court de mata ashita.` |  |
-| sakura uta | 佐仓诗 | ![](https://static.wikia.nocookie.net/haibaras-teenage-new-game/images/e/e9/Sakura_Shi.webp)<br>出自作品:`haibara-kun no tsuyokute seishun new game` |  |
+| uta sakura from haibara-kun | 佐仓诗 | ![](https://static.wikia.nocookie.net/haibaras-teenage-new-game/images/e/e9/Sakura_Shi.webp)<br>出自作品:`haibara-kun no tsuyokute seishun new game` |  |
 | vereesa windrunner | 温蕾萨·风行者 | ![](https://static.wikia.nocookie.net/wowpedia/images/e/e4/Vereesa_Windrunner_HS.jpg)<br>出自作品:`world of warcraft` |  |
 | poem kohinata | 小日向微笑 | ![](https://static.wikia.nocookie.net/ponsuka/images/5/59/Poemu_Kohinata.png)<br>出自作品:`ponkotsu fuuki iin to skirt-take ga futekisetsu na jk no hanashi` |  |
 | neo nakano | 中埜音绪 | ![](https://lain.bgm.tv/r/400/pic/crt/l/4b/c6/183949_crt_ODdXw.jpg)<br>出自作品:`ichijyoma mankitsu gurashi` |  |
@@ -10151,7 +10148,7 @@ example:
 | hiyori kashiwada | 柏田日和 | ![](https://static.wikia.nocookie.net/expressionless-kashiwadasan-and-emotional-ootakun/images/5/57/Kashiwada-san.png/revision/latest?cb=20200727211335)<br>所属作品:`kao ni denai kashiwada-san to kao ni deru oota-kun` | [Fandom](https://expressionless-kashiwadasan-and-emotional-ootakun.fandom.com/wiki/Kashiwada) |
 | dolly dalmatian | 多莉·达尔马提亚 | 出自作品:`101 dalmatians` |  |
 | dylan dalmatian | 迪伦·达尔马提亚 | 出自作品:`101 dalmatians` |  |
-| scarlet castiel | 斯卡蕾特·卡斯蒂尔 | ![](https://ami.animecharactersdatabase.com/images%20of/Scarlett%20Castiel/from/Eris%20no%20Seihai/uploads/chars/36226-1406364280.png)<br>日语：スカーレット・カスティエル<br>出自作品:`eris no seihai` |  |
+| scarlett castiel | 斯卡蕾特·卡斯蒂尔 | ![](https://ami.animecharactersdatabase.com/images%20of/Scarlett%20Castiel/from/Eris%20no%20Seihai/uploads/chars/36226-1406364280.png)<br>日语：スカーレット・カスティエル<br>出自作品:`eris no seihai` |  |
 | koharu fuyutsuki | 冬月小春 | ![](https://ami.animecharactersdatabase.com/images%20of/Koharu%20Fuyutsuki/from/Love%20Unseen%20Beneath%20the%20Clear%20Night%20Sky/uploads/chars/67712-373489.png)<br>出自作品:`toumei na yoru ni kakeru kimi to me ni mienai koi wo shita.` |  |
 | yakuko etsushimaru | 越司丸益子 | ![](https://static.wikia.nocookie.net/chainsmoker-cat/images/f/fc/Yakuko.webp/revision/latest?cb=20260715230514)<br>所属作品:`yanineko`<br>嗑药猫猫 | [Fandom](https://chainsmoker-cat.fandom.com/wiki/Yakuko_Etsushimaru) |
 | toshiko tatsuno | 辰野俊子 | ![](https://static.wikia.nocookie.net/soremachi/images/c/c9/Tatsuno.png/revision/latest?cb=20110507105809)<br>所属作品:`soredemo machi wa mawatteiru` | [百度百科](https://baike.baidu.com/item/辰野俊子/10710760) |
@@ -10299,7 +10296,7 @@ example:
 | tristina purplehorse | 特里丝蒂娜·紫马 | ![](https://static.wikia.nocookie.net/mushokutensei/images/b/bd/Tristina-Purplehorse-AN-S3-EP13.png)<br>日语：トリスティーナ・パープルホース<br>出自作品:`mushoku tensei` |  |
 | achichi mela | 热千玫拉 | ![](https://static.wikia.nocookie.net/virtualyoutuber/images/3/35/Achichi_Mela_Full_Body_Alt.png)<br>日语：熱千めら<br>所属社团:`hololive` |  |
 | senna abaru | 赛娜（涤魂圣枪） | ![](https://static.wikia.nocookie.net/doblaje/images/1/18/Senna.jpg)<br>出自作品:`league of legends` |  |
-| caitlyn kiramman | ‌凯特琳（皮城女警） | ![](https://static.wikia.nocookie.net/doblaje/images/2/23/Caitlyn_LoL.jpg)<br>全名：‌凯特琳·吉拉曼恩<br>出自作品:`league of legends` |  |
+| caitlyn kiramman | 凯特琳（皮城女警） | ![](https://static.wikia.nocookie.net/doblaje/images/2/23/Caitlyn_LoL.jpg)<br>![](https://patchwiki.biligame.com/images/lol/1/18/8cgeiu1rj2jn4jvh4q0y3aj2patcmbt.jpg)<br>全名：凯特琳·吉拉曼恩<br>出自作品:`league of legends` | [百度百科](https://baike.baidu.com/item/皮城女警/7770355) |
 | revenge | 复仇 | ![](https://azurlane.netojuu.com/images/5/5f/Revenge.png)<br>出自作品:`azur lane` |  |
 | benjamin grimm | 本杰明·格瑞姆 | ![](https://static.wikia.nocookie.net/marveldatabase/images/a/a4/Fantastic_Four_Vol_6_1_The_Thing_Variant_Textless.jpg)<br>出自作品:`fantastic four` |  |
 | hikaru kagemori | 影森光 | ![](https://static.wikia.nocookie.net/yomi-no-tsugai/images/0/0b/Hikaru_Kagemori_-_anime_design.png)<br>出自作品:`yomi no tsugai` |  |
@@ -10434,7 +10431,7 @@ example:
 | kiseki | 富士奇石 | ![](https://static.wikia.nocookie.net/umamusume/images/e/e4/Kiseki_%28Race%29.png)<br>出自作品:`uma musume pretty derby` |  |
 | rusalka schwagelin | 鲁萨尔卡·修薇格林 | ![](https://lain.bgm.tv/r/400/pic/crt/l/04/b2/43387_crt_Lpm46.jpg)<br>日语：ルサルカ・シュヴェーゲリン<br>出自作品:`dies irae` |  |
 | beatrice waltrud von kircheisen | 贝雅托莉丝·基尔希爱森 | ![](https://lain.bgm.tv/r/400/pic/crt/l/ba/03/43392_crt_3c20z.jpg)<br>日语：ベアトリス・ヴァルトルート・フォン・キルヒアイゼン<br>出自作品:`dies irae` |  |
-| komaro michinoku | 陆奥小麻吕 | ![](https://lain.bgm.tv/r/400/pic/crt/l/ed/03/133201_crt_WJ85d.jpg)<br>日语：陸奥こまろ<br>出自作品:`seitokai ni mo ana wa aru` |  |
+| komaro michinoku | 陆奥小麻吕 | ![](https://lain.bgm.tv/r/400/pic/crt/l/ed/03/133201_crt_WJ85d.jpg)<br>![](https://bkimg.cdn.bcebos.com/pic/b58f8c5494eef01f3a29eeb159a38e25bc315c60d70b)<br>日语：陸奥こまろ<br>出自作品:`seitokai ni mo ana wa aru` |  |
 | phalaenopsis | 蝴蝶兰 | ![](https://static.wikia.nocookie.net/umamusume/images/f/f9/Phalaenopsis_%28Race%29.png)<br>出自作品:`uma musume pretty derby` |  |
 | shisei houjou | 北条糸青 | ![](https://ami.animecharactersdatabase.com/uploads/chars/67712-2063740924.png)<br>出自作品:`class no daikirai na joshi to kekkon suru koto ni natta.` |  |
 | lise hohenstein | 丽兹·霍恩斯坦因 | ![](https://static.wikia.nocookie.net/muvluv/images/9/94/Liz_BDU_1.png)<br>日语：リィズ・ホーエンシュタイン<br>出自作品:`schwarzesmarken` |  |
