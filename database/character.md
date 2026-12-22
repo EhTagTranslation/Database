@@ -10797,6 +10797,7 @@ example:
 | kikuri | 菊理 | ![](https://bkimg.cdn.bcebos.com/pic/34bbf8cd4cfa061c0eb34565)<br>出自作品:`jigoku shoujo` |  |
 | mahoro hamasaki | 滨崎茉幌 | ![](https://static.wikia.nocookie.net/bandori/images/a/ac/Hamasaki_Mahoro_-_Spring_Casual_Live2D_Model.png)<br>出自作品:`bang dream` |  |
 | gratia | 库拉蒂 | ![](https://static.wikia.nocookie.net/silverpalace/images/0/08/Gratia_Splash_Art.png)<br>出自作品:`silver palace` |  |
+| linko | 灵可 | ![](https://static.wikia.nocookie.net/neverness-to-everness/images/e/ef/Linko_Portrait.png)<br>出自作品:`neverness to everness` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
