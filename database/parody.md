@@ -632,7 +632,7 @@ example:
 | kizuato | 痕 |  |  |
 | sentimental graffiti | 青涩宝贝 |  |  |
 | bleach | 死神 | ![](https://lain.bgm.tv/r/400/pic/cover/l/b7/58/302286_s3o3E.jpg)<br>![](https://lain.bgm.tv/r/400/pic/cover/l/9e/98/1600_dLcNL.jpg)<br>作者：久保带人 | [维基百科](https://zh.wikipedia.org/wiki/BLEACH) |
-| hayate no gotoku | 旋风管家 |  |  |
+| hayate no gotoku | 旋风管家 | ![](https://lain.bgm.tv/r/400/pic/cover/l/15/28/58709_H7uj8.jpg)<br>日语：ハヤテのごとく! |  |
 | yoake mae yori ruriiro na | 更胜黎明前的琉璃色 | 《更胜黎明前的琉璃色》（日语：夜明け前より瑠璃色な，又译作《夜明前的琉璃色》）是August发行的PC版十八禁恋爱冒险游戏。讲述一个来自月球的公主在地球家庭寄宿发生的一系列的故事。有小说、漫画、动画、广播剧等衍生作品。 | [萌娘百科](https://zh.moegirl.org.cn/更胜黎明前的琉璃色) |
 | fortune arterial | FORTUNE ARTERIAL | ![](https://upload.wikimedia.org/wikipedia/en/2/25/Fortune_Arterial_game_cover.jpg)<br>日语：フォーチュン アテリアル<br>日本成人游戏公司AUGUST制作的成人游戏及其改编的小说、漫画、电视动画等。 |  |
 | princess holiday | 公主假日 ~回转苹果亭的一千零一夜~ |  |  |
