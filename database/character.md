@@ -1308,7 +1308,7 @@ example:
 |  | ▼ 龙与虎 角色 |  |  |
 | ryuuji takasu | 高须龙儿 |  |  |
 | taiga aisaka | 逢坂大河 | ![](https://www.tv-tokyo.co.jp/contents/toradora/images/chara/taiga.gif) |  |
-| minori kushieda | 栉枝实乃梨 |  |  |
+| minori kushieda | 栉枝实乃梨 | ![](https://static.wikia.nocookie.net/all-worlds-alliance/images/a/a5/E99e80054c9a908318dc0ce2a86571fc.png)<br>出自作品:`toradora` |  |
 | ami kawashima | 川岛亚美 | ![](https://ehgt.org/w/02/377/87752-o59f66nt.webp)<br>所属作品：`toradora` |  |
 | yasuko takasu | 高须泰子 |  |  |
 | maya kihara | 木原麻耶 |  |  |
