@@ -10795,6 +10795,7 @@ example:
 | zaveid | 札维塔 | ![](https://bkimg.cdn.bcebos.com/pic/b8389b504fc2d56293da8c3ee01190ef77c66c16)<br>出自作品:`tales of zestiria` |  |
 | cecilia lorei | 塞西莉亚·罗蕾 | ![](https://bkimg.cdn.bcebos.com/pic/e61190ef76c6a7efce1b5b8d50a7b851f3deb48fc850)<br>出自作品:`zenless zone zero` |  |
 | kikuri | 菊理 | ![](https://bkimg.cdn.bcebos.com/pic/34bbf8cd4cfa061c0eb34565)<br>出自作品:`jigoku shoujo` |  |
+| mahoro hamasaki | 滨崎茉幌 | ![](https://static.wikia.nocookie.net/bandori/images/a/ac/Hamasaki_Mahoro_-_Spring_Casual_Live2D_Model.png)<br>出自作品:`bang dream` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
