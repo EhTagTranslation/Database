@@ -1443,7 +1443,7 @@ example:
 | nagi | 薙 \| 凪 | ![](https://static.wikia.nocookie.net/charactah-account/images/9/9f/Nagi_%28Kannagi%29_Render_02.png)<br>出自作品:`kannagi` |  |
 | zange | 忏悔 | ![](https://bkimg.cdn.bcebos.com/pic/8718367adab44aed7ab33055b31c8701a08bfb86)<br>出自作品:`kannagi` |  |
 | jin mikuriya | 御厨仁 |  |  |
-| tsugumi aoba | 青叶鸫 |  |  |
+| tsugumi aoba | 青叶鸫 | ![](https://bkimg.cdn.bcebos.com/pic/30adcbef76094b36acaf6e12bf9b6bd98d1000e9378f?x-bce-process=image/format,f_auto/quality,Q_70/resize,m_lfit,limit_1,w_536)<br>出自作品:`kannagi` |  |
 | shino ookouchi | 大河内紫乃 |  |  |
 | takako kimura | 木村贵子 |  |  |
 |  | ▼ 农林 |  |  |
