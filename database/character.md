@@ -6960,7 +6960,7 @@ example:
 | persephone | 珀尔塞福涅 | ![](https://i.namu.wiki/i/n7-nGfPRyuRVo2N6SACUf7HiQhI1UzFHOinCO3_FAIm_556wtPOwYc64-LFSwc-oRiDh0S0cYMQA7m8RrLueXg.webp)<br>出自作品:`jashin-chan dropkick` |  |
 | yukino miyazawa | 宫泽雪野 |  |  |
 | irisdina bernhard | 爱丽丝蒂娜·伯恩哈德 | ![](https://static.wikia.nocookie.net/muvluv/images/8/8d/Irisdina_BDU_1.png)<br>所属作品：`schwarzesmarken`，`muv-luv` |  |
-| nanaka kotegawa | 古手川奈奈华 | ![](https://ehgt.org/w/01/970/72734-is9gtnv0.webp)<br>所属作品：`grand blue`<br>潜水商店的看板娘，性格温柔且受人喜爱。 |  |
+| nanaka kotegawa | 古手川奈奈华 | ![](https://bkimg.cdn.bcebos.com/pic/0eb30f2442a7d933c89557f1e710c61373f08302aba4)<br>所属作品：`grand blue` |  |
 | mrs. yukinoshita | 雪之下夫人 | ![](https://ehgt.org/w/02/106/90950-nj2uwff3.webp)<br>所属作品：`yahari ore no seishun love come wa machigatteiru` |  |
 | leila malkal | 蕾拉·玛露卡尔 | ![](https://patchwiki.biligame.com/images/loststories/9/91/n7vnu8c26kz7g29ymr53zi253sr4vbc.png)<br>![](https://patchwiki.biligame.com/images/loststories/9/9c/j52nql4hhdy1ytbhryqg6fyifed0rqh.png)<br>![](https://patchwiki.biligame.com/images/loststories/1/11/qhvh2cdhogxf28qfcx8309hvjios2je.png)<br>所属作品：`code geass`<br>蕾拉·玛露卡尔（レイラ・マルカル）是剧场版动画《Code Geass 亡国的阿基德》的女主角，E.U.军wZERO部队的作战参谋和指挥官。 |  |
 | selena | 赛琳娜 \| 塞莱娜 | ①<br>赛琳娜<br>![](https://patchwiki.biligame.com/images/zspms/f/f2/io3pd0jc37xf8c3dtlg4iqrf2pb2a3t.png)<br>所属游戏：`punishing gray raven`<br><br>②<br>塞莱娜<br>![](https://static.wikia.nocookie.net/fireemblem/images/a/a1/SelenaArt.png/revision/latest?cb=20211014054726)<br>日文：セライナ<br>所属作品：`fire emblem the sacred stones` | ①[赛琳娜](https://zh.moegirl.org.cn/战双帕弥什:赛琳娜) ②[塞莱娜](https://fireemblem.fandom.com/wiki/Selena) |
