@@ -5460,7 +5460,7 @@ example:
 | haito mitori | 灰都みとり |  |  |
 | haitukun | Haitukun |  | [pixiv](https://www.pixiv.net/users/144806) \| [X](https://x.com/haitukun) |
 | haizaki mejiro | 灰崎めじろ |  |  |
-| haji | ﾊｼﾞ |  |  |
+| haji | 恥 |  | [X](https://x.com/akira_83) |
 | hajime | 創 |  |  |
 | hajime-san. | はじめさん。 |  |  |
 | hajin | Hajin |  |  |
