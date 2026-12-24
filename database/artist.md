@@ -793,7 +793,7 @@ example:
 | yokoi rego | 横井レゴ |  |  |
 | amayumi | あまゆみ |  |  |
 | ameya kirica | 飴屋きりか |  | [X](https://x.com/ameya_kirica) [pixiv](https://www.pixiv.net/users/484663) |
-| arsenal | アーセナル |  |  |
+| arsenal | アーセナル\|左倉かなを |  |  |
 | asagi ryu | あさぎ龍 |  |  |
 | hayano rinta | 早野りんた |  |  |
 | jenigata | ジェニガタ |  | [pixiv](https://www.pixiv.net/users/705383) |
