@@ -2615,7 +2615,7 @@ example:
 | lemon giboshi | 拟宝珠柠檬 |  |  |
 | iroha | 伊吕波 | ![](https://static.wikia.nocookie.net/snk/images/6/62/Iroha_QGSC.png)<br>出自作品：`p:samurai spirits`<br><br>伊吕波（日语：いろは）是SNK旗下的游戏《侍魂》系列及其衍生作品的登场角色。初登场于《侍魂 天下一剑客传》。 | [萌娘百科](https://zh.moegirl.org.cn/伊吕波%28侍魂%29) \| [Fandom](https://snk.fandom.com/wiki/Iroha) |
 | arle nadja | 阿露露 | 《噗哟噗哟》登场角色 |  |
-| tifa lockhart | 蒂法·洛克哈特 | ![](https://moegirl.uk/images/2/2f/蒂法·洛克哈特（最终幻想VII重制版宣传图）.png)<br>本名:	ティファ·ロックハート/Tifa Lockhart<br>別號:	耶路撒冷<br>髮色:	黑褐髮<br>瞳色:	紅瞳<br>身高:	167cm<br>三圍:	92-60-88 |  |
+| tifa lockhart | 蒂法·洛克哈特 | ![](https://bkimg.cdn.bcebos.com/pic/79f0f736afc379310a55ce628898a04543a98226bb7e)<br>日语：ティファ·ロックハート<br>出自作品:`final fantasy vii` |  |
 | aerith gainsborough | 艾瑞丝·盖恩斯巴勒 | ![](https://static.wikia.nocookie.net/finalfantasy/images/1/1f/Aerith_Gainsborough_from_FFVII_Rebirth_promo_render.png)<br>所属作品：`final fantasy vii` |  |
 | yuffie kisaragi | 尤菲·如月 | ![](https://static.wikia.nocookie.net/finalfantasy/images/0/0a/Yuffie_Kisaragi_from_FFVII_Rebirth_promo_render.png)<br>所属作品：`final fantasy vii` |  |
 | fumie hashimoto | 桥本文惠 |  |  |
