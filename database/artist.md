@@ -14282,7 +14282,7 @@ example:
 | kyozow | きょぞう |  |  |
 | london inu | London犬 |  |  |
 | manchi kan | マンチ★カン |  |  |
-| matanoshita saguru | またのした |  |  |
+| matanoshita saguru | またのしたさぐる |  |  |
 | mato mai | まと舞 |  |  |
 | matsuda yuusuke | マツダユウスケ |  |  |
 | moroheiya | もろへいや |  |  |
