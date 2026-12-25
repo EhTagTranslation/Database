@@ -3090,6 +3090,7 @@ example:
 | shuukan watashi no onii-chan | 周刊 我最爱的哥哥 | ![](https://ehgt.org/w/00/033/27577-tc5dipgc.webp)<br>日语：週刊わたしのおにいちゃん |  |
 | figure 17 | 宇宙人形 17 | ![](https://bkimg.cdn.bcebos.com/pic/94cad1c8a786c9177f3e05bd897467cf3bc79f3df954) |  |
 | licca vignette | 丽佳娃娃 |  |  |
+| isaku | 遗作 |  |  |
 
 <!--TEMPLATE: 
 |  |  |  | [维基百科]() (*) |
