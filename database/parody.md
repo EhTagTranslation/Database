@@ -3091,6 +3091,7 @@ example:
 | figure 17 | 宇宙人形 17 | ![](https://bkimg.cdn.bcebos.com/pic/94cad1c8a786c9177f3e05bd897467cf3bc79f3df954) |  |
 | licca vignette | 丽佳娃娃 |  |  |
 | isaku | 遗作 |  |  |
+| deatte 5-byou de battle | 见面之后5秒开始战斗 | ![](https://lain.bgm.tv/r/400/pic/cover/l/4b/34/319286_Yt9hb.jpg)<br>日语：出会って5秒でバトル |  |
 
 <!--TEMPLATE: 
 |  |  |  | [维基百科]() (*) |
