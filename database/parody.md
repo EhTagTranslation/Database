@@ -2647,7 +2647,7 @@ example:
 | stella sora | ![](https://novaweb-static.stargazer-games.com/h5/favicon.png) 星塔旅人 | ![](https://webusstatic.yo-star.com/web-cms-prod/upload/content/2025/10/18/klAPa_Id.png)<br>《星塔旅人》是由悠星出品的俯视角轻·动作冒险游戏。 |  |
 | saikyou onmyouji no isekai tenseiki | 最强阴阳师的异世界转生记 | ![](https://img1.doubanio.com/view/photo/s_ratio_poster/public/p2876792468.webp) |  |
 | trickcal revive | 嘟嘟脸恶作剧 | ![国服公式图](https://i0.hdslb.com/bfs/game-static/0fdde74fbf17107235d2e8f1c7bb38dd44c03b23.png)<br><br>《嘟嘟脸恶作剧》是一款由韩国 Epid Games 开发的回合制角色扮演游戏，以其独特的坨坨脸画风及可捏动的角色脸颊而闻名。 | [韩服官网](https://trickcal.com) [国际服官网](https://trickcal.biligames.com/zh-tw/#p-1) [中国大陆服务器官网](https://game.bilibili.com/trickcal/?sourceFrom=1013) |
-| sokushi cheat ga saikyou sugite | 秒杀外挂太强了，异世界的家伙们根本就不是对手 | ![](https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2902879434.webp)<br>《秒杀外挂太强了，异世界的家伙们根本就不是对手》是由藤孝刚志原作，成濑千里负责插画的轻小说，并有同名改编漫画和动画。 |  |
+| sokushi cheat ga saikyou sugite | 秒杀外挂太强了，异世界的家伙们根本就不是对手 | ![](https://lain.bgm.tv/r/400/pic/cover/l/ef/c7/409441_wrBwz.jpg)<br>日语：即死チートが最強すぎて、異世界のやつらがまるで相手にならないんですが |  |
 | kamisama dolls | 神样DOLLS | 《神样DOLLS》（日语：神様ドォルズ）是山村哉（やまむらはじめ）创作的的日本漫画作品。于小学馆发行的《月刊Sunday GENE-X》2007年1月号上开始连载。单行本全12卷。 | [维基百科](https://zh.wikipedia.org/wiki/神样DOLLS) |
 | bad girl | 不良少女 | ![](https://upload.wikimedia.org/wikipedia/zh/e/e0/Cover_of_Bad_Girl.jpg)<br>《Bad Girl 不良少女》（日语：ばっどがーる）是肉丸以四格漫画形式创作的日本漫画作品。于芳文社的杂志《Manga Time Kirara Carat》2021年2月号至4月号作客刊载后，同年5月号开始连载，已发行单行本5册。 | [维基百科](https://zh.wikipedia.org/wiki/Bad_Girl_不良少女) |
 | bukiyou na senpai. | 笨拙至极的前辈 | 日语：不器用な先輩。<br>日本漫画家工藤诚创作的青年漫画，于《YOUNG GANGAN》2019年第24号开始连载。 | [维基百科](https://zh.wikipedia.org/wiki/不中用的前輩。) |
