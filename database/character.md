@@ -10804,6 +10804,7 @@ example:
 | pasadena | 帕萨迪纳 | ![](https://azurlane.netojuu.com/images/thumb/1/10/PasadenaMaidWithoutBG.png/1536px-PasadenaMaidWithoutBG.png)<br>出自作品:`azur lane` |  |
 | u-522 | U-522 | ![](https://azurlane.netojuu.com/images/1/1a/U-522.png)<br>出自作品:`azur lane` |  |
 | suruga | 鲪（駿河） | ![](https://azurlane.netojuu.com/images/thumb/7/71/Suruga.png/1188px-Suruga.png)<br>出自作品:`azur lane` |  |
+| yuri amagake | 天翔优利 | ![](https://bkimg.cdn.bcebos.com/pic/a8014c086e061d950a7b887e06a21dd162d9f2d35c64)<br>出自作品:`deatte 5-byou de battle` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
