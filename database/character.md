@@ -10798,6 +10798,7 @@ example:
 | mahoro hamasaki | 滨崎茉幌 | ![](https://static.wikia.nocookie.net/bandori/images/a/ac/Hamasaki_Mahoro_-_Spring_Casual_Live2D_Model.png)<br>出自作品:`bang dream` |  |
 | gratia | 库拉蒂 | ![](https://static.wikia.nocookie.net/silverpalace/images/0/08/Gratia_Splash_Art.png)<br>出自作品:`silver palace` |  |
 | linko | 灵可 | ![](https://static.wikia.nocookie.net/neverness-to-everness/images/e/ef/Linko_Portrait.png)<br>出自作品:`neverness to everness` |  |
+| tomochika dannoura | 坛之浦知千佳 | ![](https://bkimg.cdn.bcebos.com/pic/63d0f703918fa0ec08fa68defbc04eee3d6d54fb6d92)<br>出自作品:`sokushi cheat ga saikyou sugite` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
