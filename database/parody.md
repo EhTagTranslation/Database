@@ -831,7 +831,7 @@ example:
 | mahou tsukai chappy | 魔法使恰比 |  |  |
 | marvelous melmo | 神奇糖 | 神化娇娇女 |  |
 | pastel yumi | 魔法偶像神笔由美 | 爱花仙子 |  |
-| laputa castle in the sky | 天空之城 |  |  |
+| laputa castle in the sky | 天空之城 | ![](https://bkimg.cdn.bcebos.com/pic/00e93901213fb80e7bec077d2483382eb9389b503e45) |  |
 | appleseed | 苹果核战记 |  |  |
 | himitsu no akko-chan | 亚子的秘密 | 甜蜜小天使 |  |
 | yawara | 以柔克刚 | 《以柔克刚》，另译《柔道英雌》或《柔之道》，是浦泽直树所绘的漫画作品，并改编成电影、电视动画。 |  |
