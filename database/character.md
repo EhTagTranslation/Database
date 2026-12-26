@@ -10802,6 +10802,7 @@ example:
 | amphelise windmere | 安费莉丝·温德米尔 | ![](https://bkimg.cdn.bcebos.com/pic/b17eca8065380cd791236427fc1cba345982b3b72bfa)<br>别称：温德米尔公爵<br>出自作品:`arknights` |  |
 | nekyndalia | 涅肯达莉亚 | ![](https://static.wikitide.net/browndust2wiki/thumb/0/07/Costume_004302.png/599px-Costume_004302.png)<br>出自作品:`brave nine` |  |
 | pasadena | 帕萨迪纳 | ![](https://azurlane.netojuu.com/images/thumb/1/10/PasadenaMaidWithoutBG.png/1536px-PasadenaMaidWithoutBG.png)<br>出自作品:`azur lane` |  |
+| u-522 | U-522 | ![](https://azurlane.netojuu.com/images/1/1a/U-522.png)<br>出自作品:`azur lane` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
