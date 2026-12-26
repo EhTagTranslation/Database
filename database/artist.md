@@ -15956,6 +15956,7 @@ example:
 | aozora nan | 青空なん |  |  |
 | ita p | いたぴー |  | [pixiv](https://www.pixiv.net/users/11455864) \| [X](https://x.com/ITA_PPP) |
 | karatabe | からたべ | 宇都宮つみれ的曾用名，負責過おしおき生意気ギャル ～エロいオシオキをしたら自分からエッチを求めてきた～的原畫。 | [https://vndb.org/s5327](https://vndb.org/s5327) |
+| kitamatsuya | 北松屋 |  |  |
 
 <!--TEMPLATE:
 |  |  |  |  |
