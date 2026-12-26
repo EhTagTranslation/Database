@@ -10810,6 +10810,7 @@ example:
 | yuzu takanashi | 小鸟游柚 | ![](https://static.wikia.nocookie.net/hachinai/images/2/24/Yuzu_Takanashi_%28school%29.png)<br>出自作品:`hachigatsu no cinderella nine` |  |
 | ayaka nakano | 中野綾香 | ![](https://static.wikia.nocookie.net/hachinai/images/6/6b/Ayaka_Nakano_%28school%29.png)<br>出自作品:`hachigatsu no cinderella nine` |  |
 | kotoha hiiragi | 柊琴叶 | ![](https://static.wikia.nocookie.net/hachinai/images/c/c3/Kotoha_Hiiragi_%28school%29.png)<br>日语：柊琴葉<br>出自作品:`hachigatsu no cinderella nine` |  |
+| runa kusakari | 草刈露娜 | ![](https://static.wikia.nocookie.net/hachinai/images/7/7b/Runa_Kusakari_%28school%29.png)<br>日语：草刈ルナ<br>出自作品:`hachigatsu no cinderella nine` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
