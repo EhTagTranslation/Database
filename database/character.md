@@ -10800,6 +10800,7 @@ example:
 | linko | 灵可 | ![](https://static.wikia.nocookie.net/neverness-to-everness/images/e/ef/Linko_Portrait.png)<br>出自作品:`neverness to everness` |  |
 | tomochika dannoura | 坛之浦知千佳 | ![](https://bkimg.cdn.bcebos.com/pic/63d0f703918fa0ec08fa68defbc04eee3d6d54fb6d92)<br>出自作品:`sokushi cheat ga saikyou sugite` |  |
 | amphelise windmere | 安费莉丝·温德米尔 | ![](https://bkimg.cdn.bcebos.com/pic/b17eca8065380cd791236427fc1cba345982b3b72bfa)<br>别称：温德米尔公爵<br>出自作品:`arknights` |  |
+| nekyndalia | 涅肯达莉亚 | ![](https://static.wikitide.net/browndust2wiki/thumb/1/17/Costume_004301.png/600px-Costume_004301.png)<br>出自作品:`brave nine` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
