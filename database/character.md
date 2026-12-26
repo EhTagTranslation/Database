@@ -10808,6 +10808,7 @@ example:
 | aya taketomi | 竹富亚矢 | ![](https://static.wikia.nocookie.net/hachinai/images/7/7b/Aya_Taketomi_%28team_.png)<br>出自作品:`hachigatsu no cinderella nine` |  |
 | yuuki nozaki | 野崎夕姬 | ![](https://static.wikia.nocookie.net/hachinai/images/3/38/Yuuki_Nozaki.png)<br>出自作品:`hachigatsu no cinderella nine` |  |
 | yuzu takanashi | 小鸟游柚 | ![](https://static.wikia.nocookie.net/hachinai/images/2/24/Yuzu_Takanashi_%28school%29.png)<br>出自作品:`hachigatsu no cinderella nine` |  |
+| ayaka nakano | 中野綾香 | ![](https://static.wikia.nocookie.net/hachinai/images/6/6b/Ayaka_Nakano_%28school%29.png)<br>出自作品:`hachigatsu no cinderella nine` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
