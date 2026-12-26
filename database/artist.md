@@ -1598,7 +1598,7 @@ example:
 | otare mayu | おたれまゆ |  |  |
 | shirouzu myuuta | 白水ミュウタ |  |  |
 | dosent | Dosent |  |  |
-| fuun daiki | 風雲だいき |  |  |
+| fuun daiki | 風雲だいき |  | [pixiv](https://www.pixiv.net/users/221207) |
 | satou saori | 佐藤沙绪理 |  |  |
 | takashina asahi | たかしな浅妃 |  |  |
 | bkub | Bkub |  |  |
