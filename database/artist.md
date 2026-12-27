@@ -10136,7 +10136,7 @@ example:
 | shiroi noria | 城井のりあ |  |  |
 | shiroishi gatta | 白石ガッタ |  |  |
 | shirokai mua | 白貝みゅあ |  |  |
-| shirokarasu | 白からす |  |  |
+| shirokarasu | 白からす |  | [pixiv](https://www.pixiv.net/users/1766883) |
 | shirokitsune | しろきつね |  |  |
 | shiroku mako | しろくまこ |  |  |
 | shirokuro | いれぐ白黒 |  |  |
