@@ -3092,6 +3092,7 @@ example:
 | licca vignette | 丽佳娃娃 |  |  |
 | isaku | 遗作 |  |  |
 | deatte 5-byou de battle | 见面之后5秒开始战斗 | ![](https://lain.bgm.tv/r/400/pic/cover/l/4b/34/319286_Yt9hb.jpg)<br>日语：出会って5秒でバトル |  |
+| zatsutabi | 随兴旅 | ![](https://bkimg.cdn.bcebos.com/pic/bd315c6034a85edf8db193c3650d1e23dd54574edf80)<br>日语：ざつ旅-That's Journey- |  |
 
 <!--TEMPLATE: 
 |  |  |  | [维基百科]() (*) |
