@@ -10812,6 +10812,7 @@ example:
 | kotoha hiiragi | 柊琴叶 | ![](https://static.wikia.nocookie.net/hachinai/images/c/c3/Kotoha_Hiiragi_%28school%29.png)<br>日语：柊琴葉<br>出自作品:`hachigatsu no cinderella nine` |  |
 | runa kusakari | 草刈露娜 | ![](https://static.wikia.nocookie.net/hachinai/images/7/7b/Runa_Kusakari_%28school%29.png)<br>日语：草刈ルナ<br>出自作品:`hachigatsu no cinderella nine` |  |
 | shion kusakabe | 日下部诗稳 | 日语：くさかべしおん<br>出自作品:`hachigatsu no cinderella nine` |  |
+| chika suzugamori | 铃森千夏 | ![](https://bkimg.cdn.bcebos.com/pic/6609c93d70cf3bc79f3d6fcdc15aada1cd11728bfcc2)<br>出自作品:`zatsutabi` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
