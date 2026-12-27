@@ -3093,6 +3093,7 @@ example:
 | isaku | 遗作 |  |  |
 | deatte 5-byou de battle | 见面之后5秒开始战斗 | ![](https://lain.bgm.tv/r/400/pic/cover/l/4b/34/319286_Yt9hb.jpg)<br>日语：出会って5秒でバトル |  |
 | zatsutabi | 随兴旅 | ![](https://bkimg.cdn.bcebos.com/pic/bd315c6034a85edf8db193c3650d1e23dd54574edf80)<br>日语：ざつ旅-That's Journey- |  |
+| you shou yan | 有兽焉 | 由靴下猫腰子（中国大陆）制作的漫画及由其改编的同名动画，登载在哔哩哔哩漫画平台。至该词条编写时仍在连在载 |  |
 
 <!--TEMPLATE: 
 |  |  |  | [维基百科]() (*) |
