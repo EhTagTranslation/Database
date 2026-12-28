@@ -1902,7 +1902,7 @@ example:
 | chevalier deon | 迪昂·德·鲍蒙 | 游戏`fate grand order`中的登场角色。<br>![图](https://ehgt.org/46/98/4698da9d1a0dce485b5b5785508b77aa9ffe20bd-2351235-1024-1448-png_l.jpg) | [Mooncell](http://www.fgo.wiki/w/骑士迪昂) [萌娘百科](https://zh.moegirl.org.cn/迪昂·德·鲍蒙%28Fate%29#) |
 | nightingale | 南丁格尔 \| 夜莺 | `fate grand order` 南丁格尔<br>![图](https://ehgt.org/fa/0a/fa0a567afa715d23b3aaaa5687124b0f39baf819-1033365-1024-1456-png_l.jpg)<br>`arknights` 夜莺<br>![](https://patchwiki.biligame.com/images/arknights/0/04/hzvmchmbrnknz6ub6uaovho5w1u3ck9.png) | [南丁格尔 - 萌娘百科](https://zh.moegirl.org.cn/南丁格尔%28Fate%29#)<br>[夜莺 - 萌娘百科](https://zh.moegirl.org.cn/明日方舟:夜莺) |
 | cornelius alba | 科尼利厄斯·阿鲁巴 |  |  |
-| arcueid brunestud | 爱尔奎特·布伦史塔德 | ![](https://ehgt.org/w/02/107/11181-390tutab.webp)<br>出自作品：`p:tsukihime`<br><br>爱尔奎特·布伦史塔德是游戏《月姬》及其衍生作品的登场角色，《月姬》女主角之一。 | [萌娘百科](https://zh.moegirl.org.cn/爱尔奎特·布伦史塔德) |
+| arcueid brunestud | 爱尔奎特·布伦史塔德 | ![](https://bkimg.cdn.bcebos.com/pic/fc1f4134970a304e251f8383569eb086c9177f3ef636)<br>出自作品：`p:tsukihime` | [萌娘百科](https://zh.moegirl.org.cn/爱尔奎特·布伦史塔德) |
 | ciel | 希耶尔 | ![](https://static.wikia.nocookie.net/psbattles/images/5/53/Cielremake.png)<br>出自作品：`p:tsukihime` | [萌娘百科](https://zh.moegirl.org.cn/希耶尔%28月姬%29) |
 | circe | 喀耳刻 | ![](https://lastorigin.wiki.gg/images/thumb/Circe_Skin_1.png/900px-Circe_Skin_1.png?cfd5ff)<br>![](https://lastorigin.wiki.gg/images/thumb/Circe_Skin_1_Damaged.png/900px-Circe_Skin_1_Damaged.png?49a0f0)<br>![](https://lastorigin.wiki.gg/images/thumb/Circe_Skin_2_Damaged.png/900px-Circe_Skin_2_Damaged.png?10fd89)<br>出自作品:`last origin` | [萌娘百科](https://zh.moegirl.org.cn/喀耳刻%28Fate%29#) [Mooncell](http://www.fgo.wiki/w/俄刻阿诺斯的Caster) |
 | satsuki yumizuka | 弓冢五月 |  |  |
