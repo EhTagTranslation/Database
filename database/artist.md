@@ -15958,6 +15958,7 @@ example:
 | karatabe | からたべ | 宇都宮つみれ的曾用名，負責過おしおき生意気ギャル ～エロいオシオキをしたら自分からエッチを求めてきた～的原畫。 | [https://vndb.org/s5327](https://vndb.org/s5327) |
 | kitamatsuya | 北松屋 |  | [pixiv](https://www.pixiv.net/users/56874083) |
 | ariamaru bonnou | ありあまる煩悩 |  |  |
+| asanagi sion | アサナギシオン |  | [pixiv](https://www.pixiv.net/users/71747032) |
 
 <!--TEMPLATE:
 |  |  |  |  |
