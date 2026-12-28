@@ -14441,6 +14441,7 @@ example:
 | atuworks | あてゅわぁくす | Atuworks，あてゅ・わぁくす |  |
 | room101 | 101号室 |  |  |
 | puccacino | ぷかちーの |  |  |
+| hakeverse | ハケverse | `hakeashi`所使用的同人社团名称 | [DLsite](https://www.dlsite.com/maniax/circle/profile/=/maker_id/RG01024516.html) |
 
 <!--TEMPLATE: 
 |  |  |  |  |
