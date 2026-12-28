@@ -1896,7 +1896,7 @@ example:
 | jeanne alter | 贞德〔Alter〕 | ![](https://static.wikia.nocookie.net/typemoon/images/a/af/JeanneAltCasual.png)<br>日语：ジャンヌ・ダルク (オルタ)<br>所属作品：`fate grand order` | [Mooncell](http://www.fgo.wiki/w/贞德〔Alter〕) [萌娘百科](https://zh.moegirl.org.cn/贞德_Alter) |
 | nitocris | 尼托克丽丝 | ![图](https://ehgt.org/b1/3c/b13c41f47299835cd54c76588899432795737151-1670821-1024-1448-png_l.jpg) | [萌娘百科](https://zh.moegirl.org.cn/尼托克丽丝%28Fate%29#) [Mooncell](http://www.fgo.wiki/w/尼托克丽丝) |
 | alice kuonji | 久远寺有珠 | ![](https://ehgt.org/w/01/952/83132-kcqcpdmo.webp)<br>所属作品：`mahou tsukai no yoru` |  |
-| aoko aozaki | 苍崎青子 | ![](https://ehgt.org/w/02/126/61333-btyotgz5.webp)<br>出自作品：`p:mahou tsukai no yoru`<br><br>苍崎青子是TYPE-MOON旗下游戏《月姬》与《魔法使之夜》及衍生作品的登场角色。在《Fate/Grand Order》中，以（★5）Foreigner职阶的从者登场。 | [萌娘百科](https://zh.moegirl.org.cn/苍崎青子) |
+| aoko aozaki | 苍崎青子 | ![](https://bkimg.cdn.bcebos.com/pic/eac4b74543a98226cffc780c0ad4ae014a90f603bdd8)<br>出自作品：`p:mahou tsukai no yoru` | [萌娘百科](https://zh.moegirl.org.cn/苍崎青子) |
 | touko aozaki | 苍崎橙子 |  |  |
 | leysritt | 莉洁莉特 |  |  |
 | chevalier deon | 迪昂·德·鲍蒙 | 游戏`fate grand order`中的登场角色。<br>![图](https://ehgt.org/46/98/4698da9d1a0dce485b5b5785508b77aa9ffe20bd-2351235-1024-1448-png_l.jpg) | [Mooncell](http://www.fgo.wiki/w/骑士迪昂) [萌娘百科](https://zh.moegirl.org.cn/迪昂·德·鲍蒙%28Fate%29#) |
