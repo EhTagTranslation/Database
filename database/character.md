@@ -1906,7 +1906,7 @@ example:
 | ciel | 希耶尔 | ![](https://static.wikia.nocookie.net/psbattles/images/5/53/Cielremake.png)<br>出自作品：`p:tsukihime` | [萌娘百科](https://zh.moegirl.org.cn/希耶尔%28月姬%29) |
 | circe | 喀耳刻 | ![](https://lastorigin.wiki.gg/images/thumb/Circe_Skin_1.png/900px-Circe_Skin_1.png?cfd5ff)<br>![](https://lastorigin.wiki.gg/images/thumb/Circe_Skin_1_Damaged.png/900px-Circe_Skin_1_Damaged.png?49a0f0)<br>![](https://lastorigin.wiki.gg/images/thumb/Circe_Skin_2_Damaged.png/900px-Circe_Skin_2_Damaged.png?10fd89)<br>出自作品:`last origin` | [萌娘百科](https://zh.moegirl.org.cn/喀耳刻%28Fate%29#) [Mooncell](http://www.fgo.wiki/w/俄刻阿诺斯的Caster) |
 | satsuki yumizuka | 弓冢五月 |  |  |
-| shiki tohno | 远野志贵 |  |  |
+| shiki tohno | 远野志贵 | ![](https://bkimg.cdn.bcebos.com/pic/8694a4c27d1ed21b0ef42750d338cac451da81cb9172)<br>出自作品:`tsukihime` |  |
 | akiha tohno | 远野秋叶 | ![](https://bkimg.cdn.bcebos.com/pic/f9198618367adab44aed5e9b0e82a41c8701a08b4e96)<br>出自作品:`tsukihime` |  |
 | kohaku | 琥珀 | ![](https://static.wikia.nocookie.net/dr-stone/images/a/a2/Kohaku_Anime_Profile.png)<br>所属作品：`dr. stone` | [萌娘百科](https://zh.moegirl.org.cn/琥珀%28石纪元%29#) |
 | sion eltnam atlasia | 紫苑·艾尔特纳姆·阿特拉西亚 |  |  |
