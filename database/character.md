@@ -2665,7 +2665,7 @@ example:
 | crea dolosera | 克蕾雅·多萝赛娅 |  |  |
 | mikono suzushiro | 御子乃·铃白 | ![](https://lain.bgm.tv/r/400/pic/crt/l/53/28/14713_crt_YUzQQ.jpg)<br>所属作品：`aquarion evol` |  |
 | suomi konepi | 须绪美·科妮皮 |  |  |
-| shinji ikari | 碇真嗣 |  |  |
+| shinji ikari | 碇真嗣 | ![](https://bkimg.cdn.bcebos.com/pic/a8773912b31bb051f81943f51a27cdb44aed2f734ae2)<br>出自作品:`neon genesis evangelion` |  |
 | reika shimohira | 下平玲花 | ![](https://ehgt.org/w/01/945/11036-lzbu9ccm.webp)<br>出自作品:`gantz` |  |
 | katina tarask | 卡琪娜·塔拉斯克 |  |  |
 | leona garstein | 雷欧娜·嘉施泰因 |  |  |
