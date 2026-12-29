@@ -15960,6 +15960,7 @@ example:
 | ariamaru bonnou | ありあまる煩悩 |  |  |
 | asanagi sion | アサナギシオン |  | [pixiv](https://www.pixiv.net/users/71747032) |
 | hitosaka | ヒトサカ |  |  |
+| mangetsu wasabi | 満月わさび |  |  |
 
 <!--TEMPLATE:
 |  |  |  |  |
