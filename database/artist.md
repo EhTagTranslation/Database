@@ -13221,7 +13221,7 @@ example:
 | keoya | ケオヤ |  |  |
 | kuga tsuniya | 玖珂ツニヤ |  |  |
 | yukimuramaru | ゆきむら丸 |  |  |
-| mr.peanut | Mr.Peanut |  |  |
+| mr.peanut | Mr.Peanut |  | [X](https://x.com/MrPeanut_88) [pixiv](https://www.pixiv.net/users/5448532) |
 | hannin b | 犯人B |  |  |
 | wariko | わり子 |  | [X](https://x.com/irhriko) |
 | hiramaru akira | 平丸あきら |  |  |
