@@ -14443,6 +14443,7 @@ example:
 | puccacino | ぷかちーの |  |  |
 | hakeverse | ハケverse | `hakeashi`所使用的同人社团名称 | [DLsite](https://www.dlsite.com/maniax/circle/profile/=/maker_id/RG01024516.html) |
 | noanoa sanjuushi | のあのあ三銃士 |  |  |
+| dangerous rabbit | デンジャラス・ラビット |  |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
