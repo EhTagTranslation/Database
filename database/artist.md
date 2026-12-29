@@ -15964,6 +15964,7 @@ example:
 | nana chikebo | 七チケボ |  |  |
 | mon | も～ん |  |  |
 | daikokuten | 大黒天 |  |  |
+| oshinoso | おしのそ |  |  |
 
 <!--TEMPLATE:
 |  |  |  |  |
