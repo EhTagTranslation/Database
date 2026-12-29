@@ -15791,7 +15791,7 @@ example:
 | yuu yuuki | 友憂希 |  |  |
 | hinokimaru | ひのき丸 |  |  |
 | shibahu cake | 芝生ケーキ |  |  |
-| rube | るべ |  |  |
+| rube | るべ |  | [X](https://x.com/umaauraa5) [个人主页](https://lit.link/umaauraa5) |
 | yurimo | ゆりも |  |  |
 | muteki | むてき |  |  |
 | sinokuma suketarou | しのくまスケ太郎 |  |  |
