@@ -5958,7 +5958,7 @@ example:
 | hukidamari | 吹溜 |  |  |
 | hukokukyohei | 腐国狂兵 |  |  |
 | hukuhukuan | 福々餡 |  |  |
-| humei | フメイ |  |  |
+| humei | フメイ |  | [X](https://x.com/imi_humei) [pixiv](https://www.pixiv.net/users/408239) |
 | humi | ふみ |  |  |
 | humiu | ふみぅ |  |  |
 | humizuki | Humizuki |  |  |
