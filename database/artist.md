@@ -9706,7 +9706,7 @@ example:
 | sakura hanatsumi | 佐倉はなつみ |  |  |
 | sakura hiiro | さくらひいろ |  |  |
 | sakura ichika | 桜イチカ |  |  |
-| sakura kotetsu | 桜小鉄 |  |  |
+| sakura kotetsu | 桜小鉄 |  | [X](https://x.com/punyataro) [pixiv](https://www.pixiv.net/users/13412) |
 | sakura mafumi | 佐倉まふみ |  |  |
 | sakura masachi | 佐倉まさち |  |  |
 | sakura mkii | SAKURA・mkII |  |  |
