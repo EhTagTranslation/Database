@@ -8146,7 +8146,7 @@ example:
 | mokumokuren | 目目蓮 |  |  |
 | mokushi | もくし |  |  |
 | mokyu | もきゅ |  |  |
-| momi | もみ |  |  |
+| momi | もみ |  | [Twitter](https://x.com/oumi_hrak_npr) [pixiv](https://www.pixiv.net/users/61982181) |
 | momiji | もみじ |  |  |
 | momiji mao | もみじ真魚 |  |  |
 | momijizuki luna | 紅葉月るな |  |  |
