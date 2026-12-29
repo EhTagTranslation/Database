@@ -15962,6 +15962,7 @@ example:
 | hitosaka | ヒトサカ |  |  |
 | mangetsu wasabi | 満月わさび |  |  |
 | nana chikebo | 七チケボ |  |  |
+| mon | も～ん |  |  |
 
 <!--TEMPLATE:
 |  |  |  |  |
