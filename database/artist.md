@@ -3656,7 +3656,7 @@ example:
 | nusmusbim | ナスムスビム |  | [pixiv](https://www.pixiv.net/users/647774) \| [FANBOX](https://nusmusbim.fanbox.cc/) \| [X](https://x.com/nusmusbim_ss) \| [Fantia](https://fantia.jp/fanclubs/9575) |
 | tatsu tairagi | 燵成 |  |  |
 | doemutan | どえむたん |  | [pixiv](https://www.pixiv.net/users/31392159) \| [X](https://x.com/doeeeeeem) \| [Skeb](https://skeb.jp/@doeeeeeem) |
-| ooshima towa | 大島永遠 |  |  |
+| ooshima towa | 大島永遠 |  | [Twitter](https://x.com/towa_oshima) [pixiv](https://www.pixiv.net/users/4370894) [个人主页](https://potofu.me/oshimatowa) |
 | posuimianju | 破碎面具 |  | [pixiv](https://www.pixiv.net/users/1699041) [X](https://x.com/psmj01) |
 | suzuki hinomi | 鈴木ひのみ |  | [pixiv](https://www.pixiv.net/users/20340462) [X](https://x.com/SuzukiHinomi) |
 | minamo | みなも | Minamo 和 minamo\_rm 使用同一个标签 | [pixiv](https://www.pixiv.net/users/53305649) [pixiv](https://www.pixiv.net/users/27420842) |
