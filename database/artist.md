@@ -893,7 +893,7 @@ example:
 | hyji | 灰司 |  |  |
 | rokuichi | 六壹 |  | [FANBOX](https://rokuichi-61.fanbox.cc/posts) |
 | yakumi benishouga | 药味红生姜 |  |  |
-| takeyuu | タケユウ |  |  |
+| takeyuu | タケユウ |  | [X](https://x.com/takeyuuu) |
 | pokka | ぽっか |  |  |
 | hiroshiki | 宏式 |  |  |
 | tonda | Tonda |  |  |
