@@ -15961,6 +15961,7 @@ example:
 | asanagi sion | アサナギシオン |  | [pixiv](https://www.pixiv.net/users/71747032) |
 | hitosaka | ヒトサカ |  |  |
 | mangetsu wasabi | 満月わさび |  |  |
+| nana chikebo | 七チケボ |  |  |
 
 <!--TEMPLATE:
 |  |  |  |  |
