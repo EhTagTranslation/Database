@@ -10814,6 +10814,7 @@ example:
 | shion kusakabe | 日下部诗稳 | 日语：くさかべしおん<br>出自作品:`hachigatsu no cinderella nine` |  |
 | chika suzugamori | 铃森千夏 | ![](https://bkimg.cdn.bcebos.com/pic/6609c93d70cf3bc79f3d6fcdc15aada1cd11728bfcc2)<br>出自作品:`zatsutabi` |  |
 | seika mori | 森精华 | 森精華 |  |
+| sayuri nishi | 尼子纱由里 | ![](https://static.wikia.nocookie.net/blue-archive/images/d/d1/Sayuri_Portrait.png)<br>出自作品:`blue archive` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
