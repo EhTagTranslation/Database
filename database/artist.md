@@ -11908,7 +11908,7 @@ example:
 | yuunagi show | 夕凪ショウ |  |  |
 | yuuno | ゆうの |  | [pixiv](https://www.pixiv.net/users/1522328) |
 | yuunyan | ゆうにゃん |  |  |
-| yuuri | 遊離 |  |  |
+| yuuri | 遊離 |  | [Twitter](https://x.com/yuuri_ftmm) [pixiv](https://www.pixiv.net/users/2644284) |
 | yuurin | 佑りん |  |  |
 | yuusa riki | ゆうさ理姫 |  |  |
 | yuusei iori | 遊星庵 |  |  |
