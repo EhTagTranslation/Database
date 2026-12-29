@@ -14447,6 +14447,7 @@ example:
 | neko daishuurai | 猫大襲来 \| 門門門門 |  |  |
 | studio daikokuten | STUDIO大黒天 |  |  |
 | nureshidare | 濡れ枝垂れ |  |  |
+| usasetsu | 右左折 |  |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
