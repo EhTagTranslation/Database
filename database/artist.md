@@ -347,7 +347,7 @@ example:
 | gegera toshikazu | げげら俊和 |  |  |
 | eromame | えろ豆 |  |  |
 | momoya chika | 桃屋チカ |  |  |
-| ooshima tomo | 大岛智 |  |  |
+| ooshima tomo | 大岛智 |  | [Twitter](https://x.com/oshima_tomo) [pixiv](https://www.pixiv.net/users/3909996) [个人主页](https://potofu.me/oshimatomo) |
 | hinemosu notari | ひねもすのたり |  |  |
 | kurasawa makoto | 倉澤まこと |  |  |
 | bokujou nushi k | 牧场主K |  |  |
