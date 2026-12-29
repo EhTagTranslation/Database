@@ -8040,7 +8040,7 @@ example:
 | miyamura | みやむら |  |  |
 | miyane aki | みやねあき |  |  |
 | miyanogi jiji | 宮野木ジジ |  |  |
-| miyanoyuki | みやのゆき |  |  |
+| miyanoyuki | みやのゆき |  | [Twitter](https://x.com/noyuki1204) [pixiv](https://www.pixiv.net/users/457060) |
 | miyashita kitsune | 宮下キツネ |  |  |
 | miyatsuki itsuka | 美弥月いつか |  |  |
 | miyauchi yuka | 宮内由香 |  |  |
