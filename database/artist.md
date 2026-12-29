@@ -2971,7 +2971,7 @@ example:
 | naoto | naoto |  | [X](https://x.com/naoto_moni) [pixiv](https://www.pixiv.net/users/246106) |
 | green | GreeN |  | [X](https://x.com/greeen_jp) [pixiv](https://www.pixiv.net/users/5134892) |
 | wakured | 和紅 |  | [X](https://x.com/WxKxRx) [pixiv](https://www.pixiv.net/users/9856595) |
-| mankai kaika | 满开开花 |  | [pixiv](https://www.pixiv.net/users/49906039) |
+| mankai kaika | 满开开花 | 日文: 満開開花 | [pixiv](https://www.pixiv.net/users/49906039) |
 | kumatora | 天空太一 |  |  |
 | teshima nari. | 手島nari |  | [X](https://x.com/_17meisai23) [pixiv](https://www.pixiv.net/users/14993224) |
 | amashiro natsuki | 甘城なつき | 她的Vtuber角色是`c:nachoneko`. | [X](https://x.com/amsrntk3) [pixiv](https://www.pixiv.net/users/3036679) |
