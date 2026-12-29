@@ -15963,6 +15963,7 @@ example:
 | mangetsu wasabi | 満月わさび |  |  |
 | nana chikebo | 七チケボ |  |  |
 | mon | も～ん |  |  |
+| daikokuten | 大黒天 |  |  |
 
 <!--TEMPLATE:
 |  |  |  |  |
