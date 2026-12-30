@@ -15966,6 +15966,7 @@ example:
 | daikokuten | 大黒天 |  |  |
 | oshinoso | おしのそ |  |  |
 | tsugino | つぎの |  |  |
+| ekor | EKOR |  | [pixiv](https://www.pixiv.net/users/78229564) |
 
 <!--TEMPLATE:
 |  |  |  |  |
