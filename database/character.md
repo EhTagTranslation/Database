@@ -4899,7 +4899,7 @@ example:
 | m200 | M200 \| 夏安 | ![](https://gfwiki.org/images/3/33/Pic_M200_HD.png)<br>所属作品：`p:girls frontline`<br>少女前线2：追放已登场 | [GF WIKI](http://www.gfwiki.org/w/M200) |
 | kar98k | Kar98k \| 莉丝贝特 | 所属作品：`p:girls frontline`<br>![](https://www.gfwiki.org/images/7/76/Pic_98K_HD.png)<br>少女前线2：追放<br>即将登场 | [http://www.gfwiki.org/w/Kar98k](http://www.gfwiki.org/w/Kar98k) |
 | ots-12 | OTs-12 | `p:girls frontline` | [http://www.gfwiki.org/w/OTs-12](http://www.gfwiki.org/w/OTs-12) |
-| tmp | TMP \| 哈卜茜 | `p:girls frontline`<br><br>少女前线2:追放<br>哈卜茜即将登场 | [http://www.gfwiki.org/w/TMP](http://www.gfwiki.org/w/TMP) |
+| tmp | TMP \| 哈卜茜 | `p:girls frontline`<br><br>少女前线2:追放<br>哈卜茜 | [http://www.gfwiki.org/w/TMP](http://www.gfwiki.org/w/TMP) |
 | fn five-seven | FN-57 | `p:girls frontline` | [http://www.gfwiki.org/w/FN-57](http://www.gfwiki.org/w/FN-57) |
 | sr-3mp | SR-3MP | `p:girls frontline` | [http://www.gfwiki.org/w/SR-3MP](http://www.gfwiki.org/w/SR-3MP) |
 | k5 | K5 | `p:girls frontline` | [http://www.gfwiki.org/w/K5](http://www.gfwiki.org/w/K5) |
