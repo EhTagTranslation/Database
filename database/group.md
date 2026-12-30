@@ -14448,6 +14448,7 @@ example:
 | studio daikokuten | STUDIO大黒天 |  |  |
 | nureshidare | 濡れ枝垂れ |  |  |
 | usasetsu | 右左折 |  |  |
+| aoki tsubasa | 蒼き翼 |  |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
