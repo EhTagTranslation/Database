@@ -15967,6 +15967,7 @@ example:
 | oshinoso | おしのそ |  |  |
 | tsugino | つぎの |  |  |
 | ekor | EKOR |  | [pixiv](https://www.pixiv.net/users/78229564) |
+| shougun | 将軍 |  |  |
 
 <!--TEMPLATE:
 |  |  |  |  |
