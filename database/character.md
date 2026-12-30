@@ -10821,6 +10821,7 @@ example:
 | simonov | 西蒙诺夫 | `p:girls frontline`<br>![](https://gfwiki.org/images/0/09/Pic_SKS_HD.png) | [GFWiki少前百科](https://gfwiki.org/w/西蒙诺夫) |
 | shipka | 希普卡 | `p:girls frontline`<br>![](https://gfwiki.org/images/a/aa/Pic_Shipka_HD.png) | [GFWiki少前百科](https://gfwiki.org/w/希普卡) |
 | serdyukov | 谢尔久科夫 | `p:girls frontline`<br>![](https://gfwiki.org/images/6/60/Pic_SPS_HD.png) | [GFwiki少前百科](https://gfwiki.org/w/谢尔久科夫) |
+| jefuty | 洁芙缇 | `p:girls frontline`<br>逆向坍塌：面包房行动<br>![](https://iopwiki.com/images/0/0f/RC_Jefuty_costume1.png) | [IOP Wiki](https://iopwiki.com/wiki/Jefuty) |
 
 <!--TEMPLATE: 
 |  |  |  |  |
