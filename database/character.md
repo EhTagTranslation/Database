@@ -10816,6 +10816,7 @@ example:
 | seika mori | 森精华 | 森精華 |  |
 | sayuri nishi | 尼子纱由里 | ![](https://static.wikia.nocookie.net/blue-archive/images/d/d1/Sayuri_Portrait.png)<br>出自作品:`blue archive` |  |
 | lust | 拉丝特 | ![](https://bkimg.cdn.bcebos.com/pic/35a85edf8db1cb1349548dcfdf0d414e9258d009ddec)<br>出自作品:`fullmetal alchemist` |  |
+| hanyang type 88 | 汉阳造88式 \| 江小爱 | `p:girls frontline`<br>![](https://gfwiki.org/images/d/df/Pic_88type_HD.png)<br>少女前线2：追放<br>江小爱<br>即将登场 | [GFWiki少前百科](https://gfwiki.org/w/汉阳造88式) |
 
 <!--TEMPLATE: 
 |  |  |  |  |
