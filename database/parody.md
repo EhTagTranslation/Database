@@ -121,7 +121,7 @@ example:
 | oda nobuna no yabou | 织田信奈的野望 | ![](https://static.wikia.nocookie.net/odanobunanoyabou/images/c/c1/Oda.jpg)<br>《织田信奈的野望》改编自春日御影著作、美山零负责插画的同名轻小说的历史穿越题材作品。 |  |
 | tamako market | 玉子市场 | ![图](https://ehgt.org/3f/f2/3ff239e2101a3517f6fe95c8c471214c82953376-160698-645-1000-jpg_l.jpg) |  |
 | yama no susume | 向山进发 | ![图](# "https://ehgt.org/b5/24/b524fac42683f3c8b7f35f018a56fa45566c434d-2077281-1504-2114-jpg_l.jpg")![图](# "https://ehgt.org/16/a4/16a494e4a42f1a183e12f6d33f4297d3dd42e3ff-3033012-1409-2000-jpg_l.jpg") |  |
-| pripara | 美妙天堂 | 《美妙天堂》（日语：プリパラ；英语：PriPara[1]）是由TAKARA TOMY A.R.T.S和syn Sophia共同开发的一款街机游戏，并有漫画、电视动画、电影动画等衍生作品。本作为《美妙系列》的第二作。<br>![图](# "https://ehgt.org/00/85/0085b512593931eeb83cbfefdc27c1680e68bf38-769698-1506-2123-jpg_l.jpg")![图](# "https://ehgt.org/40/ac/40ac686e31a678c6686e233fd01ef176a7146a32-7306897-2133-3000-jpg_l.jpg") | [萌娘百科](https://zh.moegirl.org.cn/美妙天堂) |
+| pripara | 美妙天堂 | ![](https://bkimg.cdn.bcebos.com/pic/a2cc7cd98d1001e939017070a9546cec54e736d13900)<br>日语：プリパラ | [萌娘百科](https://zh.moegirl.org.cn/美妙天堂) |
 | sora no method | 天体的秩序 | ![图](https://ehgt.org/3b/c8/3bc85ea59e15a8f8ece52194dec5844687dbb5e9-4019322-2425-3477-jpg_l.jpg)![图](# "https://ehgt.org/cb/0b/cb0b0596498369b9221f64ea5873c359fbb0a004-6362697-2128-3000-jpg_250.jpg") |  |
 | accel world | 加速世界 | 《加速世界》是川原砾著作、HIMA负责插画、电击文库所属的轻小说。<br>![](https://lain.bgm.tv/r/400/pic/cover/l/9b/a8/5476_WKqdi.jpg) |  |
 | dungeon ni deai o motomeru no wa machigatteiru darou ka | 在地下城寻求邂逅是否搞错了什么 | ![](https://static.wikia.nocookie.net/dungeon-ni-deai-o-motomeru/images/2/26/Light_Novel_Volume_1.jpg)<br>日语：《ダンジョンに出会いを求めるのは間違っているだろうか》<br>简称《地错》是由大森藤野创作，安田典生负责插画的一部轻小说，并有动画、漫画等衍生作品。 |  |
