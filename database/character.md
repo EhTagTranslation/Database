@@ -10824,6 +10824,7 @@ example:
 | jefuty | 洁芙缇 | `p:girls frontline`<br>逆向坍塌：面包房行动<br>![](https://iopwiki.com/images/0/0f/RC_Jefuty_costume1.png) | [IOP Wiki](https://iopwiki.com/wiki/Jefuty) |
 | ripper | 切割者 | `p:girls frontline`<br>铁血工造常规单位<br>![](https://gfwiki.org/images/4/45/Pic_Ripper_LL_FHX.png) | [GFwiki少前百科](https://gfwiki.org/w/切割者) |
 | kanemaru gatebridge torako | 金丸门虎耳子 | 出自作品:`mahjong fight girl` |  |
+| sanae funamori | 船守早苗 | ![](https://static.wikia.nocookie.net/blue-archive/images/a/a0/Sanae_Portrait.png)<br>出自作品:`blue archive` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
