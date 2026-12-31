@@ -7616,7 +7616,7 @@ example:
 | quinn | 奎因（德玛西亚之翼） | 所属作品：`league of legends`<br>![](https://patchwiki.biligame.com/images/lol/8/8a/0bd36bbjk8mzsgqaenhf37czgxyccu7.jpg) |  |
 | karma | 卡尔玛（天启者） | 所属作品：`league of legends`<br>![](https://patchwiki.biligame.com/images/lol/a/a2/bpszzr545b8n5taxnanh4th5y0mhkb1.jpg) |  |
 | veigar | 维迦（邪恶小法师） | 所属作品：`league of legends`<br>![](https://patchwiki.biligame.com/images/lol/e/ea/grmua3042vedxg90txvnxfrj9ntxsw2.jpg) |  |
-| shyvana | 希瓦娜（龙血武姬） | 所属作品：`league of legends`<br>![](https://patchwiki.biligame.com/images/lol/0/09/qiudb1wnakkf2txtkggm4c0hdbzaos0.jpg) |  |
+| shyvana | 希瓦娜（龙血武姬） | ![](https://patchwiki.biligame.com/images/lol/0/09/qiudb1wnakkf2txtkggm4c0hdbzaos0.jpg)<br>出自作品:`league of legends` |  |
 | garen crownguard | 盖伦（德玛西亚之力） | 所属作品：`league of legends`<br>![](https://patchwiki.biligame.com/images/lol/4/44/3uo4zylswypf3iipi0q5rxvypi8e7zp.jpg) |  |
 | fiora laurent | 菲奥娜（无双剑姬） | 所属作品：`league of legends`<br>![](https://patchwiki.biligame.com/images/lol/a/a3/lvd233fqb8ngbjv9d4stdp25v0u1efy.jpg) |  |
 | ryze | 瑞兹（符文法师） | 所属作品：`league of legends`<br>![](https://patchwiki.biligame.com/images/lol/4/48/qhqltf4u8vm48wq8i4y0gzh33o9b4h4.jpg) |  |
