@@ -3096,6 +3096,7 @@ example:
 | you shou yan | 有兽焉 | 由靴下猫腰子（中国大陆）制作的漫画及由其改编的同名动画，登载在哔哩哔哩漫画平台。至该词条编写时仍在连在载 |  |
 | gunparade march | 高机动幻想 |  |  |
 | majin tantei nougami neuro | 魔人侦探食脑奈罗 | 魔人偵探腦嚙涅羅 |  |
+| mahjong fight girl | 麻将格斗少女 | ![](https://bkimg.cdn.bcebos.com/pic/b7003af33a87e950352a4723d4654443fbf2b2111e74)<br>日语：麻雀ファイトガール |  |
 
 <!--TEMPLATE: 
 |  |  |  | [维基百科]() (*) |
