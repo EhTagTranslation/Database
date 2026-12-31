@@ -2094,7 +2094,7 @@ example:
 | yakitomato | 八木户マト | ![X](https://pbs.twimg.com/profile_images/1336521079406297091/Lcs3NlRw_400x400.jpg)<br><br>**作者推特头像**<br><br>曾用名“焼きトマト”，社团`yaki tomahawk steak`主笔画师 | [X](https://x.com/yakitomahawk) [pixiv](https://www.pixiv.net/users/13651304) |
 | ban kazuyasu | 伴カズヤス |  |  |
 | kaneko toshiaki | かねことしあき |  |  |
-| labui | 羅ぶい |  |  |
+| labui | 羅ぶい\|朝賀えり |  |  |
 | tanaka ginji | 田中银二 |  |  |
 | tetsuyama kaya | 鉄山かや |  |  |
 | oota takeshi | 大田武志 | おおた たけし是日本的成人向漫画家、原画师、插画师。别名 大田 武志。其作品多为`lolicon`系。<br>![图](https://pbs.twimg.com/profile_images/1239566251128524800/_rIlbdXN_400x400.jpg)<br>**作者推特头像**<br><br>![图](# "https://ehgt.org/3c/3f/3c3fd4ee3e1eb503139c510e69951e1b01376663-213387-852-1200-jpg_l.jpg")<br>单行本《ちっちゃいトコ♡スキ!》 | [X](https://x.com/ohtado_oo) [pixiv](https://www.pixiv.net/users/5802446) |
