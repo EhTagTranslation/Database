@@ -10826,6 +10826,7 @@ example:
 | kanemaru gatebridge torako | 金丸门虎耳子 | 出自作品:`mahjong fight girl` |  |
 | sanae funamori | 船守早苗 | ![](https://static.wikia.nocookie.net/blue-archive/images/a/a0/Sanae_Portrait.png)<br>出自作品:`blue archive` |  |
 | yurine hanzawa | 半泽由里子 | ![](https://bkimg.cdn.bcebos.com/pic/c2fdfc039245d688d43f2c13ae9a6a1ed21b0ef48e76)<br>出自作品:`boku no kokoro no yabai yatsu` |  |
+| moeko sekine | 关根萌子 | ![](https://static.wikia.nocookie.net/all-worlds-alliance/images/f/f8/Moeko_Sekine_Render_01.png)<br>出自作品:`boku no kokoro no yabai yatsu` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
