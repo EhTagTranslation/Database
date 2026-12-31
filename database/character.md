@@ -10817,7 +10817,7 @@ example:
 | sayuri nishi | 尼子纱由里 | ![](https://static.wikia.nocookie.net/blue-archive/images/d/d1/Sayuri_Portrait.png)<br>出自作品:`blue archive` |  |
 | lust | 拉丝特 | ![](https://bkimg.cdn.bcebos.com/pic/35a85edf8db1cb1349548dcfdf0d414e9258d009ddec)<br>出自作品:`fullmetal alchemist` |  |
 | hanyang type 88 | 汉阳造88式 \| 江小爱 | ![](https://gfwiki.org/images/d/df/Pic_88type_HD.png)<br>所属作品：`p:girls frontline`<br>江小爱<br>少女前线2：追放 | [GFWiki少前百科](https://gfwiki.org/w/汉阳造88式) |
-| belveth | 卑尔维斯 | 卑尔维斯是登场于网络游戏《英雄联盟》中的英雄。 | [萌娘百科](https://zh.moegirl.org.cn/卑尔维斯) |
+| belveth | 卑尔维斯（虚空女皇） | ![](https://bkimg.cdn.bcebos.com/pic/d000baa1cd11728b4710e53999a8d4cec3fdfc0386d6)<br>出自作品:`league of legends` | [萌娘百科](https://zh.moegirl.org.cn/卑尔维斯) |
 | simonov | 西蒙诺夫 | `p:girls frontline`<br>![](https://gfwiki.org/images/0/09/Pic_SKS_HD.png) | [GFWiki少前百科](https://gfwiki.org/w/西蒙诺夫) |
 | shipka | 希普卡 | `p:girls frontline`<br>![](https://gfwiki.org/images/a/aa/Pic_Shipka_HD.png) | [GFWiki少前百科](https://gfwiki.org/w/希普卡) |
 | serdyukov | 谢尔久科夫 | `p:girls frontline`<br>![](https://gfwiki.org/images/6/60/Pic_SPS_HD.png) | [GFwiki少前百科](https://gfwiki.org/w/谢尔久科夫) |
