@@ -10825,6 +10825,7 @@ example:
 | ripper | 切割者 | `p:girls frontline`<br>铁血工造常规单位<br>![](https://gfwiki.org/images/4/45/Pic_Ripper_LL_FHX.png) | [GFwiki少前百科](https://gfwiki.org/w/切割者) |
 | kanemaru gatebridge torako | 金丸门虎耳子 | 出自作品:`mahjong fight girl` |  |
 | sanae funamori | 船守早苗 | ![](https://static.wikia.nocookie.net/blue-archive/images/a/a0/Sanae_Portrait.png)<br>出自作品:`blue archive` |  |
+| yurine hanzawa | 半泽由里子 | ![](https://bkimg.cdn.bcebos.com/pic/c2fdfc039245d688d43f2c13ae9a6a1ed21b0ef48e76)<br>出自作品:`boku no kokoro no yabai yatsu` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
