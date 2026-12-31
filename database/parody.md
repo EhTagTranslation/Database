@@ -3094,7 +3094,7 @@ example:
 | deatte 5-byou de battle | 见面之后5秒开始战斗 | ![](https://lain.bgm.tv/r/400/pic/cover/l/4b/34/319286_Yt9hb.jpg)<br>日语：出会って5秒でバトル |  |
 | zatsutabi | 随兴旅 | ![](https://bkimg.cdn.bcebos.com/pic/bd315c6034a85edf8db193c3650d1e23dd54574edf80)<br>日语：ざつ旅-That's Journey- |  |
 | you shou yan | 有兽焉 | 由靴下猫腰子（中国大陆）制作的漫画及由其改编的同名动画，登载在哔哩哔哩漫画平台。至该词条编写时仍在连在载 |  |
-| gunparade march | 高机动幻想 |  |  |
+| gunparade march | 高机动幻想 | ![](https://bkimg.cdn.bcebos.com/pic/b7003af33a87e950352a54f7a3614443fbf2b3111eac)<br>日语：ガンパレード·オーケストラ |  |
 | majin tantei nougami neuro | 魔人侦探食脑奈罗 | ![](https://bkimg.cdn.bcebos.com/pic/b812c8fcc3cec3fd7fc7a8fcd888d43f869427b9)<br>魔人偵探腦嚙涅羅 |  |
 | mahjong fight girl | 麻将格斗少女 | ![](https://bkimg.cdn.bcebos.com/pic/b7003af33a87e950352a4723d4654443fbf2b2111e74)<br>日语：麻雀ファイトガール |  |
 
